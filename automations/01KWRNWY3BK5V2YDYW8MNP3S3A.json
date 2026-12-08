@@ -1,0 +1,102 @@
+{
+  "version": "2",
+  "flowTitle": "Homebase Sync (App Launch)",
+  "trigger": {
+    "valid": true,
+    "displayName": "App Launch — Homebase Sync",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "end_date": {
+            "type": "string",
+            "description": "Input for end_date"
+          },
+          "start_date": {
+            "type": "string",
+            "description": "Input for start_date"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "2f2a5115-d0fb-47d5-a2ea-cb410c321771",
+      "valid": true,
+      "displayName": "Fetch Homebase Locations",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://api.joinhomebase.com/locations",
+          "method": "GET",
+          "headers": [
+            {
+              "Accept": "application/vnd.homebase-v1+json"
+            }
+          ],
+          "bodyType": "none",
+          "responseType": "json",
+          "returnStatusOnError": "true"
+        }
+      }
+    },
+    {
+      "name": "c60400bf-7022-4fff-b09a-96e773d2863e",
+      "valid": true,
+      "displayName": "Fetch Today's Shifts",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://api.joinhomebase.com/locations/98afeb46-25db-4ea4-abd8-8a454437f581/shifts",
+          "method": "GET",
+          "headers": [
+            {
+              "Accept": "application/vnd.homebase-v1+json"
+            }
+          ],
+          "bodyType": "none",
+          "queryParams": [
+            {
+              "start_date": "{{ trigger[\"start_date\"] }}"
+            },
+            {
+              "end_date": "{{ trigger[\"end_date\"] }}"
+            },
+            {
+              "per_page": "100"
+            }
+          ],
+          "responseType": "json",
+          "returnStatusOnError": "true"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "shifts": "{{ c60400bf-7022-4fff-b09a-96e773d2863e[\"data\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

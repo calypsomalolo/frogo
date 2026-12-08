@@ -1,0 +1,2839 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "ed38bac7-b2dc-4e08-8035-9ada65d28bcb",
+        "text": {
+          "ops": [
+            {
+              "insert": "Vessel Map Layouts"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "8d56a3ba-7433-4eef-94e8-b14a6f926bcb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Vessel"
+              },
+              "@vstat": {
+                "type": "Select",
+                "optionId": "Layout needs verification"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "05bb2b32-2e18-4e3b-a628-a2bba6f3bd40",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Malolo"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Vessel"
+              },
+              "@vstat": {
+                "type": "Select",
+                "optionId": "Layout needs verification"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b2f545aa-e637-4de7-b23d-c05dc582ed9e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Quicksilver"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Vessel"
+              },
+              "@vstat": {
+                "type": "Select",
+                "optionId": "Layout needs verification"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Hull / Machinery",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Deck Layer"
+              },
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              },
+              "@vpath": "M72 145 Q82 108 125 102 H803 Q896 108 958 207 L944 218 L805 196 H125 Q82 190 72 166 Z M72 354 Q82 391 125 398 H803 Q896 392 958 293 L944 282 L805 304 H125 Q82 310 72 334 Z M125 204 H805 M125 302 H805",
+              "@vrevw": "Trace follows the visible HULL PLAN raster, not a surveyed CAD source. Side labels and fine bulkhead positions need an onboard drawing or crew check.",
+              "@vimg1": "https://files.taskade.com/space-files/8c4e7741-157a-4a93-a8ea-203a2b077290/original/17031879-CB7C-4991-9BFD-A385CD863D1E.png"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7e5eeae7-782c-4a8b-99f3-1097141129bb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Main Deck",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Deck Layer"
+              },
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Main Deck"
+              },
+              "@vpath": "M52 145 Q70 100 130 96 H820 Q905 100 960 206 V314 Q905 420 820 424 H130 Q70 420 52 375 Z M120 152 H830 M120 365 H830 M275 152 V365 M625 152 V365 M825 152 V365",
+              "@vrevw": "Deck outline and internal zones are traced proportionally from the Main Deck plan; confirm dimensions and access boundaries onboard."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "28ca384d-f40d-469d-99f9-f01f96629151",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Upper Deck / Bridge",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Deck Layer"
+              },
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Upper Deck / Bridge"
+              },
+              "@vpath": "M72 155 Q90 115 150 108 H820 Q903 116 960 207 V313 Q903 404 820 412 H150 Q90 405 72 365 Z M285 150 H730 V370 H285 Z M120 182 H245 V338 H120 Z M755 165 H865 V355 H755 Z M370 150 V370 M565 150 V370",
+              "@vrevw": "Bridge, seating and access zones are interpreted from the upper-plan preview. Confirm boundaries and room labels with the crew."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a937a606-baa5-4bfe-8fb4-1bec4673650f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Observation Deck",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Deck Layer"
+              },
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Observation Deck"
+              },
+              "@vpath": "M72 155 Q90 115 150 108 H820 Q903 116 960 207 V313 Q903 404 820 412 H150 Q90 405 72 365 Z M225 145 H690 V375 H225 Z M250 165 V355 M300 165 V355 M350 165 V355 M400 165 V355 M450 165 V355 M500 165 V355 M550 165 V355 M600 165 V355 M650 165 V355 M710 155 V365 M755 155 V365",
+              "@vrevw": "Seating zones follow the visible 34-seat plan. Red proposed seat changes are intentionally not represented as installed equipment."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "37bc6513-423c-4f1d-86da-e1ba238e42d5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Aft Peak",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Boundary is a proportional trace of the raster plan; confirm the bulkhead edge onboard.",
+              "@vypos": 112,
+              "@vxpos": 75,
+              "@vreg1": "[[0.057,0.105],[0.137,0.105],[0.143,0.13],[0.143,0.29],[0.137,0.312],[0.057,0.312]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 70,
+              "@vpath": "M0 10 Q5 0 15 0 H58 L70 10 V72 H15 Q5 72 0 62 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a0ad64ff-4c07-48f9-b902-5cb28a97bd98",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Engine Room",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Upper hull row is labeled by bow-right orientation. Confirm this physical side onboard before relying on the port label.",
+              "@vypos": 112,
+              "@vxpos": 145,
+              "@vreg1": "[[0.146,0.105],[0.397,0.105],[0.397,0.313],[0.146,0.313]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 220,
+              "@vpath": "M0 0 H220 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "62e88ce5-be3f-4995-aca1-1f681535b7b2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Storage Void",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Label appears in the hull plan; the exact bulkhead positions need onboard confirmation.",
+              "@vypos": 112,
+              "@vxpos": 365,
+              "@vreg1": "[[0.438,0.105],[0.652,0.105],[0.652,0.313],[0.438,0.313]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 110,
+              "@vpath": "M0 0 H110 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "39bb4cc0-3a3f-4eb7-9662-b4908ce706a9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Glass-Bottom Space",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 100,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Outline is an interpreted, central feature trace from the low-resolution Hull Plan; confirm footprint and boundaries.",
+              "@vypos": 210,
+              "@vxpos": 465,
+              "@vreg1": "[[0.457,0.704],[0.632,0.704],[0.632,0.823],[0.457,0.823]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 245,
+              "@vpath": "M0 0 H220 L245 50 L220 100 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e91bbc9b-c5c0-41ac-bb8c-b1bf984d5716",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Tank Void",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Tank Void label is visible; exact boundaries and service access require onboard confirmation.",
+              "@vypos": 112,
+              "@vxpos": 710,
+              "@vreg1": "[[0.657,0.105],[0.822,0.105],[0.822,0.313],[0.657,0.313]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 155,
+              "@vpath": "M0 0 H155 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "26f8d6e4-8034-425a-b629-ccf239c35b59",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Chain Locker",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Chain Locker label is visible near the bow; exact footprint needs onboard confirmation.",
+              "@vypos": 112,
+              "@vxpos": 870,
+              "@vreg1": "[[0.824,0.105],[0.965,0.105],[0.965,0.313],[0.824,0.313]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 70,
+              "@vpath": "M0 0 H60 Q70 5 70 20 L60 82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f3b85854-5061-46a3-8eae-c9272721169d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Aft Peak",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Boundary is a proportional trace of the raster plan; confirm the bulkhead edge onboard.",
+              "@vypos": 326,
+              "@vxpos": 75,
+              "@vreg1": "[[0.057,0.635],[0.137,0.635],[0.143,0.655],[0.143,0.821],[0.137,0.844],[0.057,0.844]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 70,
+              "@vpath": "M0 10 Q5 0 15 0 H58 L70 10 V72 H15 Q5 72 0 62 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "87d31ad2-c25f-4257-9330-dcd7b3d229f9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Engine Room",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Lower hull row is labeled by bow-right orientation. Confirm this physical side onboard before relying on the starboard label.",
+              "@vypos": 326,
+              "@vxpos": 145,
+              "@vreg1": "[[0.146,0.635],[0.397,0.635],[0.397,0.845],[0.146,0.845]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 220,
+              "@vpath": "M0 0 H220 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "04c65647-eb14-4bdf-88c3-b3aec73150d8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Storage Void",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Label appears in the hull plan; the exact bulkhead positions need onboard confirmation.",
+              "@vypos": 326,
+              "@vxpos": 365,
+              "@vreg1": "[[0.438,0.635],[0.652,0.635],[0.652,0.845],[0.438,0.845]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 110,
+              "@vpath": "M0 0 H110 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3ad7e5a3-b4c4-4ed2-abac-5fddbaf36df0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Tank Void",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 82,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Second tank-void footprint is interpreted from the twin-hull plan; verify it onboard.",
+              "@vypos": 326,
+              "@vxpos": 710,
+              "@vreg1": "[[0.657,0.635],[0.822,0.635],[0.822,0.845],[0.657,0.845]]",
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 155,
+              "@vpath": "M0 0 H155 V82 H0 Z",
+              "@vprnt": "6477c34d-8c9f-4787-8d68-3ff57b4e7cdc",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a8b1cd43-70d5-4797-9b9a-48d8a35f58bc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Aft Control Station",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 120,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Aft control station is labeled in the plan; exact access boundaries are approximate.",
+              "@vypos": 190,
+              "@vxpos": 75,
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 150,
+              "@vpath": "M0 0 H150 V120 H0 Z",
+              "@vprnt": "7e5eeae7-782c-4a8b-99f3-1097141129bb",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Main Deck"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6aa5ba49-1b0a-42a7-9c99-84c0cb678f8d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bridge / Wheelhouse",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 220,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "The plan labels the bridge/deck arrangement, but this combined boundary needs crew confirmation.",
+              "@vypos": 150,
+              "@vxpos": 285,
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 445,
+              "@vpath": "M0 0 H445 V220 H0 Z",
+              "@vprnt": "28ca384d-f40d-469d-99f9-f01f96629151",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Upper Deck / Bridge"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "20a1d3f9-641d-48fa-8a6a-3a1ac2f12216",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Observation Deck Seating",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vhght": 230,
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Compartment"
+              },
+              "@vrevw": "Uses the visible 34-seat zone; red seat changes and proposed revisions are excluded.",
+              "@vypos": 145,
+              "@vxpos": 225,
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vwidt": 465,
+              "@vpath": "M0 0 H465 V230 H0 Z",
+              "@vprnt": "a937a606-baa5-4bfe-8fb4-1bec4673650f",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Observation Deck"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e4b0e6ab-2822-48a2-a916-763566f5cd23",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Main Engine",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "A paired engine symbol is visible. Port assignment follows the bow-right convention and needs crew confirmation; CAL-ME-PORT-01 is a map key, not a confirmed existing asset ID.",
+              "@vtype": "Main engine",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vypos": 153,
+              "@vxpos": 245,
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Main Engines",
+              "@veqid": "CAL-ME-PORT-01",
+              "@vprnt": "a0ad64ff-4c07-48f9-b902-5cb28a97bd98",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "daacdf13-6b95-4e7c-aacc-7e0af0caf990",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Main Engine",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "A paired engine symbol is visible. Starboard assignment follows the bow-right convention and needs crew confirmation; CAL-ME-STBD-01 is a map key, not a confirmed existing asset ID.",
+              "@vtype": "Main engine",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vypos": 367,
+              "@vxpos": 245,
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Main Engines",
+              "@veqid": "CAL-ME-STBD-01",
+              "@vprnt": "87d31ad2-c25f-4257-9330-dcd7b3d229f9",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f78e6408-e635-4b58-aba0-e7a3013a93ab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Transmission",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "Transmission is listed separately for side-specific maintenance. Its exact marker location is not clear in the raster; this is a map key pending physical and record review.",
+              "@vtype": "Transmission",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Transmissions",
+              "@veqid": "CAL-TRANS-PORT-01",
+              "@vprnt": "a0ad64ff-4c07-48f9-b902-5cb28a97bd98",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f541923d-d94c-4168-b12a-3f11fd766e8f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Transmission",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "Transmission is listed separately for side-specific maintenance. Its exact marker location is not clear in the raster; this is a map key pending physical and record review.",
+              "@vtype": "Transmission",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Transmissions",
+              "@veqid": "CAL-TRANS-STBD-01",
+              "@vprnt": "87d31ad2-c25f-4257-9330-dcd7b3d229f9",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "66322e4b-af1b-41ce-8dd6-49275f26ad4a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Generator 1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "Kept separate from Generator 2. Physical identity, side, and location are not assigned because the plan symbol and records do not establish them.",
+              "@vtype": "Generator",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Generators",
+              "@veqid": "CAL-GEN-01",
+              "@vprnt": "8d56a3ba-7433-4eef-94e8-b14a6f926bcb",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2e99e45e-c40e-42dc-83ca-626b7400a6a7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Generator 2",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vkind": {
+                "type": "Select",
+                "optionId": "Component"
+              },
+              "@vrevw": "Kept separate from Generator 1. Physical identity, side, and location are not assigned because the plan symbol and records do not establish them.",
+              "@vtype": "Generator",
+              "@vlink": {
+                "type": "Select",
+                "optionId": "Needs review"
+              },
+              "@vboat": {
+                "type": "Select",
+                "optionId": "Calypso"
+              },
+              "@vsyst": "Generators",
+              "@veqid": "CAL-GEN-02",
+              "@vprnt": "8d56a3ba-7433-4eef-94e8-b14a6f926bcb",
+              "@vdeck": {
+                "type": "Select",
+                "optionId": "Hull / Machinery"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z"
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV"
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk"
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs"
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw"
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy"
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz"
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV"
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk"
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs"
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw"
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy"
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz"
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV"
+          },
+          "20cd01f1-9859-46d0-8b3f-f7be930fb919": {
+            "id": "20cd01f1-9859-46d0-8b3f-f7be930fb919",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "4dac7762-2a06-4612-b97e-04ea3d2e820b": {
+            "id": "4dac7762-2a06-4612-b97e-04ea3d2e820b",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "7b46c7fe-e620-48ca-a88e-770dd243ea59": {
+            "id": "7b46c7fe-e620-48ca-a88e-770dd243ea59",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "eea7743e-f143-4f77-8cf0-1fa22c42326a": {
+            "id": "eea7743e-f143-4f77-8cf0-1fa22c42326a",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "ca430a6d-c92d-4373-b4ad-e858cd985dab": {
+            "id": "ca430a6d-c92d-4373-b4ad-e858cd985dab",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "f1c075d6-8655-48d2-b2e1-e3b1eeddc762": {
+            "id": "f1c075d6-8655-48d2-b2e1-e3b1eeddc762",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "334689c3-3fd6-46a6-8629-18b4e754d1d7": {
+            "id": "334689c3-3fd6-46a6-8629-18b4e754d1d7",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "93806efb-a06b-4d6f-9a32-75258cf77bb0": {
+            "id": "93806efb-a06b-4d6f-9a32-75258cf77bb0",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "fc55d3da-2cdb-49ec-937e-993935020698": {
+            "id": "fc55d3da-2cdb-49ec-937e-993935020698",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "c774e124-ce35-4bd2-bfa0-bfce9fc1ac28": {
+            "id": "c774e124-ce35-4bd2-bfa0-bfce9fc1ac28",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z"
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV"
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk"
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs"
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw"
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy"
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz"
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV"
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk"
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs"
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw"
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy"
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz"
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV"
+          },
+          "e3604825-4de6-48b2-a8fc-9c4a2932c3a2": {
+            "id": "e3604825-4de6-48b2-a8fc-9c4a2932c3a2",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "c8815c25-afe5-4154-8968-b4b279bafd37": {
+            "id": "c8815c25-afe5-4154-8968-b4b279bafd37",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "ab4fd9ec-4faf-49f1-9325-81b3e9eadee4": {
+            "id": "ab4fd9ec-4faf-49f1-9325-81b3e9eadee4",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "415b5091-b586-43ba-a1bf-d7207c8b262a": {
+            "id": "415b5091-b586-43ba-a1bf-d7207c8b262a",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "5e134c87-eb14-44ea-b29f-a3f0d592216c": {
+            "id": "5e134c87-eb14-44ea-b29f-a3f0d592216c",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "593a94f7-c888-4f22-bc93-a5f9bbcd195f": {
+            "id": "593a94f7-c888-4f22-bc93-a5f9bbcd195f",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "c36f743e-dad7-4cb4-a2ab-5528139e65ab": {
+            "id": "c36f743e-dad7-4cb4-a2ab-5528139e65ab",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "9d9c3275-764d-4b94-b7de-3d43388658f6": {
+            "id": "9d9c3275-764d-4b94-b7de-3d43388658f6",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "bd1bb018-b561-4d1a-b719-cf4052ae8a15": {
+            "id": "bd1bb018-b561-4d1a-b719-cf4052ae8a15",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "1e45ac68-a1b0-43d6-9201-b14685aa3341": {
+            "id": "1e45ac68-a1b0-43d6-9201-b14685aa3341",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z"
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV"
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk"
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs"
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw"
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy"
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz"
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV"
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk"
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs"
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw"
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy"
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz"
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV"
+          },
+          "f0fb5cf8-e98a-4163-b0da-5ebbee52b217": {
+            "id": "f0fb5cf8-e98a-4163-b0da-5ebbee52b217",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "17922d9c-5ef2-4c07-bb75-5e20b9ae3dba": {
+            "id": "17922d9c-5ef2-4c07-bb75-5e20b9ae3dba",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "f5df7fb2-09d8-4d0f-bb39-8cbf66395cda": {
+            "id": "f5df7fb2-09d8-4d0f-bb39-8cbf66395cda",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "9a6028a2-2a4e-427f-a4e7-5cc855edc0f2": {
+            "id": "9a6028a2-2a4e-427f-a4e7-5cc855edc0f2",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "7f958b29-1534-47f5-a155-bc370ba65061": {
+            "id": "7f958b29-1534-47f5-a155-bc370ba65061",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "afafc3d3-7906-4b48-8257-ec54fe4a5f9c": {
+            "id": "afafc3d3-7906-4b48-8257-ec54fe4a5f9c",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "2d4f4cdb-ca8a-438d-8ce5-81520ffc0489": {
+            "id": "2d4f4cdb-ca8a-438d-8ce5-81520ffc0489",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "2605ff1a-b008-42c6-b147-1a32e3129829": {
+            "id": "2605ff1a-b008-42c6-b147-1a32e3129829",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "09ede1bf-d52e-46ad-82ce-7a36cd5a4c59": {
+            "id": "09ede1bf-d52e-46ad-82ce-7a36cd5a4c59",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "289bf70d-b337-45d7-a04b-01db29e40f2b": {
+            "id": "289bf70d-b337-45d7-a04b-01db29e40f2b",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z"
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV"
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk"
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs"
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw"
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy"
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz"
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV"
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk"
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs"
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw"
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy"
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz"
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV"
+          },
+          "9b2d809a-dfe1-4f6b-8df6-df724f395a2b": {
+            "id": "9b2d809a-dfe1-4f6b-8df6-df724f395a2b",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "6bbac21c-aaae-413b-8664-9f13b6201336": {
+            "id": "6bbac21c-aaae-413b-8664-9f13b6201336",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "3dccab29-2ed8-493e-923c-8d1f66c4d903": {
+            "id": "3dccab29-2ed8-493e-923c-8d1f66c4d903",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "ad0e4229-9f5a-44e7-9bf2-b998cbb0b4ec": {
+            "id": "ad0e4229-9f5a-44e7-9bf2-b998cbb0b4ec",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "da9307d4-1dd1-42be-9192-92405d364972": {
+            "id": "da9307d4-1dd1-42be-9192-92405d364972",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "5f150ee9-4ecb-4b2b-8926-1570fa4729ec": {
+            "id": "5f150ee9-4ecb-4b2b-8926-1570fa4729ec",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "822b9388-22d7-4043-9509-ff55d0080e8b": {
+            "id": "822b9388-22d7-4043-9509-ff55d0080e8b",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "fbe0067d-734c-4804-b186-46de20a1ff8b": {
+            "id": "fbe0067d-734c-4804-b186-46de20a1ff8b",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "db485102-0caf-4079-9d11-3f4d48f2e33e": {
+            "id": "db485102-0caf-4079-9d11-3f4d48f2e33e",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "c4e9f86b-cf06-4019-a632-db72e46abd3e": {
+            "id": "c4e9f86b-cf06-4019-a632-db72e46abd3e",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "95c15eb7-c3be-4634-859e-7622e495f309": {
+            "id": "95c15eb7-c3be-4634-859e-7622e495f309",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "7d9f4ae6-7920-4567-93a9-ed1e8ba843eb": {
+            "id": "7d9f4ae6-7920-4567-93a9-ed1e8ba843eb",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "1a39e0de-e3c1-4e61-9463-591428b98d1f": {
+            "id": "1a39e0de-e3c1-4e61-9463-591428b98d1f",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "6efac6d2-cefb-4f53-8a6d-43312df9e5e8": {
+            "id": "6efac6d2-cefb-4f53-8a6d-43312df9e5e8",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "52f103f3-ab7b-4cb8-af4f-c7617b161ec3": {
+            "id": "52f103f3-ab7b-4cb8-af4f-c7617b161ec3",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "2fee30e4-daf8-4720-8836-22a73d1833e7": {
+            "id": "2fee30e4-daf8-4720-8836-22a73d1833e7",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "87c3cd5c-b974-4b66-83ce-935ccf53192e": {
+            "id": "87c3cd5c-b974-4b66-83ce-935ccf53192e",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "c9e859b3-ff1c-4994-aa56-0d9b395c8f3a": {
+            "id": "c9e859b3-ff1c-4994-aa56-0d9b395c8f3a",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "888d81e5-6b8f-4174-b6e6-89783cc4b81f": {
+            "id": "888d81e5-6b8f-4174-b6e6-89783cc4b81f",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "338655be-023f-44ce-8d92-d35359a9b544": {
+            "id": "338655be-023f-44ce-8d92-d35359a9b544",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vboat": {
+            "id": "/attributes/@vboat",
+            "fieldPath": "/attributes/@vboat",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@vkind": {
+            "id": "/attributes/@vkind",
+            "fieldPath": "/attributes/@vkind",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@vstat": {
+            "id": "/attributes/@vstat",
+            "fieldPath": "/attributes/@vstat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@vprnt": {
+            "id": "/attributes/@vprnt",
+            "fieldPath": "/attributes/@vprnt",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@veqid": {
+            "id": "/attributes/@veqid",
+            "fieldPath": "/attributes/@veqid",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@vlink": {
+            "id": "/attributes/@vlink",
+            "fieldPath": "/attributes/@vlink",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@vtype": {
+            "id": "/attributes/@vtype",
+            "fieldPath": "/attributes/@vtype",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@vmodl": {
+            "id": "/attributes/@vmodl",
+            "fieldPath": "/attributes/@vmodl",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@vserl": {
+            "id": "/attributes/@vserl",
+            "fieldPath": "/attributes/@vserl",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@vxpos": {
+            "id": "/attributes/@vxpos",
+            "fieldPath": "/attributes/@vxpos",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@vypos": {
+            "id": "/attributes/@vypos",
+            "fieldPath": "/attributes/@vypos",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@vwidt": {
+            "id": "/attributes/@vwidt",
+            "fieldPath": "/attributes/@vwidt",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@vhght": {
+            "id": "/attributes/@vhght",
+            "fieldPath": "/attributes/@vhght",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@vnote": {
+            "id": "/attributes/@vnote",
+            "fieldPath": "/attributes/@vnote",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "317da58d-a0ce-4623-a066-7b83d1f530ac": {
+            "id": "317da58d-a0ce-4623-a066-7b83d1f530ac",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "zzzk"
+          },
+          "2a264e18-72a3-4ee7-b8fb-c69643886846": {
+            "id": "2a264e18-72a3-4ee7-b8fb-c69643886846",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zzzs"
+          },
+          "d091b9e5-c9cf-438b-a22d-559f41a5a972": {
+            "id": "d091b9e5-c9cf-438b-a22d-559f41a5a972",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zzzw"
+          },
+          "037162ea-2f7b-40b2-b494-073afc54b168": {
+            "id": "037162ea-2f7b-40b2-b494-073afc54b168",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zzzy"
+          },
+          "b6ddcbd1-d979-4119-90a0-bcf18de4d51a": {
+            "id": "b6ddcbd1-d979-4119-90a0-bcf18de4d51a",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zzzz"
+          },
+          "28d185da-d825-4d53-b3f2-4c953dab478a": {
+            "id": "28d185da-d825-4d53-b3f2-4c953dab478a",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zzzzV"
+          },
+          "017d974f-539f-47d7-8567-4c91bcbfce18": {
+            "id": "017d974f-539f-47d7-8567-4c91bcbfce18",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zzzzk"
+          },
+          "d5809a7a-02db-48c9-9199-83e24ceea57f": {
+            "id": "d5809a7a-02db-48c9-9199-83e24ceea57f",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzzzs"
+          },
+          "a700bc91-efdb-44d6-8721-6dcd8b83bec1": {
+            "id": "a700bc91-efdb-44d6-8721-6dcd8b83bec1",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzzzw"
+          },
+          "a8c7f91b-63c5-4ebd-9ee5-4221fbed0605": {
+            "id": "a8c7f91b-63c5-4ebd-9ee5-4221fbed0605",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzzzy"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "4d10eee4-0ef2-4b64-9c2a-f5ef4bea8b37": {
+            "id": "4d10eee4-0ef2-4b64-9c2a-f5ef4bea8b37",
+            "fieldPath": "/attributes/@vsyst",
+            "rank": "z"
+          },
+          "c8e8b4e6-d511-474d-9918-c4686487e515": {
+            "id": "c8e8b4e6-d511-474d-9918-c4686487e515",
+            "fieldPath": "/attributes/@vdeck",
+            "rank": "zV"
+          },
+          "8e5e2af1-7d50-4d1f-b33f-05b620f477f3": {
+            "id": "8e5e2af1-7d50-4d1f-b33f-05b620f477f3",
+            "fieldPath": "/attributes/@vpath",
+            "rank": "zk"
+          },
+          "c6362a9c-5ce7-4090-9bb4-3201a05dcae2": {
+            "id": "c6362a9c-5ce7-4090-9bb4-3201a05dcae2",
+            "fieldPath": "/attributes/@vrevw",
+            "rank": "zs"
+          },
+          "8b2d830e-1982-455b-a2fa-bff5fa6a2748": {
+            "id": "8b2d830e-1982-455b-a2fa-bff5fa6a2748",
+            "fieldPath": "/attributes/@vphot",
+            "rank": "zw"
+          },
+          "c72c3ef7-1150-4ff4-94eb-200e668e1b9f": {
+            "id": "c72c3ef7-1150-4ff4-94eb-200e668e1b9f",
+            "fieldPath": "/attributes/@vmter",
+            "rank": "zy"
+          },
+          "9a4bdb29-a6ef-4c18-8174-7d57f269b3d3": {
+            "id": "9a4bdb29-a6ef-4c18-8174-7d57f269b3d3",
+            "fieldPath": "/attributes/@vintv",
+            "rank": "zz"
+          },
+          "b1d0c290-2468-4e5e-9026-19f4803c156b": {
+            "id": "b1d0c290-2468-4e5e-9026-19f4803c156b",
+            "fieldPath": "/attributes/@varch",
+            "rank": "zzV"
+          },
+          "0a305ef9-a9b7-444a-9af0-357329475124": {
+            "id": "0a305ef9-a9b7-444a-9af0-357329475124",
+            "fieldPath": "/attributes/@vreg1",
+            "rank": "zzk"
+          },
+          "522ac665-d0c7-4920-b90f-e8ee18013a2c": {
+            "id": "522ac665-d0c7-4920-b90f-e8ee18013a2c",
+            "fieldPath": "/attributes/@vimg1",
+            "rank": "zzs"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@vmodl": {
+        "type": "string",
+        "displayName": "Model"
+      },
+      "@vhght": {
+        "type": "number",
+        "displayName": "Height",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@vserl": {
+        "type": "string",
+        "displayName": "Serial Number"
+      },
+      "@vimg1": {
+        "type": "string",
+        "displayName": "Artwork URL"
+      },
+      "@vnote": {
+        "type": "string",
+        "displayName": "Notes"
+      },
+      "@vkind": {
+        "type": "Select",
+        "displayName": "Record Type",
+        "options": {
+          "Vessel": {
+            "id": "Vessel",
+            "name": "Vessel",
+            "color": "#64748b",
+            "rank": "0"
+          },
+          "Compartment": {
+            "id": "Compartment",
+            "name": "Compartment",
+            "color": "#0ea5e9",
+            "rank": "1"
+          },
+          "Component": {
+            "id": "Component",
+            "name": "Component",
+            "color": "#10b981",
+            "rank": "2"
+          },
+          "Deck Layer": {
+            "id": "Deck Layer",
+            "name": "Deck Layer",
+            "color": "#475569",
+            "rank": "3"
+          }
+        }
+      },
+      "@vrevw": {
+        "type": "string",
+        "displayName": "Review Note"
+      },
+      "@vmter": {
+        "type": "string",
+        "displayName": "Meter Association"
+      },
+      "@vstat": {
+        "type": "Select",
+        "displayName": "Layout Status",
+        "options": {
+          "Layout needs verification": {
+            "id": "Layout needs verification",
+            "name": "Layout needs verification",
+            "color": "#f97316",
+            "rank": "0"
+          },
+          "Verified": {
+            "id": "Verified",
+            "name": "Verified",
+            "color": "#22c55e",
+            "rank": "1"
+          }
+        }
+      },
+      "@varch": {
+        "type": "Select",
+        "displayName": "Inventory Status",
+        "options": {
+          "active": {
+            "id": "active",
+            "name": "Active",
+            "color": "#10b981",
+            "rank": "0"
+          },
+          "archived": {
+            "id": "archived",
+            "name": "Archived",
+            "color": "#64748b",
+            "rank": "1"
+          }
+        }
+      },
+      "@vtype": {
+        "type": "string",
+        "displayName": "Component Type"
+      },
+      "@vlink": {
+        "type": "Select",
+        "displayName": "Link Status",
+        "options": {
+          "Unlinked": {
+            "id": "Unlinked",
+            "name": "Unlinked",
+            "color": "#64748b",
+            "rank": "0"
+          },
+          "Linked": {
+            "id": "Linked",
+            "name": "Linked",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "Needs review": {
+            "id": "Needs review",
+            "name": "Needs review",
+            "color": "#f97316",
+            "rank": "2"
+          }
+        }
+      },
+      "@vypos": {
+        "type": "number",
+        "displayName": "Y",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@vxpos": {
+        "type": "number",
+        "displayName": "X",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@vphot": {
+        "type": "string",
+        "displayName": "Equipment Photo"
+      },
+      "@vreg1": {
+        "type": "string",
+        "displayName": "Normalized Region"
+      },
+      "@vboat": {
+        "type": "Select",
+        "displayName": "Boat",
+        "options": {
+          "Calypso": {
+            "id": "Calypso",
+            "name": "Calypso",
+            "color": "#38bdf8",
+            "rank": "0"
+          },
+          "Malolo": {
+            "id": "Malolo",
+            "name": "Malolo",
+            "color": "#f59e0b",
+            "rank": "1"
+          },
+          "Quicksilver": {
+            "id": "Quicksilver",
+            "name": "Quicksilver",
+            "color": "#a78bfa",
+            "rank": "2"
+          }
+        }
+      },
+      "@vwidt": {
+        "type": "number",
+        "displayName": "Width",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@vpath": {
+        "type": "string",
+        "displayName": "Geometry Path"
+      },
+      "@vsyst": {
+        "type": "string",
+        "displayName": "Maintenance System"
+      },
+      "@vintv": {
+        "type": "string",
+        "displayName": "Service Interval"
+      },
+      "@veqid": {
+        "type": "string",
+        "displayName": "Equipment ID"
+      },
+      "@vprnt": {
+        "type": "string",
+        "displayName": "Parent ID"
+      },
+      "@vdeck": {
+        "type": "Select",
+        "displayName": "Map Layer",
+        "options": {
+          "Hull / Machinery": {
+            "id": "Hull / Machinery",
+            "name": "Hull / Machinery",
+            "color": "#334155",
+            "rank": "0"
+          },
+          "Main Deck": {
+            "id": "Main Deck",
+            "name": "Main Deck",
+            "color": "#2563eb",
+            "rank": "1"
+          },
+          "Upper Deck / Bridge": {
+            "id": "Upper Deck / Bridge",
+            "name": "Upper Deck / Bridge",
+            "color": "#0f766e",
+            "rank": "2"
+          },
+          "Observation Deck": {
+            "id": "Observation Deck",
+            "name": "Observation Deck",
+            "color": "#7c3aed",
+            "rank": "3"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔌"
+    }
+  }
+}

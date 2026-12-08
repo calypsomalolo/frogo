@@ -1,0 +1,790 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "50fa2fcb-a1eb-4b54-9b64-d0af37291a7b",
+        "text": {
+          "ops": [
+            {
+              "insert": "Quicksilver — Harbor Use Permits 2026"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "643660fc-9bf4-412e-8da2-3a11c8f2e592",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lahaina Harbor Mooring Permit (RENEWAL)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "77f84016-0c15-4ab8-a9f4-3a93542473f6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Permit No.: 20-359832 / Lah O/S B#33",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1edc5dee-c478-4ad4-9c88-bc7632817ebb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Account No.: 13633",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "aec934ee-5875-448f-91d3-f847fa950ddd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Permit Type: Mooring Permit",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "36c0eb7d-9fbc-4beb-847c-36648e66a3ef",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Berth/Slip: Lah O/S B#33 — Lahaina Small Boat Harbor",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3ff0bbd-db05-4a65-a3d0-3c437a42a057",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel: Quicksilver — Registration/Document No. 1144887",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "db3cc789-67ce-47aa-b4e2-1ce72b49258b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Length Overall: 55 ft",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ef5038be-6f14-4d2e-903c-1dec7b7a1118",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Permittee: Kaulana of Maui Inc",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "72560357-6e8b-47f4-a864-cca4a62cea5a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Date Issued: June 5, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "47722a83-e626-4744-a128-84d98b5faaf3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Permit Term & Fees",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c6c10a5e-5374-49aa-b885-f0a69adf77c9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Permit Start: June 1, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b65a6114-fc2f-4ca7-a788-4967d9d376ab",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Permit Termination: May 31, 2027",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "23a4242a-5b59-43e7-9cea-65994f1c1988",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Monthly Mooring Charge: $165.00",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2e03ae82-1f3b-47e6-b1cd-d6a7b38cc7a2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Grand Total (monthly): $165.00",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b16c2a49-26cc-445d-bda6-571c2d23a2a9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Security Deposit: $370.00",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9beb5984-fa9f-4070-b03b-73ecf979344b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel Document Expiration: April 30, 2027",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "15e9efaf-080f-489d-8316-22fd9b32be15",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel Insurance Expiration: December 28, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c4c2272c-32a6-4f77-880d-cbecfcaf20ed",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Signed by: Kaulana of Maui, Inc. — Zachary LaPrade, Secretary — Jun 5, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "69ec7b6c-1a30-4df0-9e96-e1d4cea2f5ea",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Approved by: Daynette M Flores, Harbor Agent IV, Lahaina Harbor — Jun 4, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "3ae3217c-e058-4b5e-981e-d6c5448b0479",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Offshore Mooring Permit — Addendum",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "38229a15-925d-4285-9c4c-9cb0d5cb1bd8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Offshore Mooring Permit #: 20-359769",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "59613861-42da-45cd-a19d-eedb8fd06632",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Location: Lahaina Offshore Permit #B-33 — Account #13633",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "256af8db-8ea1-4ee8-9d26-52f66365d366",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel: Quicksilver — Reg/Doc No. 1144887 / Exp 4/30/27",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "addeba9d-3398-4895-b2a7-1c1fe4011be3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Dimensions: Length 55 ft / Beam 23 ft / Draft 5 ft / Propulsion: Power",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "3841a6fb-bf4a-401e-8b07-46a91c59bd2d",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "GPS Location: Latitude 20° 51' 754\" N / Longitude 156° 40' 804\" W",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "fba0b463-24ff-48ac-8301-d2d6bcfe900e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Insurance Company: Endurance Risk Solutions — Policy No. CUL20878125",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "d70c0571-5019-487d-b515-5a79e4c50a87",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Insurance Coverage: $1,000,000.00 — Expiration: December 28, 2026",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "f69b15eb-63a8-49bc-8ca2-39ef44f90adb",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Mooring Permit #: RM: 20-359832",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "60cb1fde-ca03-4fce-b4e5-a0ec2dc09ea3",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Expiration Date: May 31, 2027",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "17d4534e-0ddb-460f-99b9-10e8d9a7b542",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Dated: June 5, 2026 — Approved by: Daynette M Flores, DLNR Boating & Ocean Recreation",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🧩"
+    }
+  }
+}

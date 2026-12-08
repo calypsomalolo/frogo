@@ -1,0 +1,136 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c51",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-8-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c52",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 8 pre-change checkpoint - perpetual monthly EPIRB inspections",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c53",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data preserved: Fleet Maintenance 474wkz2BmbpiHfbW (incl. all historical EPIRB rows) and Maintenance Calendar Events QWeedX4hzWEZvuaT are untouched by Phase 8.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c54",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Infrastructure reused, never duplicated: calendar recurrence, work-order persistence, completion path, cache invalidation, notifications seam.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c55",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rollback: restore previous versions of any changed app files from Version History in the app menu.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📚"
+    }
+  }
+}

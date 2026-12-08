@@ -1,0 +1,481 @@
+7c900001-9999-4c99-8c99-000000000001 | Calypso - Removed 8 Lifeline AGM batteries due to low voltage - 2023-10-12
+7c900001-9999-4c99-8c99-000000000002 | Calypso - Added 4 flooded L16 Interstate 6v batteries - 2023-10-15
+7c900001-9999-4c99-8c99-000000000003 | Calypso - Traced short on port main deck cabin lights, aft fixture replaced - 2023-11-05
+7c900001-9999-4c99-8c99-000000000004 | Calypso - Replaced 24v to 12v buoy lights power converter - 2026-07-10
+7c700001-7777-4c77-8c77-000000000001 | Calypso - Fuel filter change, filter seized from missing o-ring - 2023-09-20
+7c700001-7777-4c77-8c77-000000000002 | Calypso - Fuel filter change port and starboard - 2024-02-02
+7c700001-7777-4c77-8c77-000000000004 | Calypso - Fuel filter change port and starboard - 2024-07-31
+7c700001-7777-4c77-8c77-000000000005 | Calypso - Fuel filter change port and starboard - 2024-11-13
+7c700001-7777-4c77-8c77-000000000007 | Calypso - Fuel filter change port and starboard - 2025-04-09
+7c700001-7777-4c77-8c77-000000000008 | Calypso - Fuel filter change port and starboard - 2025-09-02
+7c700001-7777-4c77-8c77-000000000009 | Calypso - Fuel filter change port and starboard - 2026-01-13
+7c700001-7777-4c77-8c77-000000000010 | Calypso - Fuel filter change port and starboard - 2026-06-17
+7c800001-8888-4c88-8c88-000000000001 | Calypso - Back flushed heat exchanger, debris removed - 2023-08-14
+7c800001-8888-4c88-8c88-000000000002 | Calypso - Boiled heat exchanger with descaling fluid for three days - 2023-08-21
+7c800001-8888-4c88-8c88-000000000003 | Calypso - Heat exchanger removed, cleaned and rebuilt with new gaskets - 2024-03-07
+7c800001-8888-4c88-8c88-000000000004 | Calypso - Replaced raw water filter basket and back flushed heat exchanger - 2024-11-19
+7c800001-8888-4c88-8c88-000000000005 | Calypso - Generator raw water basket disassembled and cleaned, new seals ordered - 2026-06-29
+7c800001-8888-4c88-8c88-000000000006 | Calypso - Cleaned sea strainers on mains and generator - 2026-07-26
+7c800001-8888-4c88-8c88-000000000007 | Calypso - Starboard main engine thermostat - 2026-01-31
+7c600001-6666-4c66-8c66-000000000009 | Calypso - Generator oil change - 2024-07-18
+7c600001-6666-4c66-8c66-000000000010 | Calypso - Generator impeller change - 2024-08-20
+7c600001-6666-4c66-8c66-000000000011 | Calypso - Generator oil change - 2024-10-08
+7c600001-6666-4c66-8c66-000000000012 | Calypso - Generator water pump replaced - 2024-10-25
+7c600001-6666-4c66-8c66-000000000013 | Calypso - Cleaned generator strainer and intake elbow, shell growth found - 2024-10-29
+7c600001-6666-4c66-8c66-000000000014 | Calypso - Generator oil change - 2024-11-14
+7c600001-6666-4c66-8c66-000000000016 | Calypso - Generator oil change, hours not recorded - 2025-04-10
+7c600001-6666-4c66-8c66-000000000017 | Calypso - Generator oil change - 2025-07-03
+7c600001-6666-4c66-8c66-000000000018 | Calypso - Generator oil change - 2025-09-25
+7c600001-6666-4c66-8c66-000000000020 | Calypso - Starboard and port generator Racor change - 2026-03-31
+7c600001-6666-4c66-8c66-000000000021 | Calypso - Starboard generator oil and filter change - 2026-07-18
+7c600001-6666-4c66-8c66-000000000022 | Calypso - Starboard generator oil and filter change - 2026-08-08
+7c500001-5555-4c55-8c55-000000000006 | Calypso - Zincs replaced port and starboard - 2024-10-02
+7c500001-5555-4c55-8c55-000000000007 | Calypso - Zincs replaced port and starboard - 2024-11-03
+7c500001-5555-4c55-8c55-000000000008 | Calypso - Impeller and zinc service port and starboard - 2025-03-11
+7c500001-5555-4c55-8c55-000000000009 | Calypso - Starboard impeller replaced - 2025-08-05
+7c500001-5555-4c55-8c55-000000000010 | Calypso - Port impeller and port zinc replaced - 2025-09-24
+7c600001-6666-4c66-8c66-000000000001 | Calypso - Generator oil, oil filter and both fuel filters changed - 2023-09-27
+7c600001-6666-4c66-8c66-000000000002 | Calypso - Generator all filters changed - 2023-11-17
+7c600001-6666-4c66-8c66-000000000004 | Calypso - Generator main seal changed - 2024-01-16
+7c600001-6666-4c66-8c66-000000000005 | Calypso - Generator oil change - 2024-03-17
+7c600001-6666-4c66-8c66-000000000006 | Calypso - Generator oil change - 2024-05-03
+7c600001-6666-4c66-8c66-000000000007 | Calypso - Generator oil change - 2024-06-27
+7c600001-6666-4c66-8c66-000000000008 | Calypso - Generator main seal changed - 2024-07-03
+7c300001-3333-4c33-8c33-000000000011 | Calypso - Main engine oil change port and starboard - 2025-03-13
+7c300001-3333-4c33-8c33-000000000012 | Calypso - Main engine oil change port and starboard - 2025-07-03
+7c300001-3333-4c33-8c33-000000000013 | Calypso - Main engine oil change port and starboard - 2025-09-11
+7c300001-3333-4c33-8c33-000000000015 | Calypso - Main engine oil change port and starboard - 2026-04-06
+7c400001-4444-4c44-8c44-000000000001 | Calypso - Transmission 40W oil change port and starboard - 2023-07-07
+7c400001-4444-4c44-8c44-000000000002 | Calypso - Starboard transmission oil change - 2024-03-28
+7c400001-4444-4c44-8c44-000000000003 | Calypso - Port transmission oil change - 2024-04-01
+7c400001-4444-4c44-8c44-000000000004 | Calypso - Transmission oil change port and starboard - 2024-11-14
+7c500001-5555-4c55-8c55-000000000001 | Calypso - Replaced all zincs on both engines, all wasted - 2023-10-03
+7c500001-5555-4c55-8c55-000000000002 | Calypso - Back flushed heat exchanger and replaced impeller on main - 2023-11-14
+7c500001-5555-4c55-8c55-000000000003 | Calypso - Starboard impeller replaced - 2024-01-26
+7c500001-5555-4c55-8c55-000000000004 | Calypso - Port impeller replaced - 2024-05-08
+7c200001-2222-4c22-8c22-000000000017 | Calypso - EPIRB test ok - 2025-12-28
+7c200001-2222-4c22-8c22-000000000018 | Calypso - EPIRB check, all ok - 2026-01-10
+7c200001-2222-4c22-8c22-000000000019 | Calypso - EPIRB test ok - 2026-02-09
+7c200001-2222-4c22-8c22-000000000020 | Calypso - EPIRB test ok - 2026-03-06
+7c200001-2222-4c22-8c22-000000000021 | Calypso - EPIRB test ok, registration expiry 2026-07-30 - 2026-04-06
+7c200001-2222-4c22-8c22-000000000022 | Calypso - EPIRB test ok - 2026-05-01
+7c200001-2222-4c22-8c22-000000000023 | Calypso - EPIRB test ok - 2026-06-01
+7c200001-2222-4c22-8c22-000000000024 | Calypso - EPIRB test ok, registration renewed to 2028-07-06 - 2026-07-03
+7c300001-3333-4c33-8c33-000000000001 | Calypso - Main engine oil change port and starboard - 2023-09-12
+7c300001-3333-4c33-8c33-000000000002 | Calypso - Main engine oil change port and starboard - 2023-11-07
+7c300001-3333-4c33-8c33-000000000003 | Calypso - Main engine oil change port and starboard - 2024-01-03
+7c300001-3333-4c33-8c33-000000000004 | Calypso - Main engine oil change port and starboard - 2024-03-20
+7c300001-3333-4c33-8c33-000000000005 | Calypso - Main engine oil change port and starboard - 2024-04-25
+7c300001-3333-4c33-8c33-000000000006 | Calypso - Main engine oil change port and starboard - 2024-06-07
+7c300001-3333-4c33-8c33-000000000007 | Calypso - Main engine oil change port and starboard - 2024-07-16
+7c300001-3333-4c33-8c33-000000000008 | Calypso - Main engine oil change port and starboard - 2024-09-04
+7c300001-3333-4c33-8c33-000000000009 | Calypso - Main engine oil change port and starboard - 2024-11-06
+7c300001-3333-4c33-8c33-000000000010 | Calypso - Main engine oil change port and starboard - 2025-01-14
+7c200001-2222-4c22-8c22-000000000001 | Calypso - EPIRB check, battery good - 2024-09-01
+7c200001-2222-4c22-8c22-000000000002 | Calypso - EPIRB check, battery good - 2024-10-01
+7c200001-2222-4c22-8c22-000000000003 | Calypso - EPIRB check, battery good - 2024-11-01
+7c200001-2222-4c22-8c22-000000000004 | Calypso - EPIRB check, battery good - 2024-12-04
+7c200001-2222-4c22-8c22-000000000006 | Calypso - EPIRB check, battery good - 2025-02-24
+7c200001-2222-4c22-8c22-000000000007 | Calypso - EPIRB check, battery good - 2025-03-07
+7c200001-2222-4c22-8c22-000000000008 | Calypso - Installed new hydrostatic release - 2025-03-07
+7c200001-2222-4c22-8c22-000000000009 | Calypso - EPIRB check, all ok - 2025-04-11
+7c200001-2222-4c22-8c22-000000000010 | Calypso - EPIRB check period covered by dry dock 2025-05-01 to 2025-06-13
+7c200001-2222-4c22-8c22-000000000011 | Calypso - EPIRB check, battery good - 2025-06-28
+7c200001-2222-4c22-8c22-000000000012 | Calypso - EPIRB check, battery good - 2025-07-04
+7c200001-2222-4c22-8c22-000000000013 | Calypso - EPIRB check, battery good - 2025-08-02
+7c200001-2222-4c22-8c22-000000000014 | Calypso - EPIRB check, battery good - 2025-09-06
+7c200001-2222-4c22-8c22-000000000015 | Calypso - EPIRB check, all ok - 2025-10-16
+7c200001-2222-4c22-8c22-000000000016 | Calypso - EPIRB check, all ok - 2025-11-03
+7c100001-1111-4c11-8c11-000000000081 | Calypso - Swapped handles in starboard engine room - 2026-07-06
+7c100001-1111-4c11-8c11-000000000082 | Calypso - Flushed starboard heat exchanger with RidLine - 2026-07-09
+7c100001-1111-4c11-8c11-000000000083 | Calypso - Repaired leaking sea strainer, missing nylon washer - 2026-07-12
+7c100001-1111-4c11-8c11-000000000084 | Calypso - Repaired door latch at port entry - 2026-07-18
+7c100001-1111-4c11-8c11-000000000085 | Calypso - Installed vanity cover on second deck - 2026-07-18
+7c100001-1111-4c11-8c11-000000000086 | Calypso - Removed broken swim step and installed repaired step - 2026-07-20
+7c100001-1111-4c11-8c11-000000000087 | Calypso - Changed reverse osmosis water filters - 2026-07-20
+7c100001-1111-4c11-8c11-000000000089 | Calypso - Slip loading ramp emergency modification mockup - 2026-07-27
+7c100001-1111-4c11-8c11-000000000090 | Calypso - Slip loading ramp emergency modification completed - 2026-07-31
+7c100001-1111-4c11-8c11-000000000092 | Calypso - Primed fuel and started port generator - 2026-07-31
+7c100001-1111-4c11-8c11-000000000093 | Calypso - Started gate repair and modifications to port crew quarters - 2026-08-02
+7c100001-1111-4c11-8c11-000000000094 | Calypso - Replaced starboard raw water hose to exhaust before trip - 2026-08-03
+7c100001-1111-4c11-8c11-000000000095 | Calypso - Port fresh water pump replacement - 2026-08-03
+7c100001-1111-4c11-8c11-000000000096 | Calypso - Table deck lights changed to red LED - 2026-08-07
+7c100001-1111-4c11-8c11-000000000097 | Calypso - Primed and painted port wall for gate - 2026-08-09
+7c100001-1111-4c11-8c11-000000000098 | Calypso - Replaced number two and three fans in port engine room - 2026-08-17
+7c100001-1111-4c11-8c11-000000000066 | Calypso - Replaced trim in ADA bathroom - 2026-06-13
+7c100001-1111-4c11-8c11-000000000067 | Calypso - Designed battery charger plan for fan and Fireboy 24v system - 2026-06-13
+7c100001-1111-4c11-8c11-000000000068 | Calypso - Installed new proximity sensors and harness on both watertight doors - 2026-06-19
+7c100001-1111-4c11-8c11-000000000069 | Calypso - Installed new tire for slip - 2026-06-20
+7c100001-1111-4c11-8c11-000000000070 | Calypso - Removed railing on dock for repairs - 2026-06-20
+7c100001-1111-4c11-8c11-000000000071 | Calypso - Repaired leaking wet exhaust hose with proper size clamps - 2026-06-20
+7c100001-1111-4c11-8c11-000000000072 | Calypso - Repaired port fuel level indicator - 2026-06-22
+7c100001-1111-4c11-8c11-000000000074 | Calypso - Women's bathroom soap dispenser replacement - 2026-06-22
+7c100001-1111-4c11-8c11-000000000075 | Calypso - Air freshener replacements in heads - 2026-06-26
+7c100001-1111-4c11-8c11-000000000076 | Calypso - Designed and installed 15 inch bar sink and drain system - 2026-06-27
+7c100001-1111-4c11-8c11-000000000077 | Calypso - Starboard generator oil change and fuel filter service - 2026-06-28
+7c100001-1111-4c11-8c11-000000000078 | Calypso - Replaced shower ball valve with 316 stainless - 2026-06-28
+7c100001-1111-4c11-8c11-000000000079 | Calypso - Replaced fasteners on slip sign with 316 stainless - 2026-07-04
+7c100001-1111-4c11-8c11-000000000080 | Calypso - Replaced reflective tape on glass bottom entry - 2026-07-05
+7c100001-1111-4c11-8c11-000000000051 | Calypso - Rewired women's head, removed nest of butt connectors - 2026-05-26
+7c100001-1111-4c11-8c11-000000000052 | Calypso - Starboard generator oil change with fuel filter - 2026-05-29
+7c100001-1111-4c11-8c11-000000000053 | Calypso - ADA bathroom hand dryer - 2026-05-29
+7c100001-1111-4c11-8c11-000000000054 | Calypso - Rudder cylinder fittings cleaned, corrosion blocked and wrapped - 2026-05-30
+7c100001-1111-4c11-8c11-000000000056 | Calypso - Orbital steering pump replacement and vacuum bleed - 2026-06-01
+7c100001-1111-4c11-8c11-000000000057 | Calypso - Generator pulley cover installation - 2026-06-03
+7c100001-1111-4c11-8c11-000000000058 | Calypso - Water tight door proximity sensor diagnostic and parts order - 2026-06-03
+7c100001-1111-4c11-8c11-000000000059 | Calypso - Port engine room and starboard lazarette bilge pumps replaced - 2026-06-03
+7c100001-1111-4c11-8c11-000000000060 | Calypso - ADA push button replaced with marine grade - 2026-06-06
+7c100001-1111-4c11-8c11-000000000061 | Calypso - ADA flush valve rewired with corrosion block and heat shrink - 2026-06-07
+7c100001-1111-4c11-8c11-000000000062 | Calypso - Strapped table to post on second deck - 2026-06-07
+7c100001-1111-4c11-8c11-000000000064 | Calypso - Made custom slider for front access door - 2026-06-08
+7c100001-1111-4c11-8c11-000000000065 | Calypso - Replaced air fresheners in bathrooms - 2026-06-08
+7c100001-1111-4c11-8c11-000000000035 | Calypso - Tightened soft hatch bolts - 2026-05-02
+7c100001-1111-4c11-8c11-000000000036 | Calypso - Hose reel to black hose made safe - 2026-05-04
+7c100001-1111-4c11-8c11-000000000037 | Calypso - Table number 9 helicoil repair - 2026-05-08
+7c100001-1111-4c11-8c11-000000000038 | Calypso - Added half gallon 15/40 to main engine - 2026-05-09
+7c100001-1111-4c11-8c11-000000000039 | Calypso - Cleaned both transmissions to identify leaks, oil found low - 2026-05-09
+7c100001-1111-4c11-8c11-000000000040 | Calypso - Propeller shaft static strip - 2026-05-16
+7c100001-1111-4c11-8c11-000000000041 | Calypso - Clocked turbo for proper fitment of aftercooler hose - 2026-05-16
+7c100001-1111-4c11-8c11-000000000042 | Calypso - ADA head plumbing access panel replacement - 2026-05-16
+7c100001-1111-4c11-8c11-000000000043 | Calypso - Port engine checked hot and low, added 1 gallon 15/40 - 2026-05-17
+7c100001-1111-4c11-8c11-000000000045 | Calypso - Custom fabrication of head button panels - 2026-05-17
+7c100001-1111-4c11-8c11-000000000046 | Calypso - Port window weather seal repair - 2026-05-18
+7c100001-1111-4c11-8c11-000000000047 | Calypso - Port third deck turnbuckle repair - 2026-05-18
+7c100001-1111-4c11-8c11-000000000048 | Calypso - Installed custom head flush button panels - 2026-05-22
+7c100001-1111-4c11-8c11-000000000049 | Calypso - Added half gallon 15/40 to main engine - 2026-05-24
+7c100001-1111-4c11-8c11-000000000050 | Calypso - Removed adhesive residue and old signage from TV and bathroom areas - 2026-05-25
+7c100001-1111-4c11-8c11-000000000019 | Calypso - EPIRB test all ok - 2026-01-10
+7c100001-1111-4c11-8c11-000000000020 | Calypso - Replaced main engine CLU logic board - 2026-01-24
+7c100001-1111-4c11-8c11-000000000021 | Calypso - Racor filters port and starboard generators - 2026-01-30
+7c100001-1111-4c11-8c11-000000000023 | Calypso - Main engine fuel filters - 2026-03-02
+7c100001-1111-4c11-8c11-000000000024 | Calypso - Replaced starboard alternator on main engine - 2026-03-06
+7c100001-1111-4c11-8c11-000000000026 | Calypso - Removed and replaced main engine heat exchanger - 2026-03-15
+7c100001-1111-4c11-8c11-000000000027 | Calypso - Changed battery on crew quarters life ring light - 2026-04-01
+7c100001-1111-4c11-8c11-000000000028 | Calypso - Replaced main engine starter batteries and alternator, isolated crossover - 2026-04-18
+7c100001-1111-4c11-8c11-000000000030 | Calypso - Resealed soft hatch with silicone - 2026-04-26
+7c100001-1111-4c11-8c11-000000000031 | Calypso - Nissan battery diagnosis and replacement - 2026-04-26
+7c100001-1111-4c11-8c11-000000000032 | Calypso - Starboard dock cleat anchor repair - 2026-04-26
+7c100001-1111-4c11-8c11-000000000033 | Calypso - Loading ramp repair - 2026-04-30
+7c100001-1111-4c11-8c11-000000000034 | Calypso - Main engine oil service port and starboard - 2026-05-06
+7c100001-1111-4c11-8c11-000000000001 | Calypso - Replaced spectra line on dive step - 2023-10-05
+7c100001-1111-4c11-8c11-000000000002 | Calypso - Replaced chain on Makena block - 2023-10-09
+7c100001-1111-4c11-8c11-000000000003 | Calypso - Secured port outboard transmission mount found backed off - 2024-01-29
+7c100001-1111-4c11-8c11-000000000004 | Calypso - Replaced fuel lift pump - 2024-03-31
+7c100001-1111-4c11-8c11-000000000005 | Calypso - Cleaned generator water strainer, gasket needed - 2024-04-28
+7c100001-1111-4c11-8c11-000000000006 | Calypso - Added chain and shackles to Makena block - 2024-07-29
+7c100001-1111-4c11-8c11-000000000007 | Calypso - Generator impeller change - 2024-08-20
+7c100001-1111-4c11-8c11-000000000008 | Calypso - Topped transmission oil both sides, added generator oil, cleaned strainer - 2024-09-01
+7c100001-1111-4c11-8c11-000000000009 | Calypso - EPIRB test, all ok - 2024-09-02
+7c100001-1111-4c11-8c11-000000000010 | Calypso - Oil change - 2024-09-04
+7c100001-1111-4c11-8c11-000000000011 | Calypso - Changed port and starboard air cleaners - 2024-09-16
+7c100001-1111-4c11-8c11-000000000012 | Calypso - Replaced aft inboard and outboard engine mounts - 2024-12-03
+7c100001-1111-4c11-8c11-000000000013 | Calypso - Added ball valve clean outs to shaft seal lubrication lines - 2024-12-10
+7c100001-1111-4c11-8c11-000000000014 | Calypso - Changed heat exchanger on generator - 2025-01-01
+7c100001-1111-4c11-8c11-000000000015 | Calypso - Starboard heat exchanger impeller change - 2025-08-05
+7c100001-1111-4c11-8c11-000000000016 | Calypso - Replaced main engine sea water pump - 2025-10-20
+7c100001-1111-4c11-8c11-000000000017 | Calypso - Replaced sea water pump discharge hose to heat exchanger - 2025-11-20
+7c100001-1111-4c11-8c11-000000000018 | Calypso - Removed and replaced shaft seal to Henley - 2025-12-15
+7b700001-7777-4b77-8b77-000000000001 | Malolo - Replaced all high water alarm and automatic bilge pump wiring - 2024-10-15
+7b700001-7777-4b77-8b77-000000000002 | Malolo - Service port and starboard engine batteries - 2024-12-03
+7b700001-7777-4b77-8b77-000000000003 | Malolo - Load test found faulty battery, R&R starboard main engine battery - 2025-04-30
+7b700001-7777-4b77-8b77-000000000005 | Malolo - Replaced starboard alternator, charging checked at 13.7v - 2026-08-14
+7b800001-8888-4b88-8b88-000000000001 | Malolo - Replace port steering ram - 2024-10-15
+7b800001-8888-4b88-8b88-000000000002 | Malolo - Checked rudder smooth operation and centering - 2026-07-26
+7b900001-9999-4b99-8b99-000000000001 | Malolo - Ran fire and crash pumps - 2026-07-26
+7b500001-5555-4b55-8b55-000000000001 | Malolo - R&R Racors before morning trip - 2024-03-27
+7b500001-5555-4b55-8b55-000000000002 | Malolo - R&R Racors port and starboard - 2024-05-23
+7b500001-5555-4b55-8b55-000000000003 | Malolo - R&R secondary fuel filters port and starboard - 2024-06-07
+7b500001-5555-4b55-8b55-000000000004 | Malolo - R&R Racors port and starboard - 2024-07-18
+7b500001-5555-4b55-8b55-000000000005 | Malolo - R&R Racors port and starboard - 2025-02-25
+7b500001-5555-4b55-8b55-000000000006 | Malolo - R&R secondary fuel filters port and starboard - 2025-02-28
+7b500001-5555-4b55-8b55-000000000007 | Malolo - R&R secondary fuel filters port and starboard - 2025-10-02
+7b500001-5555-4b55-8b55-000000000008 | Malolo - R&R Racors port and starboard - 2025-10-02
+7b600001-6666-4b66-8b66-000000000002 | Malolo - Raw water impellers replaced port and starboard - 2024-06-24
+7b600001-6666-4b66-8b66-000000000003 | Malolo - Raw water impellers replaced, starboard difficult to remove - 2024-11-20
+7b600001-6666-4b66-8b66-000000000004 | Malolo - R&R raw water impellers port and starboard - 2025-05-01
+7b600001-6666-4b66-8b66-000000000005 | Malolo - R&R raw water impellers port and starboard - 2025-08-29
+7b600001-6666-4b66-8b66-000000000006 | Malolo - R&R raw water impellers port and starboard - 2025-12-17
+7b300001-3333-4b33-8b33-000000000008 | Malolo - Main engine oil and filter service port and starboard - 2025-04-11
+7b300001-3333-4b33-8b33-000000000009 | Malolo - Main engine oil and filter service port and starboard - 2025-06-03
+7b300001-3333-4b33-8b33-000000000010 | Malolo - Main engine oil and filter service, interval overrun - 2025-10-01
+7b300001-3333-4b33-8b33-000000000011 | Malolo - Main engine oil and filter service port and starboard - 2025-12-05
+7b300001-3333-4b33-8b33-000000000012 | Malolo - Main engine oil and filter service port and starboard - 2026-02-17
+7b300001-3333-4b33-8b33-000000000013 | Malolo - Main engine oil and filter service port and starboard - 2026-04-21
+7b300001-3333-4b33-8b33-000000000014 | Malolo - Engine oil change and filter replacement - 2026-08-02
+7b400001-4444-4b44-8b44-000000000002 | Malolo - Transmission oil service port and starboard - 2024-06-01
+7b400001-4444-4b44-8b44-000000000004 | Malolo - Replaced starboard transmission oil cooler - 2024-11-19
+7b400001-4444-4b44-8b44-000000000005 | Malolo - Replaced port oil cooler and flushed transmission 4x - 2025-06-08
+7b400001-4444-4b44-8b44-000000000006 | Malolo - Transmission oil service and filter element clean - 2025-10-24
+7b400001-4444-4b44-8b44-000000000007 | Malolo - Transmission oil service 1.8L per side 30W Delo 400 - 2026-07-05
+7b200001-2222-4b22-8b22-000000000017 | Malolo - EPIRB inspection and test - 2026-01-01
+7b200001-2222-4b22-8b22-000000000018 | Malolo - EPIRB inspection and test - 2026-02-16
+7b200001-2222-4b22-8b22-000000000019 | Malolo - EPIRB inspection and test - 2026-03-24
+7b200001-2222-4b22-8b22-000000000020 | Malolo - EPIRB inspection and test - 2026-04-13
+7b200001-2222-4b22-8b22-000000000021 | Malolo - EPIRB inspection and test - 2026-05-01
+7b200001-2222-4b22-8b22-000000000022 | Malolo - EPIRB inspection and test - 2026-06-01
+7b200001-2222-4b22-8b22-000000000023 | Malolo - EPIRB test pass, hydrostatic release expires 2027-08 - 2026-07-25
+7b300001-3333-4b33-8b33-000000000001 | Malolo - Main engine oil and filter service - 2024-01-03
+7b300001-3333-4b33-8b33-000000000002 | Malolo - Main engine oil and filter service port and starboard - 2024-03-21
+7b300001-3333-4b33-8b33-000000000004 | Malolo - Main engine oil and filter service port and starboard - 2024-07-10
+7b300001-3333-4b33-8b33-000000000005 | Malolo - Main engine oil and filter service port and starboard - 2024-09-06
+7b300001-3333-4b33-8b33-000000000006 | Malolo - Main engine oil and filter service port and starboard - 2024-12-03
+7b300001-3333-4b33-8b33-000000000007 | Malolo - Main engine oil and filter service port and starboard - 2025-02-14
+7b200001-2222-4b22-8b22-000000000001 | Malolo - EPIRB check at COI inspection - 2024-09-05
+7b200001-2222-4b22-8b22-000000000002 | Malolo - EPIRB inspection and test deployment - 2024-10-30
+7b200001-2222-4b22-8b22-000000000003 | Malolo - EPIRB inspection and test deployment - 2024-11-12
+7b200001-2222-4b22-8b22-000000000004 | Malolo - EPIRB inspection and test deployment - 2024-12-03
+7b200001-2222-4b22-8b22-000000000005 | Malolo - EPIRB inspection and test deployment - 2025-01-13
+7b200001-2222-4b22-8b22-000000000006 | Malolo - EPIRB inspection and test deployment - 2025-02-13
+7b200001-2222-4b22-8b22-000000000007 | Malolo - EPIRB inspection and test - 2025-03-24
+7b200001-2222-4b22-8b22-000000000008 | Malolo - EPIRB inspection and test - 2025-04-11
+7b200001-2222-4b22-8b22-000000000009 | Malolo - EPIRB inspection and test - 2025-05-12
+7b200001-2222-4b22-8b22-000000000010 | Malolo - EPIRB inspection and test, battery expiry noted - 2025-06-24
+7b200001-2222-4b22-8b22-000000000011 | Malolo - EPIRB inspection and test - 2025-07-28
+7b200001-2222-4b22-8b22-000000000012 | Malolo - EPIRB inspection and test - 2025-08-18
+7b200001-2222-4b22-8b22-000000000013 | Malolo - EPIRB inspection and test, registration expiry 2026-01-22 - 2025-09-09
+7b200001-2222-4b22-8b22-000000000014 | Malolo - EPIRB inspection and test - 2025-10-10
+7b200001-2222-4b22-8b22-000000000015 | Malolo - EPIRB inspection and test - 2025-11-18
+7b200001-2222-4b22-8b22-000000000016 | Malolo - EPIRB inspection, new cert sticker, registration to 2027-11-24 - 2025-12-11
+7b100001-1111-4b11-8b11-000000000062 | Malolo - Replaced starboard primer housing filter and fuel water sensor - 2026-06-28
+7b100001-1111-4b11-8b11-000000000063 | Malolo - Crash pump bracket modified and reinstalled with proper belt tension - 2026-06-29
+7b100001-1111-4b11-8b11-000000000064 | Malolo - Temporary repair of broken dock ramp railing - 2026-07-14
+7b100001-1111-4b11-8b11-000000000065 | Malolo - Replaced IPE board for benches - 2026-07-20
+7b100001-1111-4b11-8b11-000000000066 | Malolo - Delivered and pumped fuel into boat - 2026-07-24
+7b100001-1111-4b11-8b11-000000000067 | Malolo - Attached anchor and chain to mooring block, reset block - 2026-07-24
+7b100001-1111-4b11-8b11-000000000068 | Malolo - Crash and fire pump test - 2026-07-26
+7b100001-1111-4b11-8b11-000000000069 | Malolo - Sea strainer replacements - 2026-08-02
+7b100001-1111-4b11-8b11-000000000070 | Malolo - Starboard crash pump adjustment - 2026-08-09
+7b100001-1111-4b11-8b11-000000000071 | Malolo - Replaced dock rigging and tires, ran storm surge bow line - 2026-08-14
+7b100001-1111-4b11-8b11-000000000072 | Malolo - Replaced port main anchor tire and starboard backup tire safety chain - 2026-08-15
+7b100001-1111-4b11-8b11-000000000047 | Malolo - Checked battery water, tightened house battery connections - 2026-05-31
+7b100001-1111-4b11-8b11-000000000048 | Malolo - Made and installed bushing for loading ramp hinge - 2026-06-01
+7b100001-1111-4b11-8b11-000000000049 | Malolo - Boat ramp pulled for weld repair and reinstalled - 2026-06-05
+7b100001-1111-4b11-8b11-000000000050 | Malolo - Removed bad 24v shower pump, installed 12v pump found bad - 2026-06-06
+7b100001-1111-4b11-8b11-000000000051 | Malolo - Installed temporary 24v shower pump, ordered 12v replacement - 2026-06-07
+7b100001-1111-4b11-8b11-000000000052 | Malolo - Checked oil leak port engine, confirmed oil pan leak - 2026-06-08
+7b100001-1111-4b11-8b11-000000000053 | Malolo - Coordinated captains on squaring boat to mooring block - 2026-06-08
+7b100001-1111-4b11-8b11-000000000054 | Malolo - Oil changes port and starboard - 2026-06-12
+7b100001-1111-4b11-8b11-000000000055 | Malolo - Repair of port side head flush switch - 2026-06-13
+7b100001-1111-4b11-8b11-000000000056 | Malolo - Crash pump adjusted, welding still needed - 2026-06-13
+7b100001-1111-4b11-8b11-000000000057 | Malolo - Replace 12v shower pump - 2026-06-22
+7b100001-1111-4b11-8b11-000000000058 | Malolo - Removed and reinstalled port crash pump for rewelding - 2026-06-22
+7b100001-1111-4b11-8b11-000000000059 | Malolo - Replaced Parker water separator and Yanmar fuel filters - 2026-06-25
+7b100001-1111-4b11-8b11-000000000060 | Malolo - Delivered liquor license - 2026-06-27
+7b100001-1111-4b11-8b11-000000000061 | Malolo - Starboard engine stalling after fuel filter change, checked for leaks and primed - 2026-06-27
+7b100001-1111-4b11-8b11-000000000034 | Malolo - Service turbo intake manifold and replace filter element - 2025-12-17
+7b100001-1111-4b11-8b11-000000000035 | Malolo - Yearly fire inspection - 2026-04-16
+7b100001-1111-4b11-8b11-000000000036 | Malolo - Port life jacket sign installed on bench - 2026-04-26
+7b100001-1111-4b11-8b11-000000000037 | Malolo - Custom hose reel modification - 2026-04-26
+7b100001-1111-4b11-8b11-000000000038 | Malolo - Replace port lazarette high water switch - 2026-05-01
+7b100001-1111-4b11-8b11-000000000039 | Malolo - Port midship bilge pump replacement - 2026-05-09
+7b100001-1111-4b11-8b11-000000000041 | Malolo - Custom head flush panel fabrication - 2026-05-17
+7b100001-1111-4b11-8b11-000000000042 | Malolo - Replace more clamps on port side main engine - 2026-05-22
+7b100001-1111-4b11-8b11-000000000043 | Malolo - Repaired leaking head strainer causing water leak under bar - 2026-05-25
+7b100001-1111-4b11-8b11-000000000044 | Malolo - Replaced port bow and starboard lazarette float switches - 2026-05-28
+7b100001-1111-4b11-8b11-000000000045 | Malolo - Repaired coolant leak on starboard engine drain fill plug - 2026-05-29
+7b100001-1111-4b11-8b11-000000000046 | Malolo - Topped fluid, centered rudders, found leak on hose behind helm - 2026-05-29
+7b100001-1111-4b11-8b11-000000000016 | Malolo - R&R starboard muffler - 2024-09-17
+7b100001-1111-4b11-8b11-000000000017 | Malolo - Service starboard main engine battery - 2024-09-17
+7b100001-1111-4b11-8b11-000000000018 | Malolo - Replace forward deck life-lines - 2024-09-17
+7b100001-1111-4b11-8b11-000000000019 | Malolo - R&R port head light fixture - 2024-12-03
+7b100001-1111-4b11-8b11-000000000020 | Malolo - R&R starboard shaft saver, adjust shaft seal - 2024-12-11
+7b100001-1111-4b11-8b11-000000000021 | Malolo - R&R port side prop due to bent blade - 2025-01-14
+7b100001-1111-4b11-8b11-000000000022 | Malolo - Replace bad bow gate lifelines port and starboard - 2025-01-14
+7b100001-1111-4b11-8b11-000000000023 | Malolo - R&R port lazarette bilge float switch - 2025-01-24
+7b100001-1111-4b11-8b11-000000000024 | Malolo - Service and clean sea strainers, replace baskets - 2025-02-06
+7b100001-1111-4b11-8b11-000000000025 | Malolo - Clean and degrease port turbo intake, R&R foam filter - 2025-02-14
+7b100001-1111-4b11-8b11-000000000026 | Malolo - R&R port engine room bilge pump - 2025-02-14
+7b100001-1111-4b11-8b11-000000000027 | Malolo - R&R port drive-shaft after log strike - 2025-02-19
+7b100001-1111-4b11-8b11-000000000028 | Malolo - R&R starboard overboard pump-out pump - 2025-02-19
+7b100001-1111-4b11-8b11-000000000029 | Malolo - R&R port shaft seal - 2025-02-22
+7b100001-1111-4b11-8b11-000000000030 | Malolo - R&R port alternator and voltage regulator - 2025-05-12
+7b100001-1111-4b11-8b11-000000000031 | Malolo - R&R port steering ram, top fluid and center rudders - 2025-09-05
+7b100001-1111-4b11-8b11-000000000032 | Malolo - R&R port 4 inch wet exhaust hose - 2025-12-17
+7b100001-1111-4b11-8b11-000000000033 | Malolo - R&R port crash pump drive belt - 2025-12-17
+7b100001-1111-4b11-8b11-000000000001 | Malolo - R&R port transmission cooler and flush 5x - 2023-11-29
+7b100001-1111-4b11-8b11-000000000002 | Malolo - Connected bonding wire to oil coolers and engines both sides - 2023-12-19
+7b100001-1111-4b11-8b11-000000000003 | Malolo - Replaced close nipple port side cooler hose - 2023-12-24
+7b100001-1111-4b11-8b11-000000000004 | Malolo - Main engine oil service port and starboard - 2024-01-03
+7b100001-1111-4b11-8b11-000000000005 | Malolo - Service raw water pumps port and starboard - 2024-01-18
+7b100001-1111-4b11-8b11-000000000006 | Malolo - Rewired starboard bow and port mid-space float switches - 2024-01-24
+7b100001-1111-4b11-8b11-000000000007 | Malolo - R&R bad starboard 4 inch wet exhaust hose - 2024-02-13
+7b100001-1111-4b11-8b11-000000000008 | Malolo - R&R port air filter element - 2024-02-14
+7b100001-1111-4b11-8b11-000000000009 | Malolo - Repaired bad wiring on starboard high water alarms - 2024-02-24
+7b100001-1111-4b11-8b11-000000000010 | Malolo - R&R drive-shaft zincs, scrub hulls and running gear - 2024-03-07
+7b100001-1111-4b11-8b11-000000000011 | Malolo - Service main engines port and starboard - 2024-04-11
+7b100001-1111-4b11-8b11-000000000012 | Malolo - R&R starboard engine room bilge pump - 2024-04-26
+7b100001-1111-4b11-8b11-000000000013 | Malolo - R&R starboard lazarette float switch - 2024-06-01
+7b100001-1111-4b11-8b11-000000000014 | Malolo - R&R port side air filter element - 2024-08-01
+7b100001-1111-4b11-8b11-000000000015 | Malolo - R&R starboard crash and fire pump - 2024-09-03
+7a500001-5555-4a55-8a55-000000000001 | Quicksilver - Batteries serviced, water added both sides - 2024-01-15
+7a500001-5555-4a55-8a55-000000000002 | Quicksilver - Batteries serviced, water added both sides - 2024-02-03
+7a500001-5555-4a55-8a55-000000000003 | Quicksilver - Replaced crank batteries, 8D flooded Napa Commercial - 2024-02-16
+7a500001-5555-4a55-8a55-000000000004 | Quicksilver - Replaced main inverter with unit pulled from Calypso - 2024-03-07
+7a500001-5555-4a55-8a55-000000000005 | Quicksilver - Added water to lazarette batteries - 2024-06-18
+7a500001-5555-4a55-8a55-000000000006 | Quicksilver - Added water to lazarette batteries - 2024-08-24
+7a500001-5555-4a55-8a55-000000000007 | Quicksilver - Main engine batteries serviced, water added - 2025-03-22
+7a400001-4444-4a44-8a44-000000000002 | Quicksilver - Fuel filter service - 2024-05-29
+7a400001-4444-4a44-8a44-000000000003 | Quicksilver - Racors changed only - 2024-06-14
+7a400001-4444-4a44-8a44-000000000004 | Quicksilver - Fuel filters changed - 2024-06-17
+7a400001-4444-4a44-8a44-000000000005 | Quicksilver - Fuel filter service - 2025-01-29
+7a400001-4444-4a44-8a44-000000000006 | Quicksilver - Fuel filter service - 2025-03-01
+7a400001-4444-4a44-8a44-000000000007 | Quicksilver - Fuel filter service - 2025-03-30
+7a400001-4444-4a44-8a44-000000000008 | Quicksilver - Fuel filter service - 2025-05-04
+7a400001-4444-4a44-8a44-000000000009 | Quicksilver - Fuel filter service - 2025-08-18
+7a400001-4444-4a44-8a44-000000000010 | Quicksilver - Fuel filter service - 2026-01-03
+7a400001-4444-4a44-8a44-000000000011 | Quicksilver - Starboard fuel filter service - 2026-01-30
+7a400001-4444-4a44-8a44-000000000012 | Quicksilver - Port fuel filter service - 2026-01-31
+7a400001-4444-4a44-8a44-000000000013 | Quicksilver - Starboard fuel filter service - 2026-02-28
+7a400001-4444-4a44-8a44-000000000014 | Quicksilver - Port fuel filter service - 2026-03-01
+7a400001-4444-4a44-8a44-000000000015 | Quicksilver - Fuel filter service - 2026-04-08
+7a400001-4444-4a44-8a44-000000000016 | Quicksilver - EPIRB monthly check - 2024-11-22
+7a400001-4444-4a44-8a44-000000000017 | Quicksilver - EPIRB monthly check - 2024-12-08
+7a400001-4444-4a44-8a44-000000000020 | Quicksilver - EPIRB monthly check - 2025-09-15
+7a400001-4444-4a44-8a44-000000000021 | Quicksilver - EPIRB monthly check - 2025-10-01
+7a400001-4444-4a44-8a44-000000000022 | Quicksilver - EPIRB monthly check - 2025-12-24
+7a400001-4444-4a44-8a44-000000000023 | Quicksilver - EPIRB monthly check - 2026-01-24
+7a400001-4444-4a44-8a44-000000000024 | Quicksilver - EPIRB monthly check - 2026-02-25
+7a400001-4444-4a44-8a44-000000000025 | Quicksilver - EPIRB monthly check - 2026-03-15
+7a400001-4444-4a44-8a44-000000000026 | Quicksilver - EPIRB monthly check - 2026-04-12
+7a400001-4444-4a44-8a44-000000000027 | Quicksilver - EPIRB monthly check - 2026-05-13
+7a400001-4444-4a44-8a44-000000000028 | Quicksilver - EPIRB monthly check - 2026-06-20
+7a400001-4444-4a44-8a44-000000000029 | Quicksilver - EPIRB monthly check - 2026-07-13
+7a400001-4444-4a44-8a44-000000000030 | Quicksilver - EPIRB monthly check - 2026-08-07
+7a300001-3333-4a33-8a33-000000000001 | Quicksilver - Generator oil change - 2024-01-23
+7a300001-3333-4a33-8a33-000000000002 | Quicksilver - Generator oil change - 2024-03-23
+7a300001-3333-4a33-8a33-000000000003 | Quicksilver - Generator oil change and raw water strainer cleaned - 2024-07-03
+7a300001-3333-4a33-8a33-000000000004 | Quicksilver - Generator oil change - 2024-08-24
+7a300001-3333-4a33-8a33-000000000005 | Quicksilver - Generator oil change - 2024-10-19
+7a300001-3333-4a33-8a33-000000000006 | Quicksilver - Generator oil change and fuel filter change - 2025-05-28
+7a300001-3333-4a33-8a33-000000000007 | Quicksilver - Generator oil and filter change - 2025-08-17
+7a300001-3333-4a33-8a33-000000000008 | Quicksilver - Generator oil change - 2026-07-16
+7a300001-3333-4a33-8a33-000000000010 | Quicksilver - Removed and replaced faulty transmission cooler - 2024-04-12
+7a300001-3333-4a33-8a33-000000000012 | Quicksilver - Installed Twin Disc module - 2024-05-13
+7a300001-3333-4a33-8a33-000000000014 | Quicksilver - Installed FEMA valve for port forward shift slot - 2024-08-15
+7a300001-3333-4a33-8a33-000000000015 | Quicksilver - Transmission oil change, 2 gallons each side - 2025-01-24
+7a300001-3333-4a33-8a33-000000000016 | Quicksilver - Transmission oil change - 2025-09-27
+7a300001-3333-4a33-8a33-000000000017 | Quicksilver - Transmission oil change - 2026-04-10
+7a300001-3333-4a33-8a33-000000000018 | Quicksilver - Generator impeller changed - 2024-08-11
+7a300001-3333-4a33-8a33-000000000019 | Quicksilver - Main engine impellers changed - 2025-05-14
+7a300001-3333-4a33-8a33-000000000020 | Quicksilver - Shaft zincs replaced - 2025-05-16
+7a300001-3333-4a33-8a33-000000000021 | Quicksilver - BF60 Honda auxiliary engine oil service - 2024-11-12
+7a300001-3333-4a33-8a33-000000000022 | Quicksilver - BF60 Honda added 1 quart oil - 2025-03-25
+7a300001-3333-4a33-8a33-000000000023 | Quicksilver - BF60 Honda added 3/4 quart oil - 2026-01-03
+7a200001-2222-4a22-8a22-000000000001 | Quicksilver - Main engine oil service - 2024-01-14
+7a200001-2222-4a22-8a22-000000000002 | Quicksilver - Main engine oil service - 2024-03-15
+7a200001-2222-4a22-8a22-000000000003 | Quicksilver - Main engine oil service - 2024-06-14
+7a200001-2222-4a22-8a22-000000000004 | Quicksilver - Main engine oil service - 2024-09-06
+7a200001-2222-4a22-8a22-000000000005 | Quicksilver - Main engine oil change with oil samples collected - 2024-12-12
+7a200001-2222-4a22-8a22-000000000006 | Quicksilver - Main engine oil changes, 14 gallons each side - 2025-01-16
+7a200001-2222-4a22-8a22-000000000007 | Quicksilver - Main engine oil change - 2025-02-16
+7a200001-2222-4a22-8a22-000000000008 | Quicksilver - Main engine oil change - 2025-03-15
+7a200001-2222-4a22-8a22-000000000009 | Quicksilver - Main engine oil change - 2025-04-15
+7a200001-2222-4a22-8a22-000000000011 | Quicksilver - Main engine oil change - 2025-06-20
+7a200001-2222-4a22-8a22-000000000012 | Quicksilver - Starboard main engine oil change - 2025-12-20
+7a200001-2222-4a22-8a22-000000000013 | Quicksilver - Port main engine oil change - 2025-12-21
+7a200001-2222-4a22-8a22-000000000014 | Quicksilver - Added 1 gallon oil, starboard - 2026-01-08
+7a200001-2222-4a22-8a22-000000000015 | Quicksilver - Starboard main engine oil change - 2026-01-30
+7a200001-2222-4a22-8a22-000000000016 | Quicksilver - Port main engine oil change - 2026-01-31
+7a200001-2222-4a22-8a22-000000000017 | Quicksilver - Starboard main engine oil change - 2026-02-28
+7a200001-2222-4a22-8a22-000000000018 | Quicksilver - Port main engine oil change - 2026-03-01
+7a200001-2222-4a22-8a22-000000000019 | Quicksilver - Main engine oil change both sides - 2026-04-04
+7a200001-2222-4a22-8a22-000000000020 | Quicksilver - Oil filters and fuel filters changed - 2026-07-16
+7a200001-2222-4a22-8a22-000000000021 | Quicksilver - Oil sheet row with no recorded work - 2026-07-20
+7a100001-1111-4a11-8a11-000000000025 | Quicksilver - Added 1.5 quarts oil, starboard - 2024-11-27
+7a100001-1111-4a11-8a11-000000000026 | Quicksilver - Main engine oil change - 2024-12-12
+7a100001-1111-4a11-8a11-000000000027 | Quicksilver - Main engine batteries serviced - 2024-12-28
+7a100001-1111-4a11-8a11-000000000029 | Quicksilver - Added 2/3 quart 15W-40 to port main engine at low mark - 2025-01-11
+7a100001-1111-4a11-8a11-000000000030 | Quicksilver - Main engine oil change - 2025-01-16
+7a100001-1111-4a11-8a11-000000000031 | Quicksilver - Main engine fuel filter change - 2025-01-29
+7a100001-1111-4a11-8a11-000000000032 | Quicksilver - Water intake pencil zincs changed both engines - 2025-01-30
+7a100001-1111-4a11-8a11-000000000033 | Quicksilver - Added 1 gallon 15W-40 to starboard engine - 2025-02-08
+7a100001-1111-4a11-8a11-000000000034 | Quicksilver - Main engine oil change - 2025-03-15
+7a100001-1111-4a11-8a11-000000000035 | Quicksilver - Main engine oil change - 2025-04-15
+7a100001-1111-4a11-8a11-000000000036 | Quicksilver - Cleaned generator raw water strainer - 2025-05-10
+7a100001-1111-4a11-8a11-000000000037 | Quicksilver - Cleaned all raw water strainers and replaced baskets - 2025-05-10
+7a100001-1111-4a11-8a11-000000000038 | Quicksilver - Replaced pipe clamp on port wet exhaust - 2025-05-28
+7a100001-1111-4a11-8a11-000000000039 | Quicksilver - Added 2 quarts oil, starboard - 2025-06-04
+7a100001-1111-4a11-8a11-000000000040 | Quicksilver - Strainers cleaned, fuel filters and engine zincs changed, batteries serviced - 2025-08-17
+7a100001-1111-4a11-8a11-000000000041 | Quicksilver - Fresh water filters changed - 2025-09-01
+7a100001-1111-4a11-8a11-000000000042 | Quicksilver - Changed pencil zincs in engines - 2026-02-28
+7a100001-1111-4a11-8a11-000000000043 | Quicksilver - Replaced lower starboard water exchange pipe - 2026-03-01
+7a100001-1111-4a11-8a11-000000000044 | Quicksilver - Main engine raw water filters cleaned - 2026-03-19
+7a100001-1111-4a11-8a11-000000000045 | Quicksilver - Port sea water pipe bypassed with wet exhaust hose - 2026-04-26
+7a100001-1111-4a11-8a11-000000000046 | Quicksilver - Custom head flush button panel fabrication - 2026-05-17
+7a100001-1111-4a11-8a11-000000000047 | Quicksilver - Fuel fill and engine fuel pump return replumb, tank fittings resealed - 2026-06-12
+7a100001-1111-4a11-8a11-000000000048 | Quicksilver - Parts research for engine oil leak and belt squeal - 2026-06-13
+7a100001-1111-4a11-8a11-000000000049 | Quicksilver - Installed one new plexiglass window - 2026-06-19
+7a100001-1111-4a11-8a11-000000000050 | Quicksilver - Delivered three float switches - 2026-06-19
+7a100001-1111-4a11-8a11-000000000051 | Quicksilver - Diagnosed starboard engine bilge pump circuit - 2026-06-22
+7a100001-1111-4a11-8a11-000000000052 | Quicksilver - Replaced starboard engine room bilge control switch - 2026-06-26
+7a100001-1111-4a11-8a11-000000000053 | Quicksilver - Replaced starboard side plexiglass window - 2026-06-26
+7a100001-1111-4a11-8a11-000000000054 | Quicksilver - Delivered liquor license - 2026-06-29
+7a100001-1111-4a11-8a11-000000000055 | Quicksilver - Grip tape wood block for Quick South Dock ramp - 2026-07-03
+7a100001-1111-4a11-8a11-000000000056 | Quicksilver - Installed bathroom air freshener supplies - 2026-07-03
+7a100001-1111-4a11-8a11-000000000057 | Quicksilver - Dinghy steering lined and cleaned - 2026-07-05
+7a100001-1111-4a11-8a11-000000000058 | Quicksilver - Serviced all main engine batteries - 2026-08-03
+7a100001-1111-4a11-8a11-000000000059 | Quicksilver - Cleaned all sea strainers - 2026-08-19
+7a100001-1111-4a11-8a11-000000000001 | Quicksilver - Generator raw water sea strainer cleaned - 2024-01-16
+7a100001-1111-4a11-8a11-000000000003 | Quicksilver - House batteries serviced - 2024-02-03
+7a100001-1111-4a11-8a11-000000000004 | Quicksilver - Replaced exhaust gasket, turbo - 2024-02-08
+7a100001-1111-4a11-8a11-000000000005 | Quicksilver - Replaced both 8D flooded crank batteries - 2024-02-16
+7a100001-1111-4a11-8a11-000000000006 | Quicksilver - Troubleshoot and repair leaky port muffler - 2024-03-05
+7a100001-1111-4a11-8a11-000000000007 | Quicksilver - Replaced engine zincs - 2024-03-18
+7a100001-1111-4a11-8a11-000000000008 | Quicksilver - Replaced gasket in exhaust elbow - 2024-03-19
+7a100001-1111-4a11-8a11-000000000009 | Quicksilver - Replaced leaking raw water exchange pipe - 2024-03-20
+7a100001-1111-4a11-8a11-000000000010 | Quicksilver - Galley water filters replaced - 2024-03-24
+7a100001-1111-4a11-8a11-000000000011 | Quicksilver - Life raft hydrostatic releases replaced - 2024-04-08
+7a100001-1111-4a11-8a11-000000000012 | Quicksilver - Fuel filters replaced both sides - 2024-05-29
+7a100001-1111-4a11-8a11-000000000013 | Quicksilver - Installed new metal cylinders on port struts for water intake - 2024-05-29
+7a100001-1111-4a11-8a11-000000000014 | Quicksilver - Changed helm shifter to correct port rpm loss - 2024-06-23
+7a100001-1111-4a11-8a11-000000000015 | Quicksilver - Replaced bad DC lighting and fixed forward nav light wiring - 2024-07-02
+7a100001-1111-4a11-8a11-000000000016 | Quicksilver - Generator fuel filter, Racor and impeller changed - 2024-08-11
+7a100001-1111-4a11-8a11-000000000017 | Quicksilver - Replaced port transmission controller with 2.0 module - 2024-08-20
+7a100001-1111-4a11-8a11-000000000018 | Quicksilver - Generator oil change, engine room diapers, batteries serviced - 2024-08-24
+7a100001-1111-4a11-8a11-000000000019 | Quicksilver - Main engine oil change - 2024-09-06
+7a100001-1111-4a11-8a11-000000000020 | Quicksilver - Added 2 quarts oil, starboard - 2024-09-18
+7a100001-1111-4a11-8a11-000000000021 | Quicksilver - Added 1 gallon oil, starboard - 2024-10-12
+7a100001-1111-4a11-8a11-000000000022 | Quicksilver - Removed and replaced port starter - 2024-10-15
+7a100001-1111-4a11-8a11-000000000023 | Quicksilver - Generator oil change - 2024-10-19
+7a100001-1111-4a11-8a11-000000000024 | Quicksilver - Fire pump helm switch fuse changed - 2024-11-22
+3d4056c1-fdcc-481d-b7f5-083802995325 | Archived d
+118b9a5a-0425-439a-9cdd-10a2fe4ac78d | Archived duplicate import summary - 
+7d30f534-a896-4f5f-9046-29669090c097 | Calypso - Batteries and electrical history
+bc0fd092-6c82-4427-abde-be2999fb3245 | Archived dup
+c9e57ae7-bf3c-4586-be82-c84b03a26b3d | Calypso - Main engines equipment details
+4fb83038-a8c3-4e7c-b648-734debfa3d9e | Calypso - Transmission equipment details
+c04dc43b-83e7-44c4-94f5-c42472c45d2b | Calypso - Impeller and zinc equipment details
+f1c74f5c-17aa-4f64-ba22-4ff8b11061b8 | Calypso - Starboard generator equipment details
+50d240ab-35fe-4e33-9d66-eb54277be74c | Calypso - Rudder and steering equipment details
+c0796692-879e-49b3-bd4d-d4504182bb6f | Calypso - Cooling-system equipment details
+3c7427b2-475e-4add-9ed5-044a75837586 | Calypso - Fuel-system equipment details
+708cfbfd-3e99-480d-93a1-975687393bdf | Malolo - YANMAR 4LV Series operation manual
+359b69a7-b945-4124-a2be-0f9653b708bc | Calypso - Port main engine oil and filter service
+faf4ea59-49c8-42bf-b951-777251b5a317 | Malolo - Generator cooling water alarm inspection
+b1ad3c95-df4d-4f53-a35f-76409d4a2962 | Quicksilver - Bilge pump float switch replacement
+4132c0b8-acc4-497f-8d7f-f7b150797a1f | Archived duplicate import summary - 
+66496740-9f2b-48f7-a2e1-868caabbb426 | Archived duplicate import summary - 
+fd9eeae1-5576-49e3-82b0-47137dbc4550 | Archived duplicate import summary - 
+69bb7cdb-d27e-4add-8a1b-cb0e386b0526 | Archived duplicate import summary - 
+4d639baf-1f17-4ed9-881a-2bb22a65700d | Archived duplicate import summary - 
+1d1fb5fd-8c01-4768-9fdb-21ee5f2f83f9 | Archived duplicate import summary - 
+a6a41545-eb72-4e64-984a-d344b29c5034 | Archived duplicate import summary - 
+206a7d84-e010-47d9-be79-f60d03c2fdd7 | Archived duplicate import summary - 
+12705c25-76ee-498f-8ee4-e584597e8e1a | Archived duplicate import summary - 
+f07d5699-159d-4216-8d2f-ccb78f6f1e61 | Malolo - Impellers and raw-water history
+05492c4c-7487-4569-ab14-3681cf62cedf | Archived duplicate import summary - 
+6953f659-c57e-4a74-8484-db0898a2fd48 | Archived duplic
+79604ac0-e921-41dd-8595-b67dd3873a2b | Archived duplicate import summary - 
+9c5388ab-f1cc-4085-a636-8e31deb12bc9 | Archived duplicate import summary - 
+a6175b1a-67d3-404c-bc8e-3d78c4971588 | Archived duplicate import summary - 
+416f0cb8-cb6d-401b-af75-990ba28cfa47 | Archived duplicate import summary - 
+aa074cf2-744c-48eb-beb3-235f949ca41c | Quicksilver - Safety and electrical history
+fbfe06fd-8913-430d-9030-fa9f805e2c73 | Malolo - Cooling and bilge systems history
+3d71db32-5869-4507-a2e6-a34997cd292b | Quicksilver - Cooling and fuel-system history
+0c742f22-eaac-4497-aa37-6e6d5935a12b | Calypso - Isinglass repair
+492dd377-44fe-4754-990c-50c4872e8d51 | Quicksilver - Generator sea strainer basket needs replacement 
+484c2ea5-626d-4a58-87ad-111f8e4c16c3 | Malolo - tidy up the electric cabling throughout the vessel, ensuring cable runs are supported by metal supports every 24 inches.
+94464ab8-a90e-4082-af6c-591e88a96277 | Calypso - Replace winless spectra blue line
+e3b778be-0f6d-4aaa-9f8f-e9ea88456df2 | engine snapshot -
+de672112-e13d-4277-b3cb-5eead1f38df1 | Calypso - Build New cabinet cover doors
+8a8b7a8f-975b-42c6-b4d1-1170e60f069a | Calypso - Black water seeping from Ball valve

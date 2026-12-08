@@ -1,0 +1,211 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "ff03aa56-b49e-41ed-8a3b-c59c0d56ec42",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO — WORKING COMPLIANCE PDF UPLOAD — LOCKED PRODUCTION VERSION"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "8c6f1305-f543-454b-ab94-379a9966629c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "PROTECTED PRODUCTION CONFIGURATION — DO NOT MODIFY",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a85f5781-d5d0-4ea0-938c-324b679e3c1d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lock rule: verified working Frogo Compliance Library PDF upload. Do not modify unless the workspace owner explicitly requests an upload-path change and confirms that the protected configuration may be unlocked.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "25987b59-c7ca-4ea9-90ef-0a3d2596968e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Upload contract: PdfUploadSheet preserves the selected browser File, validates its PDF header, sends multipart POST through XMLHttpRequest to /api/taskade/webhooks/01KXGPXXFYC1E78DAX11PGQ6GK/run, and stores only the returned permanent Media reference.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "690b0725-cd3e-4b58-be66-d583537cb278",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Storage contract: Taskade Media plus Frogo Logs Library (TjPzMUKZ83vUSiVf), with uscgCompliance: record IDs and Complete HTML Form Data holding the permanent fileUrl and fileId. PdfViewer reopens the stored reference after the library reloads.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4dafa6b9-3764-4194-afcb-93bcb6d0e148",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Baseline recorded 2026-08-18 HST after owner-reported successful browser test. Source checksums: UscgUploadSheet 047fbaf94ea0c4aad6ff332095eb3c9967ae3357d1e34e972965f88dcc88aedc; UscgComplianceDocuments 99e3e1d3a4018aecead9ac5a444c66c5970a09935d0b91b91eb45fedfd30102c; uscgLibraryCloud fffa26dba6565e5603841e88f898067c1a5a0ef871ae834da4cba58477ea844c; PdfViewer e896da6c0d8ba1cf0aa5ba46515e9fe8b8c6c95c316ea65f61070e24d6a4b2dc; upload workflow 8950c528264ce24a9522dac7ef9362c286b474b67e6f8fd7239c146b279ae617.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "893abd6b-a760-48e7-bd66-5fd21395a51a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Active regression guards: the app rejects a non-File PDF input, a changed upload route, a non-permanent Media reference, a changed project, a changed record prefix, or any non-reference-only record write. The existing PDF preview and reload behavior remain unchanged.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "07d7c90a-6f61-48cb-977c-6581e86e1815",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Post-lock source baseline: UscgUploadSheet be79a26358ee5689738bc46db56372c031d3758f5481cd07f90fb0eb060e6ab3; UscgComplianceDocuments a082c9ba11a299f6ad71ab924635b685d6402577946514d99664efecd6b2bb41; uscgLibraryCloud 087d4bd079ee9f40f3fc971f1823e59dbd38141d220966cb9d0064b0cfd7e7e5; PdfViewer db278bdd929b8b5adb4f301cf916563db5cef4ea3be207fea84da4681865f6ec. The upload workflow checksum remains 8950c528264ce24a9522dac7ef9362c286b474b67e6f8fd7239c146b279ae617.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🖌️"
+    }
+  }
+}

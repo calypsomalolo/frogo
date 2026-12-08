@@ -1,0 +1,3448 @@
+### Available API Endpoints (OpenAPI Specification)
+```yaml
+openapi: 3.0.0
+info:
+  title: Taskade's Space API Gateway
+  description: This gateway provides access to powerful workflows that can be
+    triggered through API endpoints. Each endpoint processes input data and
+    executes sophisticated business logic to deliver real value. Integrate these
+    workflows into your website or application to build exceptional user
+    experiences and create feature-rich applications that solve real business
+    problems. Perfect for developers and AI systems building modern, connected
+    applications.
+  version: 1.0.0
+servers:
+  - url: /api/taskade
+paths:
+  /projects/izEb7h4Mv4yk3jqo/nodes:
+    get:
+      summary: 'Get all nodes in the project "Calypso / Malolo Crew Certifications"
+        (ID: izEb7h4Mv4yk3jqo)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@phn01:
+                                  type: string
+                                  title: Phone
+                                /attributes/@fod30:
+                                  type: string
+                                  oneOf:
+                                    - const: ok
+                                      title: OK
+                                    - const: warn
+                                      title: WARNING
+                                    - const: exp
+                                      title: EXPIRED
+                                  title: Food Handlers Warning
+                                /attributes/@sfty1:
+                                  type: string
+                                  title: Safety Manual Checklist
+                                  format: date-time-ixdtf
+                                /attributes/@padi1:
+                                  type: string
+                                  title: PADI Diver Cert Date
+                                  format: date-time-ixdtf
+                                /attributes/@fod01:
+                                  type: string
+                                  title: Food Handlers Cert Exp
+                                  format: date-time-ixdtf
+                                /attributes/@hire1:
+                                  type: string
+                                  title: Re/Hire Date
+                                  format: date-time-ixdtf
+                                /attributes/@cpr30:
+                                  type: string
+                                  oneOf:
+                                    - const: ok
+                                      title: OK
+                                    - const: warn
+                                      title: WARNING
+                                    - const: exp
+                                      title: EXPIRED
+                                  title: CPR Warning
+                                /attributes/@eml01:
+                                  type: string
+                                  title: Email
+                                /attributes/@cpr01:
+                                  type: string
+                                  title: CPR AED 1st Aid Exp
+                                  format: date-time-ixdtf
+                                /attributes/@capt1:
+                                  type: string
+                                  title: Captain's License Exp
+                                  format: date-time-ixdtf
+                                /attributes/@bar30:
+                                  type: string
+                                  oneOf:
+                                    - const: ok
+                                      title: OK
+                                    - const: warn
+                                      title: WARNING
+                                    - const: exp
+                                      title: EXPIRED
+                                  title: Bar Card Warning
+                                /attributes/@boat1:
+                                  type: string
+                                  title: Boat Safety Course
+                                  format: date-time-ixdtf
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                                /attributes/@pos01:
+                                  type: string
+                                  title: Position
+                                /attributes/@liq01:
+                                  type: string
+                                  title: Liquor Card Exp
+                                  format: date-time-ixdtf
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Calypso / Malolo Crew
+        Certifications" (ID: izEb7h4Mv4yk3jqo)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@phn01:
+                  type: string
+                  title: Phone
+                /attributes/@fod30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: Food Handlers Warning
+                /attributes/@sfty1:
+                  type: string
+                  title: Safety Manual Checklist
+                  format: date-time-ixdtf
+                /attributes/@padi1:
+                  type: string
+                  title: PADI Diver Cert Date
+                  format: date-time-ixdtf
+                /attributes/@fod01:
+                  type: string
+                  title: Food Handlers Cert Exp
+                  format: date-time-ixdtf
+                /attributes/@hire1:
+                  type: string
+                  title: Re/Hire Date
+                  format: date-time-ixdtf
+                /attributes/@cpr30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: CPR Warning
+                /attributes/@eml01:
+                  type: string
+                  title: Email
+                /attributes/@cpr01:
+                  type: string
+                  title: CPR AED 1st Aid Exp
+                  format: date-time-ixdtf
+                /attributes/@capt1:
+                  type: string
+                  title: Captain's License Exp
+                  format: date-time-ixdtf
+                /attributes/@bar30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: Bar Card Warning
+                /attributes/@boat1:
+                  type: string
+                  title: Boat Safety Course
+                  format: date-time-ixdtf
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@pos01:
+                  type: string
+                  title: Position
+                /attributes/@liq01:
+                  type: string
+                  title: Liquor Card Exp
+                  format: date-time-ixdtf
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/izEb7h4Mv4yk3jqo/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Calypso / Malolo Crew Certifications"
+        (ID: izEb7h4Mv4yk3jqo)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@phn01:
+                  type: string
+                  title: Phone
+                /attributes/@fod30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: Food Handlers Warning
+                /attributes/@sfty1:
+                  type: string
+                  title: Safety Manual Checklist
+                  format: date-time-ixdtf
+                /attributes/@padi1:
+                  type: string
+                  title: PADI Diver Cert Date
+                  format: date-time-ixdtf
+                /attributes/@fod01:
+                  type: string
+                  title: Food Handlers Cert Exp
+                  format: date-time-ixdtf
+                /attributes/@hire1:
+                  type: string
+                  title: Re/Hire Date
+                  format: date-time-ixdtf
+                /attributes/@cpr30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: CPR Warning
+                /attributes/@eml01:
+                  type: string
+                  title: Email
+                /attributes/@cpr01:
+                  type: string
+                  title: CPR AED 1st Aid Exp
+                  format: date-time-ixdtf
+                /attributes/@capt1:
+                  type: string
+                  title: Captain's License Exp
+                  format: date-time-ixdtf
+                /attributes/@bar30:
+                  type: string
+                  oneOf:
+                    - const: ok
+                      title: OK
+                    - const: warn
+                      title: WARNING
+                    - const: exp
+                      title: EXPIRED
+                  title: Bar Card Warning
+                /attributes/@boat1:
+                  type: string
+                  title: Boat Safety Course
+                  format: date-time-ixdtf
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@pos01:
+                  type: string
+                  title: Position
+                /attributes/@liq01:
+                  type: string
+                  title: Liquor Card Exp
+                  format: date-time-ixdtf
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Calypso / Malolo Crew Certifications"
+        (ID: izEb7h4Mv4yk3jqo)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/EpMN9nFiJMHxrYHv/nodes:
+    get:
+      summary: 'Get all nodes in the project "Calypso Crew Duty Grid" (ID:
+        EpMN9nFiJMHxrYHv)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@abnd1:
+                                  type: string
+                                  title: Abandon Ship Duty
+                                /attributes/@role1:
+                                  type: string
+                                  title: Role
+                                /attributes/@fire1:
+                                  type: string
+                                  title: Fire Duty
+                                /attributes/@mob01:
+                                  type: string
+                                  title: M.O.B. Duty
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Calypso Crew Duty Grid" (ID:
+        EpMN9nFiJMHxrYHv)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@abnd1:
+                  type: string
+                  title: Abandon Ship Duty
+                /attributes/@role1:
+                  type: string
+                  title: Role
+                /attributes/@fire1:
+                  type: string
+                  title: Fire Duty
+                /attributes/@mob01:
+                  type: string
+                  title: M.O.B. Duty
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/EpMN9nFiJMHxrYHv/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Calypso Crew Duty Grid" (ID:
+        EpMN9nFiJMHxrYHv)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@abnd1:
+                  type: string
+                  title: Abandon Ship Duty
+                /attributes/@role1:
+                  type: string
+                  title: Role
+                /attributes/@fire1:
+                  type: string
+                  title: Fire Duty
+                /attributes/@mob01:
+                  type: string
+                  title: M.O.B. Duty
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Calypso Crew Duty Grid" (ID:
+        EpMN9nFiJMHxrYHv)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/29swAJCq4bcttEaf/nodes:
+    get:
+      summary: 'Get all nodes in the project "46 CFR Subchapter T — Small Passenger
+        Vessels Reference" (ID: 29swAJCq4bcttEaf)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "46 CFR Subchapter T — Small
+        Passenger Vessels Reference" (ID: 29swAJCq4bcttEaf)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/29swAJCq4bcttEaf/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "46 CFR Subchapter T — Small Passenger
+        Vessels Reference" (ID: 29swAJCq4bcttEaf)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "46 CFR Subchapter T — Small Passenger
+        Vessels Reference" (ID: 29swAJCq4bcttEaf)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/HNfvGQjgu9fbonTw/nodes:
+    get:
+      summary: 'Get all nodes in the project "COI Inspection Sessions" (ID:
+        HNfvGQjgu9fbonTw)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@inspector:
+                                  type: string
+                                  title: Inspector Name
+                                /attributes/@current_section:
+                                  type: number
+                                  title: Current Section
+                                /attributes/@last_updated:
+                                  type: string
+                                  title: Last Updated
+                                  format: date-time-ixdtf
+                                /attributes/@status:
+                                  type: string
+                                  oneOf:
+                                    - const: in_progress
+                                      title: In Progress
+                                    - const: complete
+                                      title: Complete
+                                    - const: deficiencies
+                                      title: Has Deficiencies
+                                  title: Status
+                                /attributes/@vessel:
+                                  type: string
+                                  oneOf:
+                                    - const: calypso
+                                      title: Calypso
+                                    - const: quicksilver
+                                      title: Quicksilver
+                                    - const: malolo
+                                      title: Malolo
+                                  title: Vessel
+                                /attributes/@insp_date:
+                                  type: string
+                                  title: Inspection Date
+                                  format: date-time-ixdtf
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                                /attributes/@deficiencies:
+                                  type: string
+                                  title: Deficiencies Noted
+                                /attributes/@section_progress:
+                                  type: string
+                                  title: Section Progress (JSON)
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "COI Inspection Sessions" (ID:
+        HNfvGQjgu9fbonTw)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@inspector:
+                  type: string
+                  title: Inspector Name
+                /attributes/@current_section:
+                  type: number
+                  title: Current Section
+                /attributes/@last_updated:
+                  type: string
+                  title: Last Updated
+                  format: date-time-ixdtf
+                /attributes/@status:
+                  type: string
+                  oneOf:
+                    - const: in_progress
+                      title: In Progress
+                    - const: complete
+                      title: Complete
+                    - const: deficiencies
+                      title: Has Deficiencies
+                  title: Status
+                /attributes/@vessel:
+                  type: string
+                  oneOf:
+                    - const: calypso
+                      title: Calypso
+                    - const: quicksilver
+                      title: Quicksilver
+                    - const: malolo
+                      title: Malolo
+                  title: Vessel
+                /attributes/@insp_date:
+                  type: string
+                  title: Inspection Date
+                  format: date-time-ixdtf
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@deficiencies:
+                  type: string
+                  title: Deficiencies Noted
+                /attributes/@section_progress:
+                  type: string
+                  title: Section Progress (JSON)
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/HNfvGQjgu9fbonTw/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "COI Inspection Sessions" (ID:
+        HNfvGQjgu9fbonTw)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@inspector:
+                  type: string
+                  title: Inspector Name
+                /attributes/@current_section:
+                  type: number
+                  title: Current Section
+                /attributes/@last_updated:
+                  type: string
+                  title: Last Updated
+                  format: date-time-ixdtf
+                /attributes/@status:
+                  type: string
+                  oneOf:
+                    - const: in_progress
+                      title: In Progress
+                    - const: complete
+                      title: Complete
+                    - const: deficiencies
+                      title: Has Deficiencies
+                  title: Status
+                /attributes/@vessel:
+                  type: string
+                  oneOf:
+                    - const: calypso
+                      title: Calypso
+                    - const: quicksilver
+                      title: Quicksilver
+                    - const: malolo
+                      title: Malolo
+                  title: Vessel
+                /attributes/@insp_date:
+                  type: string
+                  title: Inspection Date
+                  format: date-time-ixdtf
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@deficiencies:
+                  type: string
+                  title: Deficiencies Noted
+                /attributes/@section_progress:
+                  type: string
+                  title: Section Progress (JSON)
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "COI Inspection Sessions" (ID:
+        HNfvGQjgu9fbonTw)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/JRDPh7p4xFKc1vBg/nodes:
+    get:
+      summary: 'Get all nodes in the project "Social Media Monitor — Calypso Safety
+        Portal" (ID: JRDPh7p4xFKc1vBg)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@vssl1:
+                                  type: string
+                                  oneOf:
+                                    - const: calypso
+                                      title: Calypso Malolo
+                                    - const: quicksilver
+                                      title: Quicksilver
+                                  title: Vessel
+                                /attributes/@plat1:
+                                  type: string
+                                  oneOf:
+                                    - const: fb
+                                      title: Facebook
+                                    - const: ig
+                                      title: Instagram
+                                    - const: ta
+                                      title: TripAdvisor
+                                    - const: yelp
+                                      title: Yelp
+                                  title: Platform
+                                /attributes/@url01:
+                                  type: string
+                                  title: URL
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Social Media Monitor — Calypso
+        Safety Portal" (ID: JRDPh7p4xFKc1vBg)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@vssl1:
+                  type: string
+                  oneOf:
+                    - const: calypso
+                      title: Calypso Malolo
+                    - const: quicksilver
+                      title: Quicksilver
+                  title: Vessel
+                /attributes/@plat1:
+                  type: string
+                  oneOf:
+                    - const: fb
+                      title: Facebook
+                    - const: ig
+                      title: Instagram
+                    - const: ta
+                      title: TripAdvisor
+                    - const: yelp
+                      title: Yelp
+                  title: Platform
+                /attributes/@url01:
+                  type: string
+                  title: URL
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/JRDPh7p4xFKc1vBg/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Social Media Monitor — Calypso Safety
+        Portal" (ID: JRDPh7p4xFKc1vBg)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@vssl1:
+                  type: string
+                  oneOf:
+                    - const: calypso
+                      title: Calypso Malolo
+                    - const: quicksilver
+                      title: Quicksilver
+                  title: Vessel
+                /attributes/@plat1:
+                  type: string
+                  oneOf:
+                    - const: fb
+                      title: Facebook
+                    - const: ig
+                      title: Instagram
+                    - const: ta
+                      title: TripAdvisor
+                    - const: yelp
+                      title: Yelp
+                  title: Platform
+                /attributes/@url01:
+                  type: string
+                  title: URL
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Social Media Monitor — Calypso Safety
+        Portal" (ID: JRDPh7p4xFKc1vBg)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/7ZUvNcPNJFXqWQmG/nodes:
+    get:
+      summary: 'Get all nodes in the project "Vessel Permit Documents — Live Registry"
+        (ID: 7ZUvNcPNJFXqWQmG)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Vessel Permit Documents — Live
+        Registry" (ID: 7ZUvNcPNJFXqWQmG)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/7ZUvNcPNJFXqWQmG/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Vessel Permit Documents — Live Registry"
+        (ID: 7ZUvNcPNJFXqWQmG)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Vessel Permit Documents — Live Registry"
+        (ID: 7ZUvNcPNJFXqWQmG)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/jajjZxP4KrJ7gp2r/nodes:
+    get:
+      summary: 'Get all nodes in the project "Calypso Station Bills — Emergency Duties
+        by Role" (ID: jajjZxP4KrJ7gp2r)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Calypso Station Bills — Emergency
+        Duties by Role" (ID: jajjZxP4KrJ7gp2r)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/jajjZxP4KrJ7gp2r/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Calypso Station Bills — Emergency Duties
+        by Role" (ID: jajjZxP4KrJ7gp2r)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Calypso Station Bills — Emergency Duties
+        by Role" (ID: jajjZxP4KrJ7gp2r)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/donBzyPRCpQTjXUu/nodes:
+    get:
+      summary: 'Get all nodes in the project "Calypso Daily Job Set List" (ID:
+        donBzyPRCpQTjXUu)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Calypso Daily Job Set List" (ID:
+        donBzyPRCpQTjXUu)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/donBzyPRCpQTjXUu/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Calypso Daily Job Set List" (ID:
+        donBzyPRCpQTjXUu)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Calypso Daily Job Set List" (ID:
+        donBzyPRCpQTjXUu)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/oTfwyEKKNahoEJ63/nodes:
+    get:
+      summary: 'Get all nodes in the project "Knowledge Gaps & Insights" (ID:
+        oTfwyEKKNahoEJ63)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@kgCat:
+                                  type: string
+                                  title: Topic Area
+                                /attributes/@kgCnt:
+                                  type: number
+                                  title: Frequency
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                                /attributes/@kgSt1:
+                                  type: string
+                                  oneOf:
+                                    - const: st-new
+                                      title: New Gap
+                                    - const: st-noted
+                                      title: Noted
+                                    - const: st-addressed
+                                      title: Addressed
+                                  title: Status
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Knowledge Gaps & Insights" (ID:
+        oTfwyEKKNahoEJ63)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@kgCat:
+                  type: string
+                  title: Topic Area
+                /attributes/@kgCnt:
+                  type: number
+                  title: Frequency
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@kgSt1:
+                  type: string
+                  oneOf:
+                    - const: st-new
+                      title: New Gap
+                    - const: st-noted
+                      title: Noted
+                    - const: st-addressed
+                      title: Addressed
+                  title: Status
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/oTfwyEKKNahoEJ63/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Knowledge Gaps & Insights" (ID:
+        oTfwyEKKNahoEJ63)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@kgCat:
+                  type: string
+                  title: Topic Area
+                /attributes/@kgCnt:
+                  type: number
+                  title: Frequency
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@kgSt1:
+                  type: string
+                  oneOf:
+                    - const: st-new
+                      title: New Gap
+                    - const: st-noted
+                      title: Noted
+                    - const: st-addressed
+                      title: Addressed
+                  title: Status
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Knowledge Gaps & Insights" (ID:
+        oTfwyEKKNahoEJ63)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/g8S76hPdLLTAJET1/nodes:
+    get:
+      summary: 'Get all nodes in the project "Question Log" (ID: g8S76hPdLLTAJET1)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@qCnt2:
+                                  type: number
+                                  title: Ask Count
+                                /attributes/@qLang:
+                                  type: string
+                                  title: Language
+                                /attributes/@qDate:
+                                  type: string
+                                  title: Last Asked
+                                  format: date-time-ixdtf
+                                /attributes/@qCat1:
+                                  type: string
+                                  oneOf:
+                                    - const: cat-emergency
+                                      title: Emergency Procedures
+                                    - const: cat-safety
+                                      title: Safety & Briefings
+                                    - const: cat-snorkel
+                                      title: Snorkeling
+                                    - const: cat-vessel
+                                      title: Vessel Info & Docs
+                                    - const: cat-compliance
+                                      title: Compliance & Regulations
+                                    - const: cat-crew
+                                      title: Crew & Manning
+                                    - const: cat-other
+                                      title: Other
+                                  title: Category
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Question Log" (ID: g8S76hPdLLTAJET1)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@qCnt2:
+                  type: number
+                  title: Ask Count
+                /attributes/@qLang:
+                  type: string
+                  title: Language
+                /attributes/@qDate:
+                  type: string
+                  title: Last Asked
+                  format: date-time-ixdtf
+                /attributes/@qCat1:
+                  type: string
+                  oneOf:
+                    - const: cat-emergency
+                      title: Emergency Procedures
+                    - const: cat-safety
+                      title: Safety & Briefings
+                    - const: cat-snorkel
+                      title: Snorkeling
+                    - const: cat-vessel
+                      title: Vessel Info & Docs
+                    - const: cat-compliance
+                      title: Compliance & Regulations
+                    - const: cat-crew
+                      title: Crew & Manning
+                    - const: cat-other
+                      title: Other
+                  title: Category
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/g8S76hPdLLTAJET1/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Question Log" (ID: g8S76hPdLLTAJET1)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@qCnt2:
+                  type: number
+                  title: Ask Count
+                /attributes/@qLang:
+                  type: string
+                  title: Language
+                /attributes/@qDate:
+                  type: string
+                  title: Last Asked
+                  format: date-time-ixdtf
+                /attributes/@qCat1:
+                  type: string
+                  oneOf:
+                    - const: cat-emergency
+                      title: Emergency Procedures
+                    - const: cat-safety
+                      title: Safety & Briefings
+                    - const: cat-snorkel
+                      title: Snorkeling
+                    - const: cat-vessel
+                      title: Vessel Info & Docs
+                    - const: cat-compliance
+                      title: Compliance & Regulations
+                    - const: cat-crew
+                      title: Crew & Manning
+                    - const: cat-other
+                      title: Other
+                  title: Category
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Question Log" (ID: g8S76hPdLLTAJET1)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/EGd27J8oqLaWVDHM/nodes:
+    get:
+      summary: 'Get all nodes in the project "Vessel Permit Tracker" (ID:
+        EGd27J8oqLaWVDHM)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Vessel Permit Tracker" (ID:
+        EGd27J8oqLaWVDHM)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/EGd27J8oqLaWVDHM/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Vessel Permit Tracker" (ID:
+        EGd27J8oqLaWVDHM)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Vessel Permit Tracker" (ID:
+        EGd27J8oqLaWVDHM)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/gFJh8GyG98kRstzi/nodes:
+    get:
+      summary: 'Get all nodes in the project "Quicksilver — Harbor Use Permits 2026"
+        (ID: gFJh8GyG98kRstzi)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Quicksilver — Harbor Use Permits
+        2026" (ID: gFJh8GyG98kRstzi)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/gFJh8GyG98kRstzi/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Quicksilver — Harbor Use Permits 2026"
+        (ID: gFJh8GyG98kRstzi)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Quicksilver — Harbor Use Permits 2026"
+        (ID: gFJh8GyG98kRstzi)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/z5j8rcYqVwwv4PAv/nodes:
+    get:
+      summary: 'Get all nodes in the project "Shared Answer Store" (ID:
+        z5j8rcYqVwwv4PAv)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/@expiresAt:
+                                  type: string
+                                  title: Expires At
+                                  format: date-time-ixdtf
+                                /attributes/@langLbl:
+                                  type: string
+                                  title: Language
+                                /attributes/@shareKey:
+                                  type: string
+                                  title: Share Key
+                                /attributes/@answerTxt:
+                                  type: string
+                                  title: Answer
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                                /attributes/@flagEmj:
+                                  type: string
+                                  title: Flag
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Shared Answer Store" (ID:
+        z5j8rcYqVwwv4PAv)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/@expiresAt:
+                  type: string
+                  title: Expires At
+                  format: date-time-ixdtf
+                /attributes/@langLbl:
+                  type: string
+                  title: Language
+                /attributes/@shareKey:
+                  type: string
+                  title: Share Key
+                /attributes/@answerTxt:
+                  type: string
+                  title: Answer
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@flagEmj:
+                  type: string
+                  title: Flag
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/z5j8rcYqVwwv4PAv/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Shared Answer Store" (ID:
+        z5j8rcYqVwwv4PAv)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/@expiresAt:
+                  type: string
+                  title: Expires At
+                  format: date-time-ixdtf
+                /attributes/@langLbl:
+                  type: string
+                  title: Language
+                /attributes/@shareKey:
+                  type: string
+                  title: Share Key
+                /attributes/@answerTxt:
+                  type: string
+                  title: Answer
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+                /attributes/@flagEmj:
+                  type: string
+                  title: Flag
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Shared Answer Store" (ID:
+        z5j8rcYqVwwv4PAv)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/RgjzrsQyo1k5yCLP/nodes:
+    get:
+      summary: 'Get all nodes in the project "USCG Certificate of Inspection – Vessel
+        CALYPSO" (ID: RgjzrsQyo1k5yCLP)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "USCG Certificate of Inspection –
+        Vessel CALYPSO" (ID: RgjzrsQyo1k5yCLP)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/RgjzrsQyo1k5yCLP/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "USCG Certificate of Inspection – Vessel
+        CALYPSO" (ID: RgjzrsQyo1k5yCLP)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "USCG Certificate of Inspection – Vessel
+        CALYPSO" (ID: RgjzrsQyo1k5yCLP)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/cdsGNjdJ2krvJQrC/nodes:
+    get:
+      summary: 'Get all nodes in the project "USCG Certificate of Documentation –
+        Vessel CALYPSO" (ID: cdsGNjdJ2krvJQrC)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "USCG Certificate of Documentation –
+        Vessel CALYPSO" (ID: cdsGNjdJ2krvJQrC)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/cdsGNjdJ2krvJQrC/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "USCG Certificate of Documentation –
+        Vessel CALYPSO" (ID: cdsGNjdJ2krvJQrC)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "USCG Certificate of Documentation –
+        Vessel CALYPSO" (ID: cdsGNjdJ2krvJQrC)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/7qphW3ZKVUokS5Ts/nodes:
+    get:
+      summary: 'Get all nodes in the project "Appendix A – In-House Incident Report
+        Form" (ID: 7qphW3ZKVUokS5Ts)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Appendix A – In-House Incident
+        Report Form" (ID: 7qphW3ZKVUokS5Ts)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/7qphW3ZKVUokS5Ts/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Appendix A – In-House Incident Report
+        Form" (ID: 7qphW3ZKVUokS5Ts)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Appendix A – In-House Incident Report
+        Form" (ID: 7qphW3ZKVUokS5Ts)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /projects/ZdBCDQDoMYLT5Vu2/nodes:
+    get:
+      summary: 'Get all nodes in the project "Calypso Safety & Operations Knowledge
+        Base" (ID: ZdBCDQDoMYLT5Vu2)'
+      description: "Returns all nodes with their hierarchy information. Each node
+        includes a `parentId` field: null for flat/root-level nodes, or a parent
+        node ID for children. Use `parentId` to reconstruct nested structures or
+        work with flat lists."
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Nodes fetched successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  payload:
+                    type: object
+                    properties:
+                      nodes:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id:
+                              type: string
+                              description: Unique identifier (UUID) for this node in the project tree
+                            fieldValues:
+                              type: object
+                              properties:
+                                /attributes/note:
+                                  type: string
+                                  title: The description of the node
+                                /text:
+                                  type: string
+                                  title: Title
+                                  description: The title of the node
+                            parentId:
+                              type:
+                                - string
+                                - "null"
+                              description: Parent node ID defining hierarchy. Null indicates a flat or
+                                root-level node; a UUID value indicates this
+                                node is a child of that parent. Use to
+                                reconstruct nested structures.
+        "404":
+          description: Project not found
+    post:
+      summary: 'Create a new node in the project "Calypso Safety & Operations
+        Knowledge Base" (ID: ZdBCDQDoMYLT5Vu2)'
+      description: Create node with an optional `parentId`. If omitted or null, the
+        node is added at the root; if provided, it becomes a child of that
+        parent. New nodes are always appended as the last child in their level.
+        Works for both flat and hierarchical structures.
+      tags:
+        - Nodes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parentId:
+                  type:
+                    - string
+                    - "null"
+                  description: Optional parent node ID used to define hierarchy. Omit or set to
+                    null to create a flat or root-level node; provide a parent
+                    node ID to create a child under that parent. Parent nodes
+                    should be created first, then children can reference their
+                    parent IDs to build nested structures.
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node created successfully
+        "400":
+          description: Bad request - invalid input or parent node not found
+  /projects/ZdBCDQDoMYLT5Vu2/nodes/{nodeId}:
+    patch:
+      summary: 'Update a node in the project "Calypso Safety & Operations Knowledge
+        Base" (ID: ZdBCDQDoMYLT5Vu2)'
+      description: Update a node in the project
+      tags:
+        - Nodes
+      parameters:
+        - name: nodeId
+          in: path
+          required: true
+        - name: projectId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                /attributes/note:
+                  type: string
+                  title: The description of the node
+                /text:
+                  type: string
+                  title: Title
+                  description: The title of the node
+      responses:
+        "200":
+          description: Node updated successfully
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Node not found
+    delete:
+      summary: 'Delete a node in the project "Calypso Safety & Operations Knowledge
+        Base" (ID: ZdBCDQDoMYLT5Vu2)'
+      description: Delete a node in the project
+      tags:
+        - Nodes
+      responses:
+        "200":
+          description: Node deleted successfully
+        "404":
+          description: Node not found
+  /agents/01KQB0VTATAJN86KFVTGGCYSEP/public-conversations:
+    post:
+      summary: 'Create a new public conversation with the agent "Calypso Virtual
+        Assistant" (ID: 01KQB0VTATAJN86KFVTGGCYSEP)'
+      description: Create a new public conversation with the agent. Use this only when
+        the user sends the first message. Note that the agent MUST have public
+        visibility.
+      responses:
+        "200":
+          description: Public conversation created successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  conversationId:
+                    type: string
+                required:
+                  - ok
+                  - conversationId
+                additionalProperties: false
+                $schema: http://json-schema.org/draft-07/schema#
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Agent not found
+  /agents/01KQB0VTATAJN86KFVTGGCYSEP/public-conversations/{convoId}/stream:
+    get:
+      deprecated: true
+      summary: '[Deprecated] Stream the public conversation with the agent "Calypso
+        Virtual Assistant" (ID: 01KQB0VTATAJN86KFVTGGCYSEP)'
+      description: "Deprecated: Use the /chat endpoint instead. Stream the public
+        conversation with the agent. This endpoint maintains a persistent
+        Server-Sent Events (SSE) connection that stays alive before and after
+        message sending. The stream is connected to an asynchronous
+        background-chat system that processes messages independently, allowing
+        the client to receive real-time updates as the agent generates
+        responses."
+      responses:
+        "200":
+          description: Public conversation streamed successfully
+          content:
+            text/event-stream:
+              schema:
+                anyOf:
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: start
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - messageId
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: text-start
+                      id:
+                        type: string
+                    required:
+                      - type
+                      - id
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: text-delta
+                      id:
+                        type: string
+                      delta:
+                        type: string
+                    required:
+                      - type
+                      - id
+                      - delta
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: text-end
+                      id:
+                        type: string
+                    required:
+                      - type
+                      - id
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: tool-input-start
+                      toolCallId:
+                        type: string
+                      toolName:
+                        type: string
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - toolCallId
+                      - toolName
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: tool-input-delta
+                      toolCallId:
+                        type: string
+                      inputTextDelta:
+                        type: string
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - toolCallId
+                      - inputTextDelta
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: tool-input-available
+                      toolCallId:
+                        type: string
+                      input: {}
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - toolCallId
+                    additionalProperties: false
+                    description: Tool call input is complete and available
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: tool-output-available
+                      toolCallId:
+                        type: string
+                      output: {}
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - toolCallId
+                    additionalProperties: false
+                    description: Tool call finished running, output is available
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: tool-call-end
+                      toolCallId:
+                        type: string
+                      messageId:
+                        type: string
+                    required:
+                      - type
+                      - toolCallId
+                    additionalProperties: false
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: finish
+                    required:
+                      - type
+                    additionalProperties: false
+                    description: Message ended
+                  - type: object
+                    properties:
+                      type:
+                        type: string
+                        const: error
+                      errorText:
+                        type: string
+                    required:
+                      - type
+                      - errorText
+                    additionalProperties: false
+                $schema: http://json-schema.org/draft-07/schema#
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Agent not found
+  /agents/01KQB0VTATAJN86KFVTGGCYSEP/public-conversations/{convoId}/messages:
+    post:
+      deprecated: true
+      summary: '[Deprecated] Send a message to the public conversation with the agent
+        "Calypso Virtual Assistant" (ID: 01KQB0VTATAJN86KFVTGGCYSEP)'
+      description: "Deprecated: Use the /chat endpoint instead. Send a message to the
+        public conversation with the agent"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                text:
+                  type: string
+                  minLength: 1
+              required:
+                - text
+              additionalProperties: false
+              $schema: http://json-schema.org/draft-07/schema#
+      parameters:
+        - name: convoId
+          in: path
+          required: true
+      responses:
+        "200":
+          description: Message sent successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  messageId:
+                    type: string
+                required:
+                  - ok
+                  - messageId
+                additionalProperties: false
+                $schema: http://json-schema.org/draft-07/schema#
+        "400":
+          description: Bad request - invalid input data
+        "404":
+          description: Agent not found
+  /agents/01KQB0VTATAJN86KFVTGGCYSEP/public-conversations/{convoId}/chat:
+    post:
+      summary: 'Chat with the agent "Calypso Virtual Assistant" (ID:
+        01KQB0VTATAJN86KFVTGGCYSEP)'
+      description: Send messages and receive a streaming response from the agent. This
+        endpoint combines message sending and response streaming into a single
+        request. Send the conversation messages in the request body and receive
+        an SSE stream of the agent response. The client is responsible for
+        maintaining message history and passing it in subsequent requests.
+      tags:
+        - Agent Chat
+      parameters:
+        - name: convoId
+          in: path
+          required: true
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - messages
+              properties:
+                messages:
+                  type: array
+                  description: The new messages to send to the agent
+                  items:
+                    type: object
+                history:
+                  type: array
+                  description: Previous conversation messages for context
+                  items:
+                    type: object
+      responses:
+        "200":
+          description: Agent response streamed successfully
+          content:
+            text/event-stream:
+              schema:
+                type: string
+                description: AI SDK UI message stream (SSE)
+        "400":
+          description: Bad request - invalid input data or conversation has ended
+        "404":
+          description: Agent or conversation not found
+  /webhooks/01KTSVAXZ247KBPHWKWJMHH0JZ/run:
+    post:
+      summary: Submit COI Inspection - Save Session flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                vessel:
+                  type: string
+                  description: Input for vessel
+                deficiencies:
+                  type: string
+                  description: Input for deficiencies
+                inspector_name:
+                  type: string
+                  description: Input for inspector_name
+                overall_status:
+                  type: string
+                  description: Input for overall_status
+                current_section:
+                  type: number
+                inspection_date:
+                  type: string
+                  format: date
+                section_progress:
+                  type: string
+                  description: Input for section_progress
+              additionalProperties: false
+      responses:
+        "200":
+          description: Flow execution started successfully
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not an agent tool trigger
+        "404":
+          description: Flow not found
+  /webhooks/01KTSVA1TQVX9BYGVPAH3YJSWX/run:
+    post:
+      summary: Submit COI Inspection - Load Session flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                vessel:
+                  type: string
+                  anyOf:
+                    - const: Calypso
+                      title: Calypso
+                    - const: Quicksilver
+                      title: Quicksilver
+                    - const: Malolo
+                      title: Malolo
+                inspection_date:
+                  type: string
+                  format: date
+              additionalProperties: false
+      responses:
+        "200":
+          description: Flow execution started successfully
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not an agent tool trigger
+        "404":
+          description: Flow not found
+  /webhooks/01KTMSFPHHEM681ZMSJ2EXWTJM/run:
+    post:
+      summary: Submit Fetch Live Permit Documents flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                vessel_filter:
+                  type: string
+                  description: Input for vessel_filter
+              additionalProperties: false
+      responses:
+        "200":
+          description: Flow execution started successfully
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not an agent tool trigger
+        "404":
+          description: Flow not found
+  /webhooks/01KTHH6NHA71TBK0TFY0JPK66S/run:
+    post:
+      summary: Submit Learn from User Questions flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: &a1
+              type: object
+              properties:
+                language:
+                  type: string
+                  description: Input for language
+                question:
+                  type: string
+                  description: Input for question
+              additionalProperties: false
+          multipart/form-data:
+            schema: *a1
+      responses:
+        "200":
+          description: Flow execution started successfully
+          content:
+            application/json:
+              schema:
+                type: "null"
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not a webhook trigger
+        "404":
+          description: Flow not found
+  /webhooks/01KTA8C12M5BEN3XTZZS1Y5JDA/run:
+    post:
+      summary: Submit QR Share — Fetch Answer flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: &a2
+              type: object
+              properties:
+                key:
+                  type: string
+                  description: Input for key
+              additionalProperties: false
+          multipart/form-data:
+            schema: *a2
+      responses:
+        "200":
+          description: Flow execution started successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  type:
+                    type: string
+                    const: http_response
+                  headers:
+                    type: object
+                    additionalProperties:
+                      type: string
+                  statusCode:
+                    type: number
+                  body:
+                    type: object
+                    properties:
+                      result:
+                        type: string
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not a webhook trigger
+        "404":
+          description: Flow not found
+  /webhooks/01KTA8B9H32HPD5D27Z4WPR0GT/run:
+    post:
+      summary: Submit QR Share — Save Answer flow
+      description: Submit data to trigger flow execution
+      tags:
+        - Flow Agent Tools
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: &a3
+              type: object
+              properties:
+                key:
+                  type: string
+                  description: Input for key
+                flag:
+                  type: string
+                  description: Input for flag
+                lang:
+                  type: string
+                  description: Input for lang
+                answer:
+                  type: string
+                  description: Input for answer
+              additionalProperties: false
+          multipart/form-data:
+            schema: *a3
+      responses:
+        "200":
+          description: Flow execution started successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  type:
+                    type: string
+                    const: http_response
+                  headers:
+                    type: object
+                    additionalProperties:
+                      type: string
+                  statusCode:
+                    type: number
+                  body:
+                    type: object
+                    properties:
+                      ok:
+                        type: string
+                      key:
+                        type: string
+        "400":
+          description: Bad request - invalid input data
+        "403":
+          description: Flow is not a webhook trigger
+        "404":
+          description: Flow not found
+components:
+  schemas:
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+```

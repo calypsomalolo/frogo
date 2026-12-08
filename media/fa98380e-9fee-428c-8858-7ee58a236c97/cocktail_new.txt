@@ -1,0 +1,10 @@
+      {cocktailMenuOpen && (
+        <CrewImageViewer
+          title="Cocktail Menu"
+          subtitle="Malolo Sunset drinks list"
+          imageUrl="https://files.taskade.com/space-files/f859a2c3-b5cb-47b7-bf41-0d3d80bb4859/original/37E9C565-FD34-43EF-AC76-F1DB0539F378.png"
+          imageAlt="Malolo Sunset Cocktail Menu"
+          onClose={() => setCocktailMenuOpen(false)}
+        />
+      )}
+

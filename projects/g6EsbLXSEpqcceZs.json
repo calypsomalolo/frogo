@@ -1,0 +1,861 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "4c5e6f7a-8b9d-4e0f-a1b2-c3d4e5f6a7b8",
+        "text": {
+          "ops": [
+            {
+              "insert": "Frog OS Inventory — Phase 2B Completion Report"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "d5e6f7a8-9b0c-4d1e-f2a3-b4c5d6e7f8a9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 2B Completion Report — Inventory Integrity & Transaction Verification",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "794f5723-c4ef-4e2f-8165-9e979a87914d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Verdict",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2e8b194e-332a-46cb-8430-ce99c4229b2f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 2B is NOT complete. The one requirement that cannot be met on this platform is server-side atomic receipt approval. Until that is resolved, automated inventory deductions (Phase 3) must not begin.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "48aa307e-6bf7-4743-9c6c-fc8893912751",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Safeguards already built: durable transaction key with idempotent ledger append, a durable stock-claim marker with landed-line tracking and safe recovery, historical import that never touches stock, an admin reconciliation view, and provisioning-period discrepancy warnings.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7ed6d94a-c004-437e-90a3-4772366e69e5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "What cannot be supplied: a server-enforced exactly-once guarantee between two devices approving the same receipt at the same instant. The row API exposes no compare-and-set, no unique key constraint, and no multi-write transaction.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "90ed16a1-447b-4627-9fe6-8264df7a5772",
+            "text": {
+              "ops": [
+                {
+                  "insert": "1. Files and data structures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bd1ab9c9-0b44-4140-b122-c4161139a4d4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "src/lib/inventoryReceiving.ts — approveAndReceive. Ledger entries journal only after stock lands; recovery re-journals landed lines without reposting stock; acknowledges the simultaneous-approval race in source.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "55822692-5376-4ff9-969d-c1df51380612",
+            "text": {
+              "ops": [
+                {
+                  "insert": "src/lib/inventoryLedger.ts — appendLedgerEntry, dedupes by transaction key before createNode; unknown cost saved as empty, never zero.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7e8d3df4-0291-4ac8-9316-ddc0aa4741b0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "src/lib/inventoryLedgerReconcile.ts — listApprovedReceipts, reconcileReceipts, importHistoricalLines, unresolvedDiscrepancies. Historical import appends ledger rows only.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fec8757f-23e7-455c-884d-c630d15ac9d5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "src/lib/inventoryCompliance.ts — computeLiquorReport includes period-scoped discrepancy warnings from reconciliation.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "933380a4-cfb2-4be0-ba73-43d7f5b4e952",
+            "text": {
+              "ops": [
+                {
+                  "insert": "src/components/InventoryLedgerReconcile.tsx and InventoryDashboard.tsx — admin-only reconciliation screen and route entry.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9ab94be9-69ef-4a85-9fb3-e865b4a55693",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Database: Perpetual Inventory Ledger project k89NfaEWn9jAkivu (16 fields, including Transaction Key @ledtxk). Empty — no committed rows. Receiving record project sCecPEaevz5tGwg4 unchanged in schema.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2d20a6cc-df2e-4306-b10e-a72ac8c90393",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2. Safeguards implemented vs. requested",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0b1c2d3e-4f5a-40a6-b7c8-d9e0f1a2b3c4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Unique persistent identifier and origin receipt reference: any journal row carries @ledtxk (<recordId>:<lineId>) and @ledref. Receipts that do not journal create no stock movement.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1c2d3e4f-5a6b-41b7-c8d9-e0f1a2b3c4d5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Idempotent retry (single device): ledger key lookup, durable claim marker, landed-line skip, and recovery that re-journals without reposting stock.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2c3d4e5f-6a7b-42c8-d9e0-f1a2b3c4d5e6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Historical import: append-only, preserves receipt time/location and product data, no stock movement.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d4e5f6a-7b8c-43d9-e0a1-b2c3d4e5f6a7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Production protection: no other module altered; no stock changed during testing; no Square deduction or external automation activated.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4e5f6a7b-8c9d-44ea-b1c2-d3e4f5a6b7c8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "NOT met: server-side atomic approval. The read-check-write for both stock claims and ledger key remains non-atomic; a second device can both read before either writes.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5f6a7b8c-9d0e-45eb-c2d3-e4f5a6b7c8d9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "3. Acceptance test results",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6a7b8c9d-0e1f-46ec-d3e4-f5a6b7c8d9e0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Because server-side atomic approval cannot be provided, the concurrent-approval acceptance tests cannot be executed against a passable implementation, and the remaining scenarios could not be driven from this environment. Every case is BLOCKED or NOT RUN, never PASS.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7a8b9c0d-1e2f-47fd-e4f5-a6b7c8d9e0f1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Simultaneous receipt approval — BLOCKED (platform has no CAS/unique constraint/transaction on the row-write path).",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a9b0c1d-2e3f-48ee-f5a6-b7c8d9e0f1a2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Duplicate submission (repeated press, refresh, reopen) — NOT RUN. Single-device idempotency is reasoned in code but not acceptance-tested through the interface.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9a0b1c2d-3e4f-49ff-a6b7-c8d9e0f1a2b3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Interrupted approval / partial recovery / retry after network failure — NOT RUN.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a61b6f1c-8537-46a2-b024-7dde6a2422eb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Historical receipt import / re-import — NOT RUN (import leaves stock alone by design, but actual import/re-import was not executed).",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "aaca75b0-a546-4d94-8a91-c84e6c36797b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Ledger reconciliation (balance vs. ledger, drift detection) — NOT RUN. No stock-vs-ledger drift check exists yet.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2c3d4e5f-6a7b-52c8-d9e0-f1a2b3c4d5e6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Persistence across devices and sessions — NOT RUN.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d4e5f6a-7b8c-53d9-e0a1-b2c3d4e5f6a7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4. Limitation and proposed remedy",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4e5f6a7b-8c9d-54ea-b1c2-d3e4f5a6b7c8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Limitation: Taskade's project-row write API exposes no compare-and-set, no unique key constraint, and no multi-write transaction to this app. Client-side guards (disabled buttons, busy flags) cannot protect two devices. These are not equivalent and must not be presented as equivalent.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5f6a7b8c-9d0e-55eb-c2d3-e4f5a6b7c8d9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Proposed remedy: a server-side transactional writer (e.g. PostgreSQL) with a unique (receiptId, lineId) constraint and serialized stock updates inside one transaction. The Frog OS UI submits approval as a single request to that service, which returns exactly-once acceptance, while Taskade stays the UI and audit surface.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6a7b8c9d-0e1f-56ec-d3e4-f5a6b7c8d9e0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Alternative within Taskade: route approval through a single managed automation that performs one task.create with a unique matchBy key, so exactly one worker owns the stock write. This is a legitimate single-writer serialization, not a substitute for atomicity — it requires routing all approvals through that flow and its concurrency behavior is not yet proven.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ca7b864f-0d29-4e16-8f2c-c3ccbab4c915",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5. Remaining gaps and readiness",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4dd90202-268c-47a4-bbb3-748c8600a607",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Open gaps: stock-vs-ledger drift check, explicit approved-status validation in reconciliation, boundary-level authorization for historical import, and safe retry of pending lines.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9a0b1c2d-3e4f-59ff-a6b7-c8d9e0f1a2b3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 3 readiness: NOT ready. Automated inventory deductions require a movement ledger whose every entry is exactly-once and verifiable; until atomic approval is resolved, deductions should remain off.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔬"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+        <NavigationBar
+          title="Resources"
+          overline="Ops Manual"
+          tone="dark"
+          className="bg-transparent backdrop-blur-none border-b-0"
+          right={<span className="text-[11px] font-fredoka text-sky-400/60">Ops Manual</span>}
+        />

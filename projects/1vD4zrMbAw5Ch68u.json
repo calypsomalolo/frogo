@@ -1,0 +1,171 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d10",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-3-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d11",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 3 pre-change baseline — created 2026-12-01 HST BEFORE any Phase 3 file edit. This is the recoverable checkpoint the Phase 3 brief requires; the Phase 2 checkpoint was taken after Phase 2 edits had started.",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d12",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Code state at checkpoint: src/components/maintenance/{DueMaintenance,FixList,FixDetail,MaintenanceHomeScreen,MaintenanceMoreSheet,ReportProblemForm}.tsx and src/components/FleetMaintenanceProgram.tsx as shipped by Phase 2 (last render ok 2026-12-02T04:15:38Z).",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d13",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched by Phase 3 so far: Fleet Maintenance 474wkz2BmbpiHfbW (599 rows read from outline), shared status updates JfQagpqSXFZofzzj, shared photo index BowDgvC7wgPTmMxC, Captain's Log TjPzMUKZ83vUSiVf. No projects, rows, intervals or calendar events written.",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d14",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Flows unchanged: Work Order Photo Upload 01M1FP27EK0B33R550TFRCH21K still disabled; Captain Log Engine Hours Refresh 01M698RXWHXXD7S0932RHW6H8H and Captain Log Engine Maintenance Sync 01M0H7PZVDY98RCTA32ZNJVD5F still enabled.",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c1f0e21-7a11-4b52-9d3e-2f7a5c8b4d15",
+            "text": {
+              "ops": [
+                {
+                  "insert": "To restore: Version history in the app menu, back to the version current at this checkpoint; or revert the files listed above. Restoring affects app code only — no project data was changed.",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔥"
+    }
+  }
+}

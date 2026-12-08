@@ -1,0 +1,161 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b9f4c2a1-6d3e-4f5a-9b8c-1a2b3c4d5e6f",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-6-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c1a2b3c4-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 6 pre-change checkpoint. Created 2026-12-01 (HST) before any file was modified for the Simplified Maintenance Information Center.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c2a2b3c4-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Preserved: Phases 1-5 maintenance code (MaintenanceHomeScreen, FixList, DueMaintenance, ScheduledDueScreen, ReportProblemForm, FixDetail, RecordWorkHub, RecordScheduledService, RecordExistingRepair, RecordOtherWork, RecordWorkDone), all maintenance lib modules, and every prior checkpoint project.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c3a2b3c4-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched: Fleet Maintenance 474wkz2BmbpiHfbW, FLEET EQUIPMENT LIBRARY ABUK46gfQzedgAEd, Fleet Service Settings 8MAtJ98ZXrcXRfUT, Work Order Photos BowDgvC7wgPTmMxC, Calendar QWeedX4hzWEZvuaT. No production rows created.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c4a2b3c4-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Infrastructure reused, never duplicated: Captain's Log engine-hour flows 01M698RXWHXXD7S0932RHW6H8 and 01M0H7PZVDY98RCTA32ZNJVD5F, Work Order Photo Upload flow 01M1FP27EK0B33R550TFRCH21K.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c5a2b3c4-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rollback: restore previous versions of any touched file from app Version history; no project or row was changed during this checkpoint.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔬"
+    }
+  }
+}

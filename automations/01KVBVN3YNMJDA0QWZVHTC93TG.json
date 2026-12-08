@@ -1,0 +1,69 @@
+{
+  "version": "2",
+  "flowTitle": "Crew Certificate Upload & AI Analysis",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "node_id": {
+            "type": "string",
+            "description": "Input for node_id"
+          },
+          "cert_type": {
+            "type": "string",
+            "description": "Input for cert_type"
+          },
+          "crew_name": {
+            "type": "string",
+            "description": "Input for crew_name"
+          },
+          "image_url": {
+            "type": "string",
+            "description": "Input for image_url"
+          },
+          "expiry_date": {
+            "type": "string",
+            "description": "Input for expiry_date"
+          },
+          "obtained_date": {
+            "type": "string",
+            "description": "Input for obtained_date"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "c3e494c8-04b4-4d5a-a9aa-06ff9a008ed9",
+      "valid": false,
+      "displayName": "Update Crew Certification Record",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.update",
+        "input": {
+          "note": "{{ trigger['body']['cert_type'] }} cert uploaded. Obtained: {{ trigger['body']['obtained_date'] }}. Expires: {{ trigger['body']['expiry_date'] }}. Image: {{ trigger['body']['image_url'] }}",
+          "nodeId": "{{ trigger['body']['node_id'] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "izEb7h4Mv4yk3jqo"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "izEb7h4Mv4yk3jqo": {
+      "id": "izEb7h4Mv4yk3jqo",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

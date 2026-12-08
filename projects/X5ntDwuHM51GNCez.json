@@ -1,0 +1,186 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "f6e8a1c3-9a7b-4c5e-81d0-2f3b7c9eaf01",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-9-Photo-Capture-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "5ba4e092-a3c2-46fd-a9ea-9c6bc95b501e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-12-02 20:00 UTC - Photo persistence repair pre-change baseline: app commit 01M8W1D2N6EW8VRXA47Q3EAMVB. Restore this baseline through app Version history. Scope: FleetMaintenanceProgram, CompletedMaintenanceForm, WorkOrderPhotoSection, ReportProblemForm, workOrderPhotos, reportAttempt, maintenance/recordOtherWork. No production records changed. Files still discard canonical IDs and resolve by @created before this repair.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b2c4d6e8-1a2b-4c3d-9e5f-7a8b0c1d2e3f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 9 pre-change checkpoint - Work Order photo capture defect repair. Created 2026-12-02.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c3d5e7f9-2b3c-4d5e-a160-8b9c1d2e3f4a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Code state at checkpoint: Phase 7 maintenance + Phase 8 EPIRB work is live and rendering (Version 9183).",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d4e6f8a0-3c4d-5e6f-b271-9c0d1e2f3a4b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched: Fleet Maintenance 474wkz2BmbpiHfbW, Work Order Photos BowDgvC7wgPTmMxC, Status Updates JfQagpqSXFZofzzj, Calendar QWeedX4hzWEZvuaT.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5f709b1-4d5e-6f70-c382-0d1e2f3a4b5c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Infrastructure reused, never duplicated: Work Order Photo Upload webhook flow 01M1FP27EK0B33R550TFRCH21K, workOrderPhotos.ts, shared WorkOrderPhotoSection.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f6a8b0c2-5e6f-7081-d493-1e2f3a4b5c6d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rollback: restore previous versions of changed files via Version history in the app menu.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🖇️"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+export function recommendationsFor(
+  rows: PlanningRow[],
+  catalog: CatalogProduct[],
+  locationId: LocationId,
+  today = todayHst(),
+): ReorderRecommendation[] {
+  const bySku = new Map(
+    catalog.filter((product) => product.sku).map((product) => [exactSku(product.sku), product]),
+  );
+  const at = rows.filter((row) => row.location?.id === locationId);
+  const known = new Set(at.map((row) => exactSku(row.sku)).filter(Boolean));
+  const missing = catalog
+    .filter((product) => product.sku && !known.has(exactSku(product.sku)))
+    .map((product): PlanningRow => unstartedRow(product, locationId));
+  const seen = new Set<string>();
+  const unique = [...at, ...missing].filter((row) => {
+    const key = exactSku(row.sku) || row.rowId;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return unique
+    .map((row) => recommendFor({ row, catalog: row.sku ? bySku.get(exactSku(row.sku)) ?? null : null, today }))
+    .sort((a, b) => rank(b) - rank(a) || a.name.localeCompare(b.name));
+}

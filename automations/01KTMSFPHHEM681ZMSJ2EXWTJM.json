@@ -1,0 +1,55 @@
+{
+  "version": "2",
+  "flowTitle": "Fetch Live Permit Documents",
+  "trigger": {
+    "valid": true,
+    "displayName": "Fetch Permit Documents",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "vessel_filter": {
+            "type": "string",
+            "description": "Input for vessel_filter"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "9eac4ab4-958d-43c2-928f-19beb097ea65",
+      "valid": true,
+      "displayName": "Fetch Permit Tracker Nodes",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://calypso-safety-portal-4145.taskade.app/api/taskade/projects/EGd27J8oqLaWVDHM/nodes",
+          "method": "GET"
+        }
+      }
+    },
+    {
+      "name": "2affbb22-68c7-4c68-8418-8f0cc84f9fc5",
+      "valid": true,
+      "displayName": "Parse and Format Permit Documents",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "{{ 9eac4ab4-958d-43c2-928f-19beb097ea65[\"data\"] }}",
+          "model": "openai/gpt-5.4-nano",
+          "prompt": "You are a data parser. The input below contains raw nodes from a Taskade project storing vessel permit documents. Each relevant node has a /text field starting with 'PERMIT_DOC' followed by pipe-separated values in this order: PERMIT_DOC | vessel | docName | expiryDate (YYYY-MM-DD) | permitNo | driveUrl | imageUrl.\n\nParse every PERMIT_DOC node and return a clean JSON array. For each document calculate whether it is expired, expiring soon (within 30 days), expiring within 90 days, or valid — based on today's date.\n\nReturn ONLY a valid JSON array with no markdown, no explanation. Each element should have: vessel, docName, expiryDate, permitNo, driveUrl, status (one of: EXPIRED, EXPIRING SOON, EXPIRING IN 90 DAYS, VALID), daysUntilExpiry (number, negative if expired).\n\nIf a vessel_filter is provided, only include documents for that vessel. If vessel_filter is empty or 'all', include all documents.\n\nvessel_filter: {{ trigger[\"vessel_filter\"] }}\n\nRaw node data:"
+        }
+      }
+    }
+  ]
+}

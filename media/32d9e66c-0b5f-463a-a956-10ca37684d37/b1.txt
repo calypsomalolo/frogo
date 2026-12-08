@@ -1,0 +1,285 @@
+// Reusable Equipment Detail Card: one piece of equipment, its own records only.
+//
+// Identity and service history come from the existing Fleet Maintenance services.
+// Photographs, specifications, common parts, documents and suppliers come from the
+// FLEET EQUIPMENT LIBRARY row this card was opened from, and every edit is saved back
+// to that row. Nothing is invented and no maintenance record, schedule or hour reading
+// is ever written here.
+//
+// Work orders stay the single source of truth: completed and open work both come from
+// the same Fleet Maintenance project, matched through the identity rule in
+// recurringMaintenance (equipment id first, then vessel + stated side + equipment name).
+// The only record this card writes back to Fleet Maintenance is the equipment id, and
+// only when the operator asks for it on an unambiguous open work order.
+import { useEffect, useMemo, useState } from 'react';
+import {
+  ArrowLeft, Camera, CheckCircle2, ChevronDown, ChevronRight, ClipboardList, Clock3, ExternalLink,
+  Gauge, Image as ImageIcon, Loader2, Pencil, Plus, RefreshCw, Star, Trash2, TriangleAlert, Truck, Wrench, X,
+} from 'lucide-react';
+import { MAINTENANCE_DATA_UPDATED_EVENT } from '@/lib/maintenanceRecord';
+import { loadLatestEngineHours, type EngineBoat, type LatestEngineHours } from '@/lib/engineData';
+import {
+  blanks,
+  loadEquipmentScope,
+  normalize,
+  normalize as normalizePair,
+  sideOf,
+  type EquipmentScope,
+  type EquipmentScopeSeed,
+  type EquipmentSide,
+} from '@/lib/recurringMaintenance';
+import { type ServiceForecast } from '@/lib/serviceForecast';
+import { isCompleteStatus, statusLabel } from '@/lib/workOrderStatusUpdates';
+import { loadWorkOrderPhotos, type WorkOrderPhoto } from '@/lib/workOrderPhotos';
+import { getNodes, updateNode } from '@/lib/genesis-data';
+import {
+  loadEquipmentRecord,
+  peekEquipmentRecord,
+  saveEquipmentDocuments,
+  saveEquipmentParts,
+  saveEquipmentPhotos,
+  type EquipmentRecord,
+} from '@/lib/equipmentLibrary';
+import { uploadFile } from '@/lib/genesis-data';
+import { loadIndexedEngineHours } from '@/lib/engineHoursIndex';
+import {
+  describeService,
+  loadEngineServiceHistory,
+  recordAttachments,
+  type EngineServiceEntry,
+  type EquipmentServiceHistory,
+} from '@/lib/equipmentServiceHistory';
+import { EquipmentEditSheet } from '@/components/EquipmentEditSheet';
+import { EquipmentPartsEditor } from '@/components/EquipmentPartsEditor';
+import { EquipmentDocumentsSection } from '@/components/EquipmentDocumentsSection';
+import {
+  CumminsEnginePhoto,
+  CumminsManufacturerDocument,
+  CumminsSpecifications,
+  CumminsTechnicalDetails,
+} from '@/components/CumminsEngineReference';
+import { isCalypsoMainEngine } from '@/lib/cumminsQsk19';
+import type { MaintenanceRow } from '@/components/MaintenanceRecordDetail';
+
+type ServiceStatus = 'On Schedule' | 'Due Soon' | 'Overdue' | 'Not recorded';
+
+const vesselLabel = (value: string) => (value || '').replace(/\bquicksilver\b/gi, 'QuickSilver');
+
+const sideWords: Record<EquipmentSide, string> = {
+  Port: 'Port Side',
+  Starboard: 'Starboard Side',
+  Generator: 'Generator',
+  Other: 'Vessel-wide',
+};
+
+/** A library row states its own identity, so its card opens before any work order exists. */
+function seedFromRecord(record: EquipmentRecord | null): EquipmentScopeSeed | null {
+  if (!record) return null;
+  const side: EquipmentSide = record.side === 'Port' || record.side === 'Starboard' || record.side === 'Generator'
+    ? record.side
+    : 'Other';
+  return {
+    boat: record.vessel || '',
+    side,
+    item: record.name,
+    system: record.category,
+    equipmentId: (record.equipmentId || '').trim(),
+  };
+}
+
+const ENGINE_BOAT_NAMES: Record<string, EngineBoat> = {
+  calypso: 'Calypso',
+  malolo: 'Malolo',
+  quicksilver: 'Quicksilver',
+};
+
+/** The engine a main-engine record tracks, or null for anything that is not a main engine. */
+function engineSideFor(record: EquipmentRecord | null, boat: string): { boat: EngineBoat; side: 'port' | 'starboard' } | null {
+  if (!record) return null;
+  if ((record.category || '').toLowerCase() !== 'main engines') return null;
+  const name = (record.name || '').toLowerCase();
+  const side = record.side === 'Port' || /\bport\b/.test(name)
+    ? 'port'
+    : record.side === 'Starboard' || /\bstarboard\b/.test(name)
+      ? 'starboard'
+      : null;
+  const engineBoat = ENGINE_BOAT_NAMES[(record.vessel || boat || '').trim().toLowerCase()];
+  if (!side || !engineBoat) return null;
+  return { boat: engineBoat, side };
+}
+
+const displayDate = (value: string) => {
+  const iso = (value || '').slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return '';
+  const parts = iso.split('-').map(Number);
+  return new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+    .format(new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12)));
+};
+
+const hoursText = (value: string) => `${value} hrs`;
+
+/** Date and time of day, so two logs saved on the same day can be told apart. */
+const displayStamp = (value: string) => {
+  const text = (value || '').trim();
+  if (!text) return '';
+  const parsed = Date.parse(text);
+  if (Number.isNaN(parsed)) return displayDate(text);
+  const hasTime = /\d{2}:\d{2}/.test(text);
+  if (!hasTime) return displayDate(text);
+  return new Intl.DateTimeFormat('en-US', {
+    month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit',
+  }).format(new Date(parsed));
+};
+
+/**
+ * Status comes only from the existing schedule result. No local date or hour
+ * cutoff is invented here: "due-now" is when the existing schedule says it is due,
+ * and an item the schedule cannot compute shows "Not recorded".
+ */
+function statusOf(forecast: ServiceForecast | undefined): ServiceStatus {
+  if (!forecast) return 'Not recorded';
+  if (forecast.status === 'overdue') return 'Overdue';
+  if (forecast.status === 'due-now') return 'Due Soon';
+  if (forecast.status === 'ready') return 'On Schedule';
+  return 'Not recorded';
+}
+
+const statusTone: Record<ServiceStatus, { chip: string; icon: typeof CheckCircle2 }> = {
+  'On Schedule': { chip: 'border-emerald-300 bg-emerald-50 text-emerald-900', icon: CheckCircle2 },
+  'Due Soon': { chip: 'border-amber-300 bg-amber-50 text-amber-900', icon: Clock3 },
+  Overdue: { chip: 'border-red-300 bg-red-50 text-red-900', icon: TriangleAlert },
+  'Not recorded': { chip: 'border-gray-300 bg-gray-100 text-gray-700', icon: Gauge },
+};
+
+function StatusPill({ status }: { status: ServiceStatus }) {
+  const tone = statusTone[status];
+  const Icon = tone.icon;
+  return (
+    <span className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-black ${tone.chip}`}>
+      <Icon size={14} />{status}
+    </span>
+  );
+}
+
+/** One collapsible card section. Touch-friendly header, closed or open on tap. */
+function Fold({
+  title, subtitle, count, open, onToggle, action, children,
+}: {
+  title: string;
+  subtitle?: string;
+  count?: number;
+  open: boolean;
+  onToggle: () => void;
+  action?: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+      <div className="flex items-center gap-2">
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={open}
+          className="flex min-h-14 flex-1 items-center gap-2 px-4 text-left active:bg-gray-50"
+        >
+          <span className="min-w-0 flex-1">
+            <span className="block text-base font-black text-black">{title}</span>
+            {subtitle && <span className="mt-0.5 block text-xs font-semibold text-gray-500">{subtitle}</span>}
+          </span>
+          {typeof count === 'number' && count > 0 && (
+            <span className="rounded-full bg-gray-100 px-2 py-0.5 text-[11px] font-black text-gray-700">{count}</span>
+          )}
+          {open ? <ChevronDown size={20} className="shrink-0 text-gray-500" /> : <ChevronRight size={20} className="shrink-0 text-gray-500" />}
+        </button>
+        {action}
+      </div>
+      {open && <div className="border-t border-gray-100 p-4">{children}</div>}
+    </section>
+  );
+}
+
+function Value({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="min-w-0 rounded-xl bg-[#F7F8FA] p-3">
+      <dt className="text-[10px] font-black uppercase tracking-wide text-gray-500">{label}</dt>
+      <dd className="mt-1 break-words text-sm font-extrabold text-black">{value || 'Not recorded'}</dd>
+    </div>
+  );
+}
+
+export type EquipmentCardProps = {
+  boat: string;
+  equipmentKey: string;
+  onBack: () => void;
+  onAddWorkOrder: (prefill: { boat: string; system: string; equipmentName: string; equipmentId: string; side: EquipmentSide }) => void;
+  onOpenRecord: (row: MaintenanceRow) => void;
+  /** Library row this card was opened from; its specifications and media are read from it. */
+  recordId?: string;
+  /** Changes when a work order was just saved, so the card re-reads its own work orders. */
+  refreshToken?: number;
+};
+
+type SectionId = 'photo' | 'manufacturer' | 'status' | 'specs' | 'parts' | 'documents' | 'open' | 'history';
+
+/** The Fleet Maintenance project itself: work orders are read from here, never copied. */
+const WORK_ORDER_PROJECT = '474wkz2BmbpiHfbW';
+/** The one work-order column this card may write: the equipment id that links a record to its equipment. */
+const WORK_ORDER_EQUIPMENT_ID_FIELD = '@eqid1';
+
+/**
+ * Work orders photographed before the photo register existed keep their URLs in the
+ * work order's own photo column. Read only, so those photographs stay visible.
+ */
+const photoUrlsIn = (documents: string) =>
+  (documents || '')
+    .split(/[\n,]+/)
+    .map((entry) => entry.trim())
+    .filter((entry) => /^https?:\/\//i.test(entry));
+
+const openDate = (row: MaintenanceRow) => (row.due || '').slice(0, 10);
+
+export function EquipmentDetailCard({ boat, equipmentKey, onBack, onAddWorkOrder, onOpenRecord, recordId, refreshToken = 0 }: EquipmentCardProps) {
+  // The record the library already read paints the card at once, so the name, id,
+  // vessel and specifications never wait on maintenance history or photographs.
+  const [record, setRecord] = useState<EquipmentRecord | null>(() => peekEquipmentRecord(recordId));
+  const [scope, setScope] = useState<EquipmentScope | null>(null);
+  const [photos, setPhotos] = useState<{ id: string; url: string; fileName: string; uploadedAt: string }[]>([]);
+  /** Work-order photographs, grouped by the work order they were filed against. */
+  const [orderPhotos, setOrderPhotos] = useState<Map<string, WorkOrderPhoto[]>>(new Map());
+  /** When each work order was created, as the work-order project itself records it. */
+  const [createdAt, setCreatedAt] = useState<Map<string, string>>(new Map());
+  /** Only the skeleton waits: it shows until the record itself is known. */
+  const [loading, setLoading] = useState(() => !peekEquipmentRecord(recordId));
+  /** True while maintenance records, photographs and service history are still arriving. */
+  const [historyLoading, setHistoryLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [tab, setTab] = useState<'history' | 'details'>('history');
+  const [open, setOpen] = useState<Record<SectionId, boolean>>({
+    photo: true, manufacturer: true, status: true, specs: false, parts: false, documents: false, open: true, history: true,
+  });
+  const [linking, setLinking] = useState('');
+  const [linkMessage, setLinkMessage] = useState('');
+  const [linkError, setLinkError] = useState('');
+  const [editing, setEditing] = useState(false);
+  const [uploading, setUploading] = useState(false);
+  const [photoError, setPhotoError] = useState('');
+  const [photoStatus, setPhotoStatus] = useState('');
+  const [viewing, setViewing] = useState<number | null>(null);
+  const [viewingOrderPhoto, setViewingOrderPhoto] = useState<{ row: MaintenanceRow; photo: WorkOrderPhoto } | null>(null);
+  /** Main-engine records resolved onto this card beyond the existing matcher, read only. */
+  const [engineHistory, setEngineHistory] = useState<EquipmentServiceHistory | null>(null);
+  /** The newest valid engine hours read from this boat's Captain's Logs, read only. */
+  const [engineHours, setEngineHours] = useState<LatestEngineHours | null>(null);
+  const [engineHoursLoading, setEngineHoursLoading] = useState(false);
+  /** A log read that failed is not the same as a boat with no reading, so they read differently. */
+  const [engineHoursUnavailable, setEngineHoursUnavailable] = useState(false);
+  /** Bumping this re-reads the Captain's Logs without reloading the rest of the card. */
+  const [engineHoursRefresh, setEngineHoursRefresh] = useState(0);
+
+  /**
+   * Reads the card in two stages so tapping never waits on history:
+   *  1. the library record (cached from the library screen) paints name, id, vessel,
+   *     specifications and photograph, and the skeleton is replaced at once;
+   *  2. maintenance records, photographs and engine history fill in behind it.
+   * A failure in stage 2 says so in the history area only; the rest of the card stays.
+   */

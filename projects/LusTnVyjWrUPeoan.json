@@ -1,0 +1,1478 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a11a11a1-0000-4000-8000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "Square Device Codes"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000101",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso AM Snorkel Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Calypso",
+              "@trip": "AM Snorkel",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "EHF46PVQG7JG",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000102",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso AM Snorkel Captain's iPad",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Calypso",
+              "@trip": "AM Snorkel",
+              "@dvnam": "Captain's iPad",
+              "@dvcod": "8P9YHXVKKJWT",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000103",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso AM Snorkel Crew iPad",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Calypso",
+              "@trip": "AM Snorkel",
+              "@dvnam": "Crew iPad",
+              "@dvcod": "066RWMWXJ1SR",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000104",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso Dinner Cruise Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Calypso",
+              "@trip": "Dinner Cruise",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "FTJE3PHBXC9N",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000105",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo AM Snorkel Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Malolo",
+              "@trip": "AM Snorkel",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "0CVDN30BRW7W",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000106",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo PM Snorkel Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Malolo",
+              "@trip": "PM Snorkel",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "XAHV900SGNQJ",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000107",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver 8:00 AM Whale Watch Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Quicksilver",
+              "@trip": "8:00 AM Whale Watch",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "86R2Q63Q65QV",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000108",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver 10:30 AM Whale Watch Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Quicksilver",
+              "@trip": "10:30 AM Whale Watch",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "GV8YH69AT483",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000109",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver 1:00 PM Whale Watch Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Quicksilver",
+              "@trip": "1:00 PM Whale Watch",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "V5FGDGJC6RJV",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a11a11a1-0000-4000-8000-000000000110",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver Whale Watches Boat Phone",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl": "Quicksilver",
+              "@trip": "Whale Watches",
+              "@dvnam": "Boat Phone",
+              "@dvcod": "EWZ58833X9BP",
+              "@src": "manual",
+              "@dstat": "MANUAL",
+              "@sqid": "__MANUAL__"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z"
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV"
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk"
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs"
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw"
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy"
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz"
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV"
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk"
+          },
+          "86622ac2-b277-4952-88be-c686dffdeea0": {
+            "id": "86622ac2-b277-4952-88be-c686dffdeea0",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "e665f21a-80f3-44fb-a4b5-78badf5cf738": {
+            "id": "e665f21a-80f3-44fb-a4b5-78badf5cf738",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "ba74292e-f212-4d20-88fa-b13598183550": {
+            "id": "ba74292e-f212-4d20-88fa-b13598183550",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "9c84584d-a31c-4baa-8fb0-4b768b494489": {
+            "id": "9c84584d-a31c-4baa-8fb0-4b768b494489",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "678e8364-b88d-449d-ac7f-d66df9fb5d83": {
+            "id": "678e8364-b88d-449d-ac7f-d66df9fb5d83",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z"
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV"
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk"
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs"
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw"
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy"
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz"
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV"
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk"
+          },
+          "cc44f661-05d0-4ad2-83ee-466abfcc2f8c": {
+            "id": "cc44f661-05d0-4ad2-83ee-466abfcc2f8c",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "dce8542e-917a-4ec6-afe7-3f8e46f8e4a5": {
+            "id": "dce8542e-917a-4ec6-afe7-3f8e46f8e4a5",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "653d668e-7f55-43a5-9470-9ee9e88ad138": {
+            "id": "653d668e-7f55-43a5-9470-9ee9e88ad138",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "1f970e9f-2b69-4640-bdad-520334a70d0f": {
+            "id": "1f970e9f-2b69-4640-bdad-520334a70d0f",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "3f8d4178-21c8-444a-afd7-0858fa2fed37": {
+            "id": "3f8d4178-21c8-444a-afd7-0858fa2fed37",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z"
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV"
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk"
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs"
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw"
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy"
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz"
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV"
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk"
+          },
+          "386fea3e-5dd3-41f3-81a3-80601f1ef172": {
+            "id": "386fea3e-5dd3-41f3-81a3-80601f1ef172",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "148557a0-3231-4605-8658-08808e4ef934": {
+            "id": "148557a0-3231-4605-8658-08808e4ef934",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "2672fff8-4793-4a13-bac0-d04197b392d3": {
+            "id": "2672fff8-4793-4a13-bac0-d04197b392d3",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "3e394f9b-58ca-40c0-99e8-7957b355d424": {
+            "id": "3e394f9b-58ca-40c0-99e8-7957b355d424",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "234d5879-ecbb-4198-a25c-4b5a6d5b60f8": {
+            "id": "234d5879-ecbb-4198-a25c-4b5a6d5b60f8",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z"
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV"
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk"
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs"
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw"
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy"
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz"
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV"
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk"
+          },
+          "6140d5fd-fc97-4d52-a36d-ee201b0cedc1": {
+            "id": "6140d5fd-fc97-4d52-a36d-ee201b0cedc1",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "d0f02dd8-9cc1-4c72-b41f-b8ddfc9905fc": {
+            "id": "d0f02dd8-9cc1-4c72-b41f-b8ddfc9905fc",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "d4dd8ac5-05c5-4eb7-9fa5-ef099e066169": {
+            "id": "d4dd8ac5-05c5-4eb7-9fa5-ef099e066169",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "bd7af12a-1fa8-404c-9d34-3cdacbfef402": {
+            "id": "bd7af12a-1fa8-404c-9d34-3cdacbfef402",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "3bae2e42-f565-428d-8083-538866c94d11": {
+            "id": "3bae2e42-f565-428d-8083-538866c94d11",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "827f4d07-71ca-4855-8814-3bcad84e7563": {
+            "id": "827f4d07-71ca-4855-8814-3bcad84e7563",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "cf338018-540b-425b-b30e-2b72951e21e7": {
+            "id": "cf338018-540b-425b-b30e-2b72951e21e7",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "55c45516-9c3d-48b0-beec-f69cdb03ced2": {
+            "id": "55c45516-9c3d-48b0-beec-f69cdb03ced2",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "cf23fb19-a38a-4c3a-a9af-617bc1260c84": {
+            "id": "cf23fb19-a38a-4c3a-a9af-617bc1260c84",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "b0f7f186-0469-403d-a266-d7bd5ccf5378": {
+            "id": "b0f7f186-0469-403d-a266-d7bd5ccf5378",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@dvnam": {
+            "id": "/attributes/@dvnam",
+            "fieldPath": "/attributes/@dvnam",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@locnm": {
+            "id": "/attributes/@locnm",
+            "fieldPath": "/attributes/@locnm",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@dvcod": {
+            "id": "/attributes/@dvcod",
+            "fieldPath": "/attributes/@dvcod",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@dstat": {
+            "id": "/attributes/@dstat",
+            "fieldPath": "/attributes/@dstat",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@dvid": {
+            "id": "/attributes/@dvid",
+            "fieldPath": "/attributes/@dvid",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@locid": {
+            "id": "/attributes/@locid",
+            "fieldPath": "/attributes/@locid",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@pairb": {
+            "id": "/attributes/@pairb",
+            "fieldPath": "/attributes/@pairb",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@pairat": {
+            "id": "/attributes/@pairat",
+            "fieldPath": "/attributes/@pairat",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@sqid": {
+            "id": "/attributes/@sqid",
+            "fieldPath": "/attributes/@sqid",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "71e38153-9745-4394-8689-986c819b3b95": {
+            "id": "71e38153-9745-4394-8689-986c819b3b95",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "zzs"
+          },
+          "3ceff815-4cbf-49c1-915f-58e0cd67f965": {
+            "id": "3ceff815-4cbf-49c1-915f-58e0cd67f965",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zzw"
+          },
+          "20994278-94e6-4b0e-97fe-dc9ca232b48a": {
+            "id": "20994278-94e6-4b0e-97fe-dc9ca232b48a",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zzy"
+          },
+          "3377e413-15a3-4878-ad39-c84c0907fbbb": {
+            "id": "3377e413-15a3-4878-ad39-c84c0907fbbb",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zzz"
+          },
+          "af68c8bb-3383-4c0d-91b7-bf8405d84755": {
+            "id": "af68c8bb-3383-4c0d-91b7-bf8405d84755",
+            "fieldPath": "/attributes/@src",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "3a06df6b-a0f2-4261-ac9c-3e6925671dfc": {
+            "id": "3a06df6b-a0f2-4261-ac9c-3e6925671dfc",
+            "fieldPath": "/attributes/@syncts",
+            "rank": "z"
+          },
+          "8fd6ab75-830c-41a2-ace9-9d796b96d87f": {
+            "id": "8fd6ab75-830c-41a2-ace9-9d796b96d87f",
+            "fieldPath": "/attributes/@synerr",
+            "rank": "zV"
+          },
+          "f8398a74-11ac-4585-81d7-79b820b22006": {
+            "id": "f8398a74-11ac-4585-81d7-79b820b22006",
+            "fieldPath": "/attributes/@vssl",
+            "rank": "zk"
+          },
+          "4e8e7989-b6d2-434f-bd47-f31a638d983a": {
+            "id": "4e8e7989-b6d2-434f-bd47-f31a638d983a",
+            "fieldPath": "/attributes/@trip",
+            "rank": "zs"
+          },
+          "1af02df9-fe7c-45ac-940b-48fc69c2ccd3": {
+            "id": "1af02df9-fe7c-45ac-940b-48fc69c2ccd3",
+            "fieldPath": "/attributes/@src",
+            "rank": "zw"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@src": {
+        "type": "string",
+        "displayName": "Source"
+      },
+      "@trip": {
+        "type": "string",
+        "displayName": "Trip"
+      },
+      "@dvcod": {
+        "type": "string",
+        "displayName": "Device Code"
+      },
+      "@pairb": {
+        "type": "string",
+        "displayName": "Pair By"
+      },
+      "@dvnam": {
+        "type": "string",
+        "displayName": "Device Name"
+      },
+      "@pairat": {
+        "type": "string",
+        "displayName": "Paired At"
+      },
+      "@dvid": {
+        "type": "string",
+        "displayName": "Device ID"
+      },
+      "@vssl": {
+        "type": "string",
+        "displayName": "Vessel"
+      },
+      "@dstat": {
+        "type": "string",
+        "displayName": "Status"
+      },
+      "@sqid": {
+        "type": "string",
+        "displayName": "Square ID"
+      },
+      "@syncts": {
+        "type": "string",
+        "displayName": "Sync Timestamp"
+      },
+      "@locid": {
+        "type": "string",
+        "displayName": "Location ID"
+      },
+      "@synerr": {
+        "type": "string",
+        "displayName": "Sync Error"
+      },
+      "@locnm": {
+        "type": "string",
+        "displayName": "Location Name"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📏"
+    }
+  }
+}

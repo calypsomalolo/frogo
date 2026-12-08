@@ -1,0 +1,2250 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "17ac2667-211d-4515-903d-64510a3f687b",
+        "text": {
+          "ops": [
+            {
+              "insert": "Sysco / HFM Price Summary"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "0358608 CREAMER PC HALF & HALF REAL ASEPTIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "0358608",
+              "@prds": "CREAMER PC HALF & HALF REAL ASEPTIC",
+              "@prlat": 33.86,
+              "@prlow": 30.61,
+              "@prhigh": 33.86,
+              "@prrng": 3.25,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "0758401 BUN HAMBURGER CLASSIC 4\" GF IW",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "0758401",
+              "@prds": "BUN HAMBURGER CLASSIC 4\" GF IW",
+              "@prlat": 54.67,
+              "@prlow": 53.31,
+              "@prhigh": 54.67,
+              "@prrng": 1.36,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "1137728 FRANK ALL-BEEF 6\" 8:1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "1137728",
+              "@prds": "FRANK ALL-BEEF 6\" 8:1",
+              "@prlat": 69.74,
+              "@prlow": 63.85,
+              "@prhigh": 72.99,
+              "@prrng": 9.14,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "1975063 NAPKIN DINNER 14.5X14.5 FINESSE WHT",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "1975063",
+              "@prds": "NAPKIN DINNER 14.5X14.5 FINESSE WHT",
+              "@prlat": 132.99,
+              "@prlow": 123.27,
+              "@prhigh": 132.99,
+              "@prrng": 9.72,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2035004 SAUSAGE PORK LINK 0.8Z CKD SKNLS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2035004",
+              "@prds": "SAUSAGE PORK LINK 0.8Z CKD SKNLS",
+              "@prlat": 61.83,
+              "@prlow": 58.77,
+              "@prhigh": 65.43,
+              "@prrng": 6.66,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2104998 STIRRER WOOD COFFEE 7.5\"",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2104998",
+              "@prds": "STIRRER WOOD COFFEE 7.5\"",
+              "@prlat": 61.14,
+              "@prlow": 61.14,
+              "@prhigh": 62.85,
+              "@prrng": 1.71,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2109272 BUN BRIOCHE SPLIT 4.5\"",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2109272",
+              "@prds": "BUN BRIOCHE SPLIT 4.5\"",
+              "@prlat": 57.51,
+              "@prlow": 54.7,
+              "@prhigh": 57.51,
+              "@prrng": 2.81,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000008",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2342105 BLEACH LIQ GRMCDL CONC 8.25%",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2342105",
+              "@prds": "BLEACH LIQ GRMCDL CONC 8.25%",
+              "@prlat": 37.72,
+              "@prlow": 37.72,
+              "@prhigh": 37.72,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2366607 EGGS WHOLE W/CITRIC ACID EASY CHILL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2366607",
+              "@prds": "EGGS WHOLE W/CITRIC ACID EASY CHILL",
+              "@prlat": 98.23,
+              "@prlow": 95.93,
+              "@prhigh": 102.61,
+              "@prrng": 6.68,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2673855 MAYONNAISE PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "2673855",
+              "@prds": "MAYONNAISE PC",
+              "@prlat": 43.7,
+              "@prlow": 40.78,
+              "@prhigh": 44.88,
+              "@prrng": 4.1,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "3712668 SAUCE BBQ ORIGINAL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "3712668",
+              "@prds": "SAUCE BBQ ORIGINAL",
+              "@prlat": 129,
+              "@prlow": 125.6,
+              "@prhigh": 132.44,
+              "@prrng": 6.84,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4000782 SALAD THREE BEAN MARINATED FANCY",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4000782",
+              "@prds": "SALAD THREE BEAN MARINATED FANCY",
+              "@prlat": 88.12,
+              "@prlow": 87.47,
+              "@prhigh": 90.12,
+              "@prrng": 2.65,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4000899 SUGAR PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4000899",
+              "@prds": "SUGAR PC",
+              "@prlat": 20.63,
+              "@prlow": 20.63,
+              "@prhigh": 22.16,
+              "@prrng": 1.53,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4005385 MUSTARD YELLOW PACKETS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4005385",
+              "@prds": "MUSTARD YELLOW PACKETS",
+              "@prlat": 30.02,
+              "@prlow": 29.36,
+              "@prhigh": 30.02,
+              "@prrng": 0.66,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000000f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4006649 MUSTARD PC YELLOW SS PACKET HEINZ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4006649",
+              "@prds": "MUSTARD PC YELLOW SS PACKET HEINZ",
+              "@prlat": 35.44,
+              "@prlow": 31.05,
+              "@prhigh": 35.44,
+              "@prrng": 4.39,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4046330 TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4046330",
+              "@prds": "TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON",
+              "@prlat": 0,
+              "@prlow": 0,
+              "@prhigh": 0,
+              "@prrng": 0,
+              "@prrev": "$0 quoted - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4250775 COCOA MIX HOT CHOCOLATE S/F.53Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4250775",
+              "@prds": "COCOA MIX HOT CHOCOLATE S/F.53Z",
+              "@prlat": 70.24,
+              "@prlow": 69.8,
+              "@prhigh": 70.24,
+              "@prrng": 0.44,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4541280 RELISH PC SWEET PICKLE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4541280",
+              "@prds": "RELISH PC SWEET PICKLE",
+              "@prlat": 34.2,
+              "@prlow": 33.41,
+              "@prhigh": 37.83,
+              "@prrng": 4.42,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000013",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4685594 GLOVE NITRILE BLACK PF MEDIUM FS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4685594",
+              "@prds": "GLOVE NITRILE BLACK PF MEDIUM FS",
+              "@prlat": 142.33,
+              "@prlow": 134.25,
+              "@prhigh": 142.33,
+              "@prrng": 8.08,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000014",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4685621 GLOVE NITRILE BLACK PF XLARGE FS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4685621",
+              "@prds": "GLOVE NITRILE BLACK PF XLARGE FS",
+              "@prlat": 142.5,
+              "@prlow": 134.53,
+              "@prhigh": 142.5,
+              "@prrng": 7.97,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000015",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4826164 BURGER PATTY BEYOND VEGAN",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "4826164",
+              "@prds": "BURGER PATTY BEYOND VEGAN",
+              "@prlat": 96.4,
+              "@prlow": 96.13,
+              "@prhigh": 98.39,
+              "@prrng": 2.26,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000016",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5026234 SOAP HAND ADVANCED AB CLN/SMTH",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "5026234",
+              "@prds": "SOAP HAND ADVANCED AB CLN/SMTH",
+              "@prlat": 238.37,
+              "@prlow": 238.37,
+              "@prhigh": 238.37,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000017",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5081611 GLOVE POLY HYBD STRCH CLR LRG",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "5081611",
+              "@prds": "GLOVE POLY HYBD STRCH CLR LRG",
+              "@prlat": 57.17,
+              "@prlow": 57.17,
+              "@prhigh": 57.17,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000018",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5174727 LINER CAN 33G 33X39 CLEAR 1.1ML",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "5174727",
+              "@prds": "LINER CAN 33G 33X39 CLEAR 1.1ML",
+              "@prlat": 124.94,
+              "@prlow": 108.72,
+              "@prhigh": 124.94,
+              "@prrng": 16.22,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000019",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5658939 FOIL ALUMINUM SHEET 12X10.75 POP",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "5658939",
+              "@prds": "FOIL ALUMINUM SHEET 12X10.75 POP",
+              "@prlat": 275.59,
+              "@prlow": 40.49,
+              "@prhigh": 275.59,
+              "@prrng": 235.1,
+              "@prrev": "Unusually wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7060383 FORK COMPOSTABLE PLA 6.5\" NATURAL HW",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7060383",
+              "@prds": "FORK COMPOSTABLE PLA 6.5\" NATURAL HW",
+              "@prlat": 56.52,
+              "@prlow": 56.52,
+              "@prhigh": 56.52,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7080229 PORK SHOULDER KALUA STYLE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7080229",
+              "@prds": "PORK SHOULDER KALUA STYLE",
+              "@prlat": 4.91,
+              "@prlow": 4.46,
+              "@prhigh": 5.27,
+              "@prrng": 0.81,
+              "@prrev": "Priced per pound - check unit before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7198375 SAUCE HOT CHOLULA (GLASS)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7198375",
+              "@prds": "SAUCE HOT CHOLULA (GLASS)",
+              "@prlat": 95.4,
+              "@prlow": 85.3,
+              "@prhigh": 95.4,
+              "@prrng": 10.1,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7224429 BUN HOT DOG PLAIN 6IN 1.9 OZ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7224429",
+              "@prds": "BUN HOT DOG PLAIN 6IN 1.9 OZ",
+              "@prlat": 38.89,
+              "@prlow": 34.98,
+              "@prhigh": 38.89,
+              "@prrng": 3.91,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7267473 TISSUE TOILET 2P 3.75 WRPD WHT",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7267473",
+              "@prds": "TISSUE TOILET 2P 3.75 WRPD WHT",
+              "@prlat": 171.33,
+              "@prlow": 154.74,
+              "@prhigh": 171.33,
+              "@prrng": 16.59,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000001f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7280119 CUP PLA COLD CLEAR 12Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7280119",
+              "@prds": "CUP PLA COLD CLEAR 12Z",
+              "@prlat": 129.98,
+              "@prlow": 129.98,
+              "@prhigh": 129.98,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7285186 DETERGENT POT/PAN ENZYMATIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7285186",
+              "@prds": "DETERGENT POT/PAN ENZYMATIC",
+              "@prlat": 69.34,
+              "@prlow": 69.34,
+              "@prhigh": 69.34,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000021",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7301022 SALAD POTATO BEST FOODS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7301022",
+              "@prds": "SALAD POTATO BEST FOODS",
+              "@prlat": 147.66,
+              "@prlow": 125.73,
+              "@prhigh": 147.66,
+              "@prrng": 21.93,
+              "@prrev": "Wide range - review before cost use"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000022",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7303665 CLEANER PINE SOL CITRIC ACID FORMULA",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7303665",
+              "@prds": "CLEANER PINE SOL CITRIC ACID FORMULA",
+              "@prlat": 78.86,
+              "@prlow": 78.23,
+              "@prhigh": 78.86,
+              "@prrng": 0.63,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000023",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7305165 CUP PLA CLEAR 12Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7305165",
+              "@prds": "CUP PLA CLEAR 12Z",
+              "@prlat": 142.81,
+              "@prlow": 140.81,
+              "@prhigh": 142.81,
+              "@prrng": 2,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000024",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7338681 SHOYU PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7338681",
+              "@prds": "SHOYU PC",
+              "@prlat": 24.69,
+              "@prlow": 24.69,
+              "@prhigh": 24.69,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000025",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7340642 CUP PAPER COLD 12OZ ONE EARTH",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7340642",
+              "@prds": "CUP PAPER COLD 12OZ ONE EARTH",
+              "@prlat": 98.04,
+              "@prlow": 95.23,
+              "@prhigh": 98.04,
+              "@prrng": 2.81,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000026",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7374738 PAN COATING VEGALENE PREMIUM AEROSOL NTF",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7374738",
+              "@prds": "PAN COATING VEGALENE PREMIUM AEROSOL NTF",
+              "@prlat": 46.03,
+              "@prlow": 46.03,
+              "@prhigh": 46.03,
+              "@prrng": 0,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000027",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7681341 DETERGENT POT/PAN LIQ BLUE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7681341",
+              "@prds": "DETERGENT POT/PAN LIQ BLUE",
+              "@prlat": 55.92,
+              "@prlow": 54.97,
+              "@prhigh": 55.92,
+              "@prrng": 0.95,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000028",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7863634 BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7863634",
+              "@prds": "BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5",
+              "@prlat": 74.61,
+              "@prlow": 69.4,
+              "@prhigh": 74.61,
+              "@prrng": 5.21,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-000000000029",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7895626 CREAMER PC FR VANILLA ASEPTIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "7895626",
+              "@prds": "CREAMER PC FR VANILLA ASEPTIC",
+              "@prlat": 33.85,
+              "@prlow": 30.66,
+              "@prhigh": 33.86,
+              "@prrng": 3.2,
+              "@prrev": ""
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3c0f000-0000-4000-8000-00000000002a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "8747859 KETCHUP PC PACKET FANCY FOIL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@prsku": "8747859",
+              "@prds": "KETCHUP PC PACKET FANCY FOIL",
+              "@prlat": 49.83,
+              "@prlow": 48.76,
+              "@prhigh": 49.83,
+              "@prrng": 1.07,
+              "@prrev": ""
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z"
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV"
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk"
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs"
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw"
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy"
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z"
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV"
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk"
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs"
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw"
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy"
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z"
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV"
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk"
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs"
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw"
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy"
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z"
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV"
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk"
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs"
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw"
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy"
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@prsku": {
+            "id": "/attributes/@prsku",
+            "fieldPath": "/attributes/@prsku",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@prds": {
+            "id": "/attributes/@prds",
+            "fieldPath": "/attributes/@prds",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@prlat": {
+            "id": "/attributes/@prlat",
+            "fieldPath": "/attributes/@prlat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@prlow": {
+            "id": "/attributes/@prlow",
+            "fieldPath": "/attributes/@prlow",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@prhigh": {
+            "id": "/attributes/@prhigh",
+            "fieldPath": "/attributes/@prhigh",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@prrng": {
+            "id": "/attributes/@prrng",
+            "fieldPath": "/attributes/@prrng",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@prrev": {
+            "id": "/attributes/@prrev",
+            "fieldPath": "/attributes/@prrev",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@prsku": {
+        "type": "string",
+        "displayName": "Sysco SKU"
+      },
+      "@prds": {
+        "type": "string",
+        "displayName": "Product"
+      },
+      "@prlat": {
+        "type": "number",
+        "displayName": "Latest Price",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@prlow": {
+        "type": "number",
+        "displayName": "Low Price",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@prhigh": {
+        "type": "number",
+        "displayName": "High Price",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@prrng": {
+        "type": "number",
+        "displayName": "Range",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@prrev": {
+        "type": "string",
+        "displayName": "Review Flag"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🗓️"
+    }
+  }
+}

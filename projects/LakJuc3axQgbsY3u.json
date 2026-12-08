@@ -1,0 +1,517 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a70",
+        "text": {
+          "ops": [
+            {
+              "insert": "Snorkel Destinations"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a71",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Molokini Crater",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a72",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Turtle Town",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a73",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Makena Landing",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a74",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Coral Gardens (Olowalu)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a75",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Honolua Bay",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a76",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Black Rock (Kaanapali)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a77",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Five Caves",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a78",
+            "text": {
+              "ops": [
+                {
+                  "insert": "McGregor Point",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a79",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mala Wharf",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f3a1b2c-4d5e-4f60-8a1b-2c3d4e5f6a7a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "West Maui Coastline",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "96bea031-71ae-4878-9993-b8755c8f7cc8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Turtle Town ( The Block) at Makena Landing"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "67dd3ef7-9fc6-46b9-b4a9-6fc41bc9d58a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Molokini Crater, Q Mooring (Calypso)"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ca9986e1-7492-4bdb-8194-e73666d43b39",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Oneloa (South Big Beach)"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1db5d5cb-a485-4e48-bfeb-7c8a7076194e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Wedding rock (big beach third entrance)"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "15507325-7967-47d9-8b20-242191d38e34",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Molokini-H (Malolo)"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d7de70a9-8d02-4868-a0f4-e14f34f350f9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Coral Gardens 2"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a8a76337-e7f0-427c-87d9-0170aae5aa47",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Molokini o mooring"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1f8cb4ca-5af6-4926-aa21-100009675df6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Nahoona Point"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fb5cad5d-9215-4594-a6dc-442e41eee976",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Wailea pt"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4467c513-c816-4045-9021-0ae524cd8ca8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Olowalu state moorings"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2ceb3270-52d2-426b-b9c9-d41ab4ce3001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Launiupoko"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📱"
+    }
+  }
+}

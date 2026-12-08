@@ -1,0 +1,1420 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "6b69bc63-1542-4b43-ad02-015caa82c60c",
+        "text": {
+          "ops": [
+            {
+              "insert": "USCG Certificate of Inspection – Vessel CALYPSO"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "79bed8be-8fca-474b-9017-2ab8f02be21e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vessel Identification",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "33183dfa-4bdb-450b-9322-3b2fcfcecbb5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel Name: CALYPSO",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "92dd4e87-89cf-4ba5-984f-7173f47ff505",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Official Number: 1254243",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "43f19e39-acae-43f9-bfe8-aa1e773cadb6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Call Sign: WDJ3970",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "aeb333b5-c89a-4ebb-bda3-a0b0b3552b49",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Service: Passenger (Inspected)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e42ee175-5d56-47eb-bc22-f498fab5672f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hailing Port: Maalaea, HI, United States",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "26b4f0a5-6438-480b-959c-61cfb719c408",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Place Built: Honolulu, HI, United States",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "632404cd-0817-4f11-ab43-a4ae2b38c90e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hull Material: Aluminum | Horsepower: 1320 | Propulsion: Diesel Reduction",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "54491ed6-032f-493c-a3df-5f05e2e0ca9b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Delivery Date: 27 Feb 2017 | Keel Laid Date: 06 Jul 2015",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3b28e04-32ac-4278-a4d1-30f3c99bebbc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gross Tons: R-63 | Net Tons: R-50 | Length: R-69.8",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fa61ea3b-e52f-4a23-970b-5819ae4f871a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Owner & Operator: KAHIKOLU LTD, PO Box 3059, Wailuku, HI 96793, United States",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "6d5a87ba-1ca7-420e-90b5-f69c4e3a8e0e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Certificate Validity",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "5d047ff3-b5a1-474b-962a-806807cf1ef1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Certification Date: 12 April 2022",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fc67d8b7-9243-4be4-9e87-94b8fd4665b0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Expiration Date: 12 April 2027",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2649bbdc-973e-4f3d-a1b9-bc0c6c8dd8fb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Inspection Completed at: Ma'alaea, HI, United States",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e926a3c0-6166-48b1-b8ea-89348ea9a91a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Issued by: D.J. Brahan, CDR, USCG by Direction — Inspection Zone: Honolulu",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c40475a8-ad90-4a83-982c-9e91a1460059",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Required Manning",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "7a399087-6eca-4f06-84b2-5c087b0b9e9b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1 Master, 5 Deckhands",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2fdba5f9-ff70-4590-8256-aa1b228b499a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "0 Licensed Mates, 0 Chief Mates, 0 Second Mates, 0 Third Mates",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "831519b7-dbc1-45f3-90dc-c11564342de1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "0 Engineers of any grade | 0 Radio Officers | 0 Able/Ordinary Seamen",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "14403596-885f-4cde-8937-0333c3e1ed54",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "0 Certified Lifeboatmen, 0 Certified Tankermen, 0 HSC Type Rating, 0 GMDSS Operators",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9a8a7972-84a0-48e8-bc7b-0e0e116b0497",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Total Persons Allowed: 163 (149 Passengers + 8 Other Persons in crew)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "daa3379a-e6d9-4e44-b5e1-83eec6db2496",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Max 80 Passengers on Second Deck | Max 30 Passengers on Third Deck",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "554b76e7-b12c-4ade-9768-c30d1e35bc12",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Passengers restricted from underwater window viewing compartment while underway and during non-daylight hours",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "81ce9e4d-0dc4-4b9b-819b-b26cab685bc1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "When engaged in whale watching or dinner cruise: Deckhands may be reduced to 3. Passenger in-water activities prohibited while manning is reduced.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "de3bcdd8-35b4-439c-9a53-dc938b75a5c2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If vessel is away from dock or passengers aboard for >12 hours in any 24-hour period: alternate Master and crew required",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "900f2596-7651-484a-9857-731ef123a424",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Route & Operational Conditions",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "008eebf1-814a-43ac-b0d7-109ba8525643",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Route Permitted: Lakes, Bays, and Sounds plus Limited Coastwise",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "04e35c29-5dfe-4f2a-bb28-522beda33939",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pacific Ocean, State of Hawaii, Hawaiian Islands — NOT MORE THAN 20 MILES FROM A HARBOR OF SAFE REFUGE",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fc6d86f4-52d1-4727-9573-495e31bac924",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Design Restrictions per MSC Approval Letter H1-2203800 (Dec 1, 2022):",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "7e181ba9-3e93-46f0-914b-982fee1ffd79",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Wave <1.5 ft → 29 kts | 1.5–3.0 ft → 23 kts | 3.0–4.5 ft → 20 kts | 4.5–6.0 ft → 18 kts",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "daf13291-bbd0-4ae6-b2ab-54529493f444",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "6.0–7.5 ft → 16 kts | 7.5–9.0 ft → 15 kts | 9.0–11.0 ft → 13.5 kts | 11.0–13.0 ft → 12.5 kts | >13.0 ft → Seek shelter at slow speed",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "822f2d49-99e9-430c-b5be-5cdf07e8f616",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Annual internal structural exams per 46 CFR 176.600 and MSM Vol. II, Section B, Chap. 4, Page B4-12",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "326ab22d-ab87-497f-936c-990ee57521b6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "One child-size life preserver required for each person weighing less than 90 lbs",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4b1fb3a9-fb8b-42f1-a7d1-ef7661cbd19f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If Work Instruction 31 provisions met: 3 deckhands may enter water while moored or at anchor during in-water passenger activities",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "cf1aec68-c78e-485c-9595-bd58fb9284bb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Hull Exams & Stability",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "8d0467a3-c114-406f-8076-5b4f48034243",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Drydock — Last Exam: 04 Jun 2025 | Prior Exam: 03 May 2023 | Next Exam: 30 Jun 2027",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f8c53d0d-81df-4df1-ad6e-f0f996318dcd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Stability Letter — Issued: 09 Jul 2025 | Issuing Office: Marine Safety Center (MSC)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "0226cba5-fb85-4966-8fff-1a6547bd8702",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lifesaving Equipment (163 Persons)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "24836956-6994-4c57-a142-7e212b4c5e31",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Life Floats / Buoyant Apparatus: 4 units, capacity 88",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "81444670-b1d4-4978-8ad7-245bad65cf4d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Life Preservers (Adult): 163 required | Life Preservers (Child): 17 required",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4e5e424e-ed5f-47bf-ba2e-bb1d33892c09",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ring Buoys: 3 total (1 with lights, 1 with line attached, 1 other)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "13d12f53-a008-4cc3-8a17-7f1eaf6b768a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Equipped with EPIRB: YES",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1c42cb8d-a9a8-44f2-828a-6db64f49e776",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lifeboats, Motor Lifeboats, Rescue Boats, Inflatable Rafts, IBA: 0 (none required)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "b04d29ac-50a1-4459-a80f-fa89826ad4e7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fire Fighting Equipment",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "3f7cb4d7-a45e-44cc-ae5a-9765a0a42f32",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Number of Fire Pumps: 1",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9be51ae8-4f85-4f52-a2ef-12545982e0fd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hose — Main Deck Starboard Stairwell: Qty 1, Diameter 1.5\", Length 50 ft",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8498382b-d75d-4327-ac6e-94ddbf03df1c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Fixed Systems — Port Machinery Space: Halocarbon 1250 cu ft | Starboard Machinery Space: Halocarbon 1250 cu ft",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "04dc2a8e-3737-434c-b125-4c27a950a9f2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Portable Extinguishers: 1× 10-B:C | 2× 2-A | 2× 40-B:C",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "bb499feb-e19a-4621-a58c-26867059422b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Annual Inspection & Amendment History",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "82b57c29-300d-4243-8314-bbf0629c2443",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "13 Apr 2023 — Annual Inspection (WALL ANDREW, SEC Hono)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7c3a80f0-5acb-4866-9167-8b91242a07bb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "11 Apr 2024 — Annual Inspection (WALL ANDREW, SEC Hono)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8c2bf20b-31a8-448d-a495-53d2cd7ffba5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "29 Apr 2025 — Third Annual Inspection (OP location–Sector Honolulu Prevention Dept–Wailuku)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7bdd8306-d826-470f-bb37-d7c2af42e715",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "27 May 2022 — Completed Credit Drydock | 04 May 2023 — Completed Credit Drydock | 04 Jun 2025 — Completed Credit Drydock",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "72edb100-b1c2-4500-a168-f4305deb471e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "11 Apr 2024 — Changed Owner/Operator Address & Changed Conditions of Operations (Sector Honolulu)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🌐"
+    }
+  }
+}

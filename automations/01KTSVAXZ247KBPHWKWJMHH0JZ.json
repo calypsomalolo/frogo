@@ -1,0 +1,104 @@
+{
+  "version": "2",
+  "flowTitle": "COI Inspection - Save Session",
+  "trigger": {
+    "valid": true,
+    "displayName": "Save COI Session",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "vessel": {
+            "type": "string",
+            "description": "Input for vessel"
+          },
+          "deficiencies": {
+            "type": "string",
+            "description": "Input for deficiencies"
+          },
+          "inspector_name": {
+            "type": "string",
+            "description": "Input for inspector_name"
+          },
+          "overall_status": {
+            "type": "string",
+            "description": "Input for overall_status"
+          },
+          "current_section": {
+            "type": "number"
+          },
+          "inspection_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "section_progress": {
+            "type": "string",
+            "description": "Input for section_progress"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b2c3d4e5-f678-90ab-cdef-222222222222",
+      "valid": false,
+      "displayName": "Create Session Record",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@inspector": {
+              "data": {
+                "value": "{{ trigger[\"inspector_name\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@inspector"
+            },
+            "@deficiencies": {
+              "data": {
+                "value": "{{ trigger[\"deficiencies\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@deficiencies"
+            },
+            "@current_section": {
+              "data": {
+                "value": "{{ trigger[\"current_section\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@current_section"
+            },
+            "@section_progress": {
+              "data": {
+                "value": "{{ trigger[\"section_progress\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@section_progress"
+            }
+          },
+          "content": "{{ trigger[\"vessel\"] }} COI — {{ trigger[\"inspection_date\"] }} ({{ trigger[\"inspector_name\"] }})",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "HNfvGQjgu9fbonTw"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "HNfvGQjgu9fbonTw": {
+      "id": "HNfvGQjgu9fbonTw",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

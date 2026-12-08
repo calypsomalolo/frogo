@@ -1,0 +1,2683 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b6c1a4f2-3a2d-4f77-9f0b-1a2b3c4d5e60",
+        "text": {
+          "ops": [
+            {
+              "insert": "Inventory Invoices"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "6297d749-e818-405f-80d5-bbc4332210d4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MAUI CHEMICAL & PAPER PRODUCTS INC"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invap": {
+                "type": "Select",
+                "optionId": "opt-draft"
+              },
+              "@invdt": "2026-11-12T21:43:19.533Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-09",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "805162 00 00",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261112-MQF1F",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/fb4f25f1-13ac-496f-8803-17caf77da865/original/invoice-1794519885962.pdf\",\"name\":\"invoice-1794519885962.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "cb079ac3-8724-4733-a61a-51edc0a3db9c",
+              "@invfn": "MAUI CHEMICAL & PAPER PRODUCTS INC – 2026-11-09 – 805162 00 00.pdf",
+              "@invvcx": "MAUI CHEMICAL & PAPER PRODUCTS INC",
+              "@invnx": "8051620000",
+              "@invvc": "MAUI CHEMICAL & PAPER PRODUCTS INC"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "dc83c339-c3c0-479a-812a-111811f087c6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco Hawaii, Inc"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-12T21:44:55.749Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-11",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2560953",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261112-8SYZX",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/9c9dbcfb-faa3-4cc8-9412-9a71486b168c/original/invoice-1794519969178.pdf\",\"name\":\"invoice-1794519969178.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "d51f9a5c-39e1-45b6-a689-12b10c61f75c",
+              "@invfn": "Sysco Hawaii, Inc – 2026-11-11 – 2560953.pdf",
+              "@invvcx": "Sysco Hawaii, Inc.",
+              "@invnx": "2560953",
+              "@invvc": "Sysco Hawaii, Inc"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4940951e-e288-4033-b506-977c20b398bc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "The Odom CorporationHonolulu Liquor #141"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-12T21:46:24.874Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2008-11-04",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "12043827",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261112-0GX5D",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/eeb5206f-548a-4137-aecc-e762c07140ae/original/invoice-page-1794519990279.jpg\",\"name\":\"invoice-page-1794519990279.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "f55e3c7b-0d24-4823-9c22-4110e90de362",
+              "@invfn": "The Odom CorporationHonolulu Liquor #141 – 2006-11-04 – 12043827.pdf",
+              "@invvcx": "The Odom Corporation Honolulu Liquor #141",
+              "@invnx": "12043827",
+              "@invvc": "The Odom CorporationHonolulu Liquor #141"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c041ccef-8426-4304-a17e-36323e8c4e2d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MAUI SODA & THE WORKS, LTD"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invap": {
+                "type": "Select",
+                "optionId": "opt-draft"
+              },
+              "@invdt": "2026-11-12T21:46:46.255Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-11",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "10002283",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261112-QYJH3",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/4b52618a-cfcb-48b4-b11d-6accc401d23f/original/invoice-1794520018556.pdf\",\"name\":\"invoice-1794520018556.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "f5005260-f02c-48af-bffa-e588f6ffcc4f",
+              "@invfn": "MAUI SODA & THE WORKS, LTD – 2026-11-11 – 10002283.pdf",
+              "@invvcx": "MAUI SODA & THE WORKS, LTD",
+              "@invnx": "10002283",
+              "@invvc": "MAUI SODA & THE WORKS, LTD"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "398d6474-39cc-47c2-a53b-7bb87d01438c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MAUI SODA & ICE WORKS, LTD"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invap": {
+                "type": "Select",
+                "optionId": "opt-draft"
+              },
+              "@invdt": "2026-11-12T21:47:04.854Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-11",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "10002363",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261112-J332P",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/2da2dd48-f23a-4b76-8b43-b70721097234/original/invoice-page-1794520029721.jpg\",\"name\":\"invoice-page-1794520029721.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "6c243321-a94a-4bd9-bf04-6651b4324adf",
+              "@invfn": "MAUI SODA & ICE WORKS, LTD – 2026-11-11 – 10002363.pdf",
+              "@invvcx": "MAUI SODA & ICE WORKS, LTD",
+              "@invnx": "10002363",
+              "@invvc": "MAUI SODA & ICE WORKS, LTD"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0e88e28-abcd-46e9-ab82-a16ef456fe63",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-15T01:54:04.456Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-14",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2561758",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261115-76JZM",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/62831936-6ee8-4bef-a6c9-5bc5821b5ff1/original/invoice-1794707695066.pdf\",\"name\":\"invoice-1794707695066.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "bd837780-a345-418e-9c48-d4f238ce0d42",
+              "@invfn": "Sysco – 2026-11-14 – 2561758.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "2561758",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ddc833be-81c0-4abe-aa71-67bae0eec44d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:06:16.459Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-19",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2562907; 2563289",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-L7UTZ",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/7b7ee716-359d-4a15-95f7-126e1fc80725/original/invoice-1795306024007.pdf\",\"name\":\"invoice-1795306024007.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "cf6c33a7-8e45-4d72-9afd-660eee1a4e4d",
+              "@invfn": "Sysco – 2026-11-19 – 2562907; 2563289.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "25629072563289",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d80288e0-23ed-43c3-a0f4-5da007836742",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:07:22.280Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-18",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2562415",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-08V4I",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/b3be56cb-4692-4e06-8d6c-a578c6bb2f60/original/invoice-1795306098124.pdf\",\"name\":\"invoice-1795306098124.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "825a2085-fb6d-412b-8024-32cd3d3f7ca9",
+              "@invfn": "Sysco – 2026-11-18 – 2562415.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "2562415",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bf6fab20-9b19-44e5-b300-6998d1f754cc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MauiChem"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:08:27.406Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-17",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "805680 00 00",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-7N8AA",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/4393dc9c-995f-4571-8ebe-2e857c9257c3/original/invoice-1795306149754.pdf\",\"name\":\"invoice-1795306149754.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "d6847897-0150-479f-ac34-98134f8ff3f6",
+              "@invfn": "MAUI CHEMICAL & PAPER PRODUCTS INC – 2026-11-17 – 805680 00 00.pdf",
+              "@invvcx": "MAUI CHEMICAL & PAPER PRODUCTS INC",
+              "@invnx": "8056800000",
+              "@invvc": "MauiChem"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a503f3ce-c78e-4444-acb4-a300fca8dd05",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mauichem"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:10:30.025Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrv"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-upload"
+              },
+              "@invno": "20261121-141030-HST",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-EZYRF",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/46b766c3-3392-4185-8d46-89ee2aa3ac56/original/invoice-1795306189575.pdf\",\"name\":\"invoice-1795306189575.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"upload\"}]",
+              "@invdk": "e0dd0296-4fcd-4a0e-8a3d-7e3ad0aabacc",
+              "@invfn": "MAUI CHEMICAL & PAPER PRODUCTS INC – 2026-11-21 – 20261121-141030-HST.pdf",
+              "@invvcx": "MAUI CHEMICAL & PAPER PRODUCTS INC",
+              "@invnx": "20261121141030hst",
+              "@invvc": "Mauichem"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3bf03fe1-dcc8-426a-a9a8-9a650d75cd48",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui soda and Iceworks"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:12:08.482Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-18",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-upload"
+              },
+              "@invno": "10002774; 10002775",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-Z5APD",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/b975ce3d-630c-444f-ba5b-5474ff2802ae/original/invoice-1795306292839.pdf\",\"name\":\"invoice-1795306292839.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"upload\"}]",
+              "@invdk": "3d2822ce-4eae-41a5-acab-c7040e5db182",
+              "@invfn": "MAUI SODA & ICE WORKS, LTD – 2026-11-18 – 10002774; 10002775.pdf",
+              "@invvcx": "MAUI SODA & ICE WORKS, LTD",
+              "@invnx": "1000277410002775",
+              "@invvc": "Maui soda and Iceworks"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c503e2cf-f3e3-4935-a6f1-94fe4348f868",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Island Distributing"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:13:03.092Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-19",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "200222519",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-3FK0B",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/19cb26c6-51bc-456d-bae2-4eb5fb10bba7/original/invoice-1795306413166.pdf\",\"name\":\"invoice-1795306413166.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "72381d4d-9c89-40c2-8599-05f0830c5882",
+              "@invfn": "ISLAND DISTRIBUTING LLC - MAUT – 2026-11-19 – 200222519.pdf",
+              "@invvcx": "ISLAND DISTRIBUTING LLC - MAUT",
+              "@invnx": "200222519",
+              "@invvc": "Island Distributing"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4f86d75d-448f-4e73-b9c7-ed8f851c1766",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Odom"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-22T00:13:54.409Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2021-11-18",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "1315917",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261122-T9NRM",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/e104cef1-655b-4d25-8e94-cb62b0d79aff/original/invoice-page-1795306439307.jpg\",\"name\":\"invoice-page-1795306439307.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "59f2606e-72d2-4e97-a12b-644bd2f26740",
+              "@invfn": "The Odom Corporation – 2021-11-18 – 1315917.pdf",
+              "@invvcx": "The Odom Corporation",
+              "@invnx": "1315917",
+              "@invvc": "Odom"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5b841397-5a9f-4623-9f88-24b6927e87ff",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui chem"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-23T23:56:07.486Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-23",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "806076 00 00",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261123-EXFO0",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/4eeadd63-fd43-4ea2-aa3c-ae563267dd58/original/invoice-1795478200342.pdf\",\"name\":\"invoice-1795478200342.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "9b7bfda1-f0a6-4ee5-b71a-c9adfe321733",
+              "@invfn": "MAUI CHEMICAL & PAPER PRODUCTS INC – 2026-11-23 – 806076 00 00.pdf",
+              "@invvcx": "MAUI CHEMICAL & PAPER PRODUCTS INC",
+              "@invnx": "8060760000",
+              "@invvc": "Maui chem"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3628d3fe-0d53-4ba0-a4f5-fb729d2c5ac5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui soda"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-30T17:49:13.120Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-25",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrv"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "10003349",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invrv"
+              },
+              "@invdi": "INV-20261130-VK8U6",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/ccd80223-d188-4586-aadc-d0123caf1879/original/invoice-1796060980515.pdf\",\"name\":\"invoice-1796060980515.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "26014b7f-0f3f-44cb-b1a6-d9db6e8ab9ae",
+              "@invfn": "Unknown Supplier – 2026-11-25 – 10003349.pdf",
+              "@invvcx": "",
+              "@invnx": "10003349",
+              "@invvc": "Maui soda"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "62ce9bcd-da7f-485d-a5c3-5dcb09990384",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-30T17:50:40.039Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-28",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2564737",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261130-7CUHF",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/7c288d5f-7191-482c-9ecb-f923d6bc8701/original/invoice-1796061130329.pdf\",\"name\":\"invoice-1796061130329.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "31bb70b3-4137-4da4-a55a-9378e33c98de",
+              "@invfn": "Sysco – 2026-11-28 – 2564737.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "2564737",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3923d7f3-f1d9-401e-b8e4-1b7dd9b89ff7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-11-30T17:52:26.254Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-11-25",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2564103",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261130-U2ORM",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/2d6a125b-1f9c-4718-bf7a-64613f16506f/original/invoice-1796061186435.pdf\",\"name\":\"invoice-1796061186435.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "7045d11b-b66d-4bdd-8350-d0df60a97e84",
+              "@invfn": "Sysco – 2026-11-25 – 2564103.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "2564103",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7cf4660e-6426-47b3-8356-3ca9015ae06e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "ISLAND DISTRIBUTING LLC - MAUI"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invap": {
+                "type": "Select",
+                "optionId": "opt-draft"
+              },
+              "@invdt": "2026-12-01T17:19:42.844Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-12-01",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "200223234; 200223557",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261201-2N4RC",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/f1730af3-33b4-4525-aad4-d87b1de61d41/original/invoice-page-1796145657608.jpg\",\"name\":\"invoice-page-1796145657608.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "a6c4bbbe-f671-49c1-938f-de356cfe26ce",
+              "@invfn": "ISLAND DISTRIBUTING LLC - MAUI – 2026-12-01 – 200223234; 200223557.pdf",
+              "@invvcx": "ISLAND DISTRIBUTING LLC - MAUI",
+              "@invnx": "200223234200223557",
+              "@invvc": "ISLAND DISTRIBUTING LLC - MAUI"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "136a79b4-3ca1-4077-89d0-d93964da73c6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui chem"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-02T22:45:37.935Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-12-01",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "806691 00 00",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261202-M9UY4",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/e9181fef-1f8a-42f7-af25-33cbc5274b79/original/invoice-1796251562267.pdf\",\"name\":\"invoice-1796251562267.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "6a92e7d1-2e04-4e78-a69d-55d9152e7be9",
+              "@invfn": "MAUI CHEMICAL & PAPER PRODUCTS INC – 2026-12-01 – 806691 00 00.pdf",
+              "@invvcx": "MAUI CHEMICAL & PAPER PRODUCTS INC",
+              "@invnx": "8066910000",
+              "@invvc": "Maui chem"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6af3be5d-3ec7-458d-bd23-2f5ebefc805a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Odom"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-02T22:46:24.363Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2006-12-09",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "13271084",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261202-WX77R",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/444f2ffc-9a15-4313-80c4-1da8a4b7ba35/original/invoice-page-1796251588199.jpg\",\"name\":\"invoice-page-1796251588199.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "6f3d3d6d-bce8-4a5f-9c39-50aa84718547",
+              "@invfn": "THE Odom CORPORATION – 2006-12-09 – 13271084.pdf",
+              "@invvcx": "THE Odom CORPORATION",
+              "@invnx": "13271084",
+              "@invvc": "Odom"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6cfba334-03d8-4461-a765-494a62d31e61",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui soda"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-03T00:17:56.448Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-12-02",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "10003716",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261203-FQXAB",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/771cf3f0-d0b3-4eab-8ff5-1b3a174b1b89/original/invoice-1796257118109.pdf\",\"name\":\"invoice-1796257118109.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "bacaf8f9-9cef-4a81-b9a1-99f57e208307",
+              "@invfn": "MAUI SODA & ICE WORKS, LTD – 2026-12-02 – 10003716.pdf",
+              "@invvcx": "MAUI SODA & ICE WORKS, LTD",
+              "@invnx": "10003716",
+              "@invvc": "Maui soda"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e097bb68-080f-418e-ba59-ad1f63e0b5c1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-03T00:18:58.475Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invidx": "2026-12-02",
+              "@invioc": {
+                "type": "Select",
+                "optionId": "opt-ocrr"
+              },
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invno": "2565363",
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invrv": {
+                "type": "Select",
+                "optionId": "opt-invok"
+              },
+              "@invdi": "INV-20261203-5P7BW",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/9eb50d30-3b00-4758-a811-123445934c48/original/invoice-1796257178622.pdf\",\"name\":\"invoice-1796257178622.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "93f8f7fb-076b-4a90-81ef-ccb7a6dcbe39",
+              "@invfn": "Sysco – 2026-12-02 – 2565363.pdf",
+              "@invvcx": "Sysco",
+              "@invnx": "2565363",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "41d39610-0aa5-442a-9429-09e2bdb76fa1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sysco"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-05T23:25:41.152Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invdi": "INV-20261205-CFY72",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/7eee6035-cf3d-4075-8be4-ccb0b6b4e1bf/original/invoice-1796513181353.pdf\",\"name\":\"invoice-1796513181353.pdf\",\"mimetype\":\"application/pdf\",\"role\":\"scan\"}]",
+              "@invdk": "1fe1974f-373f-4e88-8576-329b847b2619",
+              "@invvc": "Sysco"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "51c20e59-c308-4bc7-9ab1-69998705b5e6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maui chem"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@invdt": "2026-12-07T23:39:07.958Z",
+              "@invpg": 1,
+              "@invby": "Crew member",
+              "@invsr": {
+                "type": "Select",
+                "optionId": "opt-scan"
+              },
+              "@invst": {
+                "type": "Select",
+                "optionId": "opt-saved"
+              },
+              "@invdi": "INV-20261207-4W3W4",
+              "@invfl": "[{\"page\":1,\"url\":\"https://files.taskade.com/space-files/f4fb5f1c-dd6b-4d6e-bdce-4900f0c2fce5/original/invoice-page-1796686752171.jpg\",\"name\":\"invoice-page-1796686752171.jpg\",\"mimetype\":\"image/jpeg\",\"role\":\"scan\"}]",
+              "@invdk": "4eaeb624-7dc7-4f4f-9de0-fb5dae6722a1",
+              "@invvc": "Maui chem"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z"
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV"
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk"
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs"
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw"
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy"
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz"
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV"
+          },
+          "94d3d374-730b-483a-99c1-257fb3c8bab3": {
+            "id": "94d3d374-730b-483a-99c1-257fb3c8bab3",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "c9bdf523-7fa5-4b70-bba3-29511279305d": {
+            "id": "c9bdf523-7fa5-4b70-bba3-29511279305d",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "18b7fbcd-69b0-4edc-ae63-c5ab93fafd8b": {
+            "id": "18b7fbcd-69b0-4edc-ae63-c5ab93fafd8b",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "e7e846aa-6375-461b-b075-aa9aff727548": {
+            "id": "e7e846aa-6375-461b-b075-aa9aff727548",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "8643bf2e-e1f3-4cbc-bd77-b6339efa670b": {
+            "id": "8643bf2e-e1f3-4cbc-bd77-b6339efa670b",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "af32c7b9-66b1-48ad-b98f-70afcaf38cb1": {
+            "id": "af32c7b9-66b1-48ad-b98f-70afcaf38cb1",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "371521af-0a0e-46b0-b278-5f415eb97695": {
+            "id": "371521af-0a0e-46b0-b278-5f415eb97695",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "797713d7-bcc0-4e40-8c11-8491ba2d4f40": {
+            "id": "797713d7-bcc0-4e40-8c11-8491ba2d4f40",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "bd946115-1fff-4a7f-b4b6-2b8c28b53240": {
+            "id": "bd946115-1fff-4a7f-b4b6-2b8c28b53240",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "def4db02-2252-4eb9-b551-c4d088facca7": {
+            "id": "def4db02-2252-4eb9-b551-c4d088facca7",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "1d3a0486-31ab-40f0-a1d7-a1aaa9873ad4": {
+            "id": "1d3a0486-31ab-40f0-a1d7-a1aaa9873ad4",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "aa8be6ea-a616-4450-baf1-a4ce9369005b": {
+            "id": "aa8be6ea-a616-4450-baf1-a4ce9369005b",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z"
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV"
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk"
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs"
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw"
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy"
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz"
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV"
+          },
+          "99f5d666-5e39-48a8-ab7d-504aebbd892f": {
+            "id": "99f5d666-5e39-48a8-ab7d-504aebbd892f",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "2bb1d078-4e39-42ac-bc9d-095fbaccbbb8": {
+            "id": "2bb1d078-4e39-42ac-bc9d-095fbaccbbb8",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "49137ba2-393e-48ab-b0f3-b6700cbee8ea": {
+            "id": "49137ba2-393e-48ab-b0f3-b6700cbee8ea",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "8016622d-19e9-427b-9a5a-33d258f3c99d": {
+            "id": "8016622d-19e9-427b-9a5a-33d258f3c99d",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "f9292a0a-45af-4e22-9326-4d69b1fdbef8": {
+            "id": "f9292a0a-45af-4e22-9326-4d69b1fdbef8",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "a1b57c9a-9d72-441c-b8b6-43becf59f80f": {
+            "id": "a1b57c9a-9d72-441c-b8b6-43becf59f80f",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "fae13df0-859a-4573-87d1-28735dd8a5b0": {
+            "id": "fae13df0-859a-4573-87d1-28735dd8a5b0",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "ee181358-225f-4c78-8fdb-587275e00f08": {
+            "id": "ee181358-225f-4c78-8fdb-587275e00f08",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "bb1007e8-d0dc-4c81-888a-bd612f0dcd85": {
+            "id": "bb1007e8-d0dc-4c81-888a-bd612f0dcd85",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "2fafee52-0a83-48cc-b2d7-506ebec592ae": {
+            "id": "2fafee52-0a83-48cc-b2d7-506ebec592ae",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "31462f93-bcd7-4742-864a-bd4a26508563": {
+            "id": "31462f93-bcd7-4742-864a-bd4a26508563",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "7b0f90b2-0c7e-4455-98f9-1e586ac31d4c": {
+            "id": "7b0f90b2-0c7e-4455-98f9-1e586ac31d4c",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z"
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV"
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk"
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs"
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw"
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy"
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz"
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV"
+          },
+          "45f8729b-6d86-41ca-8112-74d6d835bae5": {
+            "id": "45f8729b-6d86-41ca-8112-74d6d835bae5",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "c1f8ba12-6f57-4d8d-ba80-0b636f92c690": {
+            "id": "c1f8ba12-6f57-4d8d-ba80-0b636f92c690",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "57b79fca-aac4-46b5-a36d-135b85c8818d": {
+            "id": "57b79fca-aac4-46b5-a36d-135b85c8818d",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "66be3c9a-067b-4e90-878d-e3143a58e3c3": {
+            "id": "66be3c9a-067b-4e90-878d-e3143a58e3c3",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "01b2f0c0-dfa1-40f2-a69d-c7cf7a2aae4a": {
+            "id": "01b2f0c0-dfa1-40f2-a69d-c7cf7a2aae4a",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "5f64fce4-39d7-4281-8af3-c377ba6d23ca": {
+            "id": "5f64fce4-39d7-4281-8af3-c377ba6d23ca",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "f750b554-a123-4449-be43-b10ade4fc95b": {
+            "id": "f750b554-a123-4449-be43-b10ade4fc95b",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "bb9788b9-e814-4b03-bf4b-5bcd1fd2c723": {
+            "id": "bb9788b9-e814-4b03-bf4b-5bcd1fd2c723",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "a97c5837-6027-4196-a9bc-6d34c443bdd9": {
+            "id": "a97c5837-6027-4196-a9bc-6d34c443bdd9",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "bb579744-d0ba-467f-a056-33dd47c522d7": {
+            "id": "bb579744-d0ba-467f-a056-33dd47c522d7",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "dc5915c5-db6c-4b9b-a152-9517cab357cc": {
+            "id": "dc5915c5-db6c-4b9b-a152-9517cab357cc",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "66ee1ee2-f712-4b51-892b-689265a6230f": {
+            "id": "66ee1ee2-f712-4b51-892b-689265a6230f",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z"
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV"
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk"
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs"
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw"
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy"
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz"
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV"
+          },
+          "e96947fe-4e7a-4cce-9a2e-70c4a7b9fa3c": {
+            "id": "e96947fe-4e7a-4cce-9a2e-70c4a7b9fa3c",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "8fc4e52c-4a5e-42c9-8b0f-2ed2d84bb410": {
+            "id": "8fc4e52c-4a5e-42c9-8b0f-2ed2d84bb410",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "2b9dc3ba-f079-46bc-a8ca-0d2b3777e40a": {
+            "id": "2b9dc3ba-f079-46bc-a8ca-0d2b3777e40a",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "f45efcdf-1ec4-49a7-9ad7-5322ead77e9c": {
+            "id": "f45efcdf-1ec4-49a7-9ad7-5322ead77e9c",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "de0f8d21-ffb5-415c-b989-244b707ce5db": {
+            "id": "de0f8d21-ffb5-415c-b989-244b707ce5db",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "f47a055b-9e18-4771-b8d2-6c17fa1e3a08": {
+            "id": "f47a055b-9e18-4771-b8d2-6c17fa1e3a08",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "ef45ae62-1d8e-4033-bd10-1b403d9396e2": {
+            "id": "ef45ae62-1d8e-4033-bd10-1b403d9396e2",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "b1e9029e-6f80-4757-8e70-a264b130b1e7": {
+            "id": "b1e9029e-6f80-4757-8e70-a264b130b1e7",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "567ca90d-246d-4f79-9c4a-a2fdd0d4a9df": {
+            "id": "567ca90d-246d-4f79-9c4a-a2fdd0d4a9df",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "a88709c7-6a7b-4bc6-87ce-a1cc2b8270d0": {
+            "id": "a88709c7-6a7b-4bc6-87ce-a1cc2b8270d0",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "cd093d8b-588a-4e58-87d0-b8ab1bbce5f6": {
+            "id": "cd093d8b-588a-4e58-87d0-b8ab1bbce5f6",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "4c09d064-af56-469e-9325-12fa97d50255": {
+            "id": "4c09d064-af56-469e-9325-12fa97d50255",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "f914f0d2-b171-47ed-8266-5d7a6c389b30": {
+            "id": "f914f0d2-b171-47ed-8266-5d7a6c389b30",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "ca4b6af3-d63e-4684-8a6b-4a6898b1a666": {
+            "id": "ca4b6af3-d63e-4684-8a6b-4a6898b1a666",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "69eca4cc-ac4d-4532-a311-76d647d64d16": {
+            "id": "69eca4cc-ac4d-4532-a311-76d647d64d16",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "a1119376-3721-4172-a137-7f5b85e1ffd2": {
+            "id": "a1119376-3721-4172-a137-7f5b85e1ffd2",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "f8fddfaf-46b3-4199-bc50-ca8e00b4abab": {
+            "id": "f8fddfaf-46b3-4199-bc50-ca8e00b4abab",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "e02f3707-8bff-4179-a045-3625e7f56d3e": {
+            "id": "e02f3707-8bff-4179-a045-3625e7f56d3e",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "73d82cbb-b1c7-42f9-8582-b79eea42ff23": {
+            "id": "73d82cbb-b1c7-42f9-8582-b79eea42ff23",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "572fb715-b9f5-44af-90d2-b5cd3a4fbd26": {
+            "id": "572fb715-b9f5-44af-90d2-b5cd3a4fbd26",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "1ae7d770-2314-4c60-a7d3-87ceb5bae8c9": {
+            "id": "1ae7d770-2314-4c60-a7d3-87ceb5bae8c9",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "319af337-e75a-4b5d-bfa6-60c86366c454": {
+            "id": "319af337-e75a-4b5d-bfa6-60c86366c454",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "0327b3d5-ba13-4ff0-9d77-3f67052630ec": {
+            "id": "0327b3d5-ba13-4ff0-9d77-3f67052630ec",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "323427d0-fc8b-4ba9-a43b-f9f6d391bcb3": {
+            "id": "323427d0-fc8b-4ba9-a43b-f9f6d391bcb3",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@invvc": {
+            "id": "/attributes/@invvc",
+            "fieldPath": "/attributes/@invvc",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@invdt": {
+            "id": "/attributes/@invdt",
+            "fieldPath": "/attributes/@invdt",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@invby": {
+            "id": "/attributes/@invby",
+            "fieldPath": "/attributes/@invby",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@invst": {
+            "id": "/attributes/@invst",
+            "fieldPath": "/attributes/@invst",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@invsr": {
+            "id": "/attributes/@invsr",
+            "fieldPath": "/attributes/@invsr",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@invpg": {
+            "id": "/attributes/@invpg",
+            "fieldPath": "/attributes/@invpg",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@invfl": {
+            "id": "/attributes/@invfl",
+            "fieldPath": "/attributes/@invfl",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@invdk": {
+            "id": "/attributes/@invdk",
+            "fieldPath": "/attributes/@invdk",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "717a499a-da05-4695-b135-29acd21dbae7": {
+            "id": "717a499a-da05-4695-b135-29acd21dbae7",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "zzk"
+          },
+          "40951b23-47e1-4b08-a66b-ec6c37da4927": {
+            "id": "40951b23-47e1-4b08-a66b-ec6c37da4927",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zzs"
+          },
+          "8bc736ba-244a-4e35-9944-a9f9fe56093e": {
+            "id": "8bc736ba-244a-4e35-9944-a9f9fe56093e",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zzw"
+          },
+          "ed13b932-84a5-453f-a5b5-ddefc50ebc2f": {
+            "id": "ed13b932-84a5-453f-a5b5-ddefc50ebc2f",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zzy"
+          },
+          "8c470f21-4a2c-4fd5-a277-d08a01c4d9f5": {
+            "id": "8c470f21-4a2c-4fd5-a277-d08a01c4d9f5",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zzz"
+          },
+          "3b6cf958-6538-4a80-aabc-9f3335a37c9d": {
+            "id": "3b6cf958-6538-4a80-aabc-9f3335a37c9d",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zzzV"
+          },
+          "81df62eb-7780-4189-a326-89d22857e0b1": {
+            "id": "81df62eb-7780-4189-a326-89d22857e0b1",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zzzk"
+          },
+          "6fc97e27-59d4-4dcb-bfa7-daf8af33f10f": {
+            "id": "6fc97e27-59d4-4dcb-bfa7-daf8af33f10f",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzzs"
+          },
+          "027358fe-5805-42ef-8295-5051e913ffd5": {
+            "id": "027358fe-5805-42ef-8295-5051e913ffd5",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzzw"
+          },
+          "43b25a0a-d1c5-45db-b378-5fb3ad103556": {
+            "id": "43b25a0a-d1c5-45db-b378-5fb3ad103556",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzzy"
+          },
+          "93387f52-f69e-49cf-82ba-3aec0705a04a": {
+            "id": "93387f52-f69e-49cf-82ba-3aec0705a04a",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzzz"
+          },
+          "adbb59ab-a631-4a00-b41b-8407b4b31b80": {
+            "id": "adbb59ab-a631-4a00-b41b-8407b4b31b80",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzzzV"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "4c4b12ed-e203-41bf-ba5f-70dfab40d436": {
+            "id": "4c4b12ed-e203-41bf-ba5f-70dfab40d436",
+            "fieldPath": "/attributes/@invdi",
+            "rank": "z"
+          },
+          "1b012e38-9893-48d1-a916-937d780d403d": {
+            "id": "1b012e38-9893-48d1-a916-937d780d403d",
+            "fieldPath": "/attributes/@invap",
+            "rank": "zV"
+          },
+          "2c3d6ae9-9ade-4cc8-bcc7-617f2541fb9b": {
+            "id": "2c3d6ae9-9ade-4cc8-bcc7-617f2541fb9b",
+            "fieldPath": "/attributes/@invrb",
+            "rank": "zk"
+          },
+          "de0ebd57-c4dd-4c58-b6c8-4032d0ccf6d3": {
+            "id": "de0ebd57-c4dd-4c58-b6c8-4032d0ccf6d3",
+            "fieldPath": "/attributes/@invrt",
+            "rank": "zs"
+          },
+          "0ac2e128-21ac-4f8d-90bb-d7f0a27495af": {
+            "id": "0ac2e128-21ac-4f8d-90bb-d7f0a27495af",
+            "fieldPath": "/attributes/@invrc",
+            "rank": "zw"
+          },
+          "7d3cde74-c5e6-4c92-92eb-dca403e35f47": {
+            "id": "7d3cde74-c5e6-4c92-92eb-dca403e35f47",
+            "fieldPath": "/attributes/@invfn",
+            "rank": "zy"
+          },
+          "38585e74-2c00-4d9d-8c70-2bc7b1712277": {
+            "id": "38585e74-2c00-4d9d-8c70-2bc7b1712277",
+            "fieldPath": "/attributes/@invrv",
+            "rank": "zz"
+          },
+          "59480fd9-0420-43b4-a182-559cd0149664": {
+            "id": "59480fd9-0420-43b4-a182-559cd0149664",
+            "fieldPath": "/attributes/@invno",
+            "rank": "zzV"
+          },
+          "6ba83db1-8457-4b80-8789-426fe0792d63": {
+            "id": "6ba83db1-8457-4b80-8789-426fe0792d63",
+            "fieldPath": "/attributes/@invnx",
+            "rank": "zzk"
+          },
+          "eae919d5-738a-4d9c-b8d9-9214b4dc8068": {
+            "id": "eae919d5-738a-4d9c-b8d9-9214b4dc8068",
+            "fieldPath": "/attributes/@invvcx",
+            "rank": "zzs"
+          },
+          "b6ee73d6-1b7a-4b82-9b99-24f0f766a25a": {
+            "id": "b6ee73d6-1b7a-4b82-9b99-24f0f766a25a",
+            "fieldPath": "/attributes/@invidx",
+            "rank": "zzw"
+          },
+          "911885b5-0bd3-4fe3-8376-8cab2286d147": {
+            "id": "911885b5-0bd3-4fe3-8376-8cab2286d147",
+            "fieldPath": "/attributes/@invioc",
+            "rank": "zzy"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@invap": {
+        "type": "Select",
+        "displayName": "Approval Status",
+        "options": {
+          "opt-pend": {
+            "id": "opt-pend",
+            "name": "Pending Review",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "opt-draft": {
+            "id": "opt-draft",
+            "name": "Draft",
+            "color": "#94a3b8",
+            "rank": "1"
+          },
+          "opt-rcd": {
+            "id": "opt-rcd",
+            "name": "Received",
+            "color": "#10b981",
+            "rank": "2"
+          }
+        }
+      },
+      "@invdt": {
+        "type": "string",
+        "displayName": "Captured At (HST)"
+      },
+      "@invrb": {
+        "type": "string",
+        "displayName": "Received By"
+      },
+      "@invrc": {
+        "type": "string",
+        "displayName": "Receiving Record ID"
+      },
+      "@invpg": {
+        "type": "number",
+        "displayName": "Page Count",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@invby": {
+        "type": "string",
+        "displayName": "Captured By"
+      },
+      "@invidx": {
+        "type": "string",
+        "displayName": "Invoice Date"
+      },
+      "@invioc": {
+        "type": "Select",
+        "displayName": "OCR Status",
+        "options": {
+          "opt-ocrn": {
+            "id": "opt-ocrn",
+            "name": "Not Read",
+            "color": "#8aa4b5",
+            "rank": "0"
+          },
+          "opt-ocrr": {
+            "id": "opt-ocrr",
+            "name": "Read",
+            "color": "#0b6e4f",
+            "rank": "1"
+          },
+          "opt-ocrv": {
+            "id": "opt-ocrv",
+            "name": "Needs Review",
+            "color": "#b7791f",
+            "rank": "2"
+          },
+          "opt-ocrf": {
+            "id": "opt-ocrf",
+            "name": "Read Failed",
+            "color": "#b42318",
+            "rank": "3"
+          }
+        }
+      },
+      "@invsr": {
+        "type": "Select",
+        "displayName": "Source",
+        "options": {
+          "opt-scan": {
+            "id": "opt-scan",
+            "name": "Scan",
+            "color": "#3b82f6",
+            "rank": "0"
+          },
+          "opt-upload": {
+            "id": "opt-upload",
+            "name": "Upload",
+            "color": "#8b5cf6",
+            "rank": "1"
+          }
+        }
+      },
+      "@invno": {
+        "type": "string",
+        "displayName": "Invoice Number"
+      },
+      "@invst": {
+        "type": "Select",
+        "displayName": "Status",
+        "options": {
+          "opt-draft": {
+            "id": "opt-draft",
+            "name": "Draft",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "opt-saved": {
+            "id": "opt-saved",
+            "name": "Saved",
+            "color": "#10b981",
+            "rank": "1"
+          }
+        }
+      },
+      "@invrt": {
+        "type": "string",
+        "displayName": "Received At (HST)"
+      },
+      "@invrv": {
+        "type": "Select",
+        "displayName": "Supplier Review",
+        "options": {
+          "opt-invok": {
+            "id": "opt-invok",
+            "name": "Confirmed",
+            "color": "#0b8a5f",
+            "rank": "0"
+          },
+          "opt-invrv": {
+            "id": "opt-invrv",
+            "name": "Needs Review",
+            "color": "#b7791f",
+            "rank": "1"
+          }
+        }
+      },
+      "@invdi": {
+        "type": "string",
+        "displayName": "Document ID"
+      },
+      "@invfl": {
+        "type": "string",
+        "displayName": "Files (JSON)"
+      },
+      "@invdk": {
+        "type": "string",
+        "displayName": "Document Key"
+      },
+      "@invfn": {
+        "type": "string",
+        "displayName": "Display Filename"
+      },
+      "@invvcx": {
+        "type": "string",
+        "displayName": "Supplier Key"
+      },
+      "@invnx": {
+        "type": "string",
+        "displayName": "Invoice Number Key"
+      },
+      "@invvc": {
+        "type": "string",
+        "displayName": "Vendor"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📧"
+    }
+  }
+}

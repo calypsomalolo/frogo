@@ -1,0 +1,1144 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "81a7ddd0-f03c-45fd-98fc-8cc89a96bd54",
+        "text": {
+          "ops": [
+            {
+              "insert": "Social Media Monitor — Calypso Safety Portal"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "9553e9a5-5cd6-4bd9-97b8-fc9e4bb98a34",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Social Media URLs to Monitor",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a56385d7-2ad0-4b6f-8826-51cc4b06c476",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Malolo — Facebook",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.facebook.com/CalypsoMaui",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "fb"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "calypso"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c52c2205-4a3d-4cae-9475-759fc3b3a64e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Malolo — Instagram",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.instagram.com/calypso.maui",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "ig"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "calypso"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "05640a55-4e68-4009-bf8b-08cba0ca1941",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Malolo — TripAdvisor",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.tripadvisor.com/Attraction_Review-g60714-d592562-Reviews-Calypso_Adventures-Lahaina_Maui_Hawaii.html",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "ta"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "calypso"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c83f7c01-5308-431d-b39f-02f76e0f0407",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Malolo — Yelp",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.yelp.com/biz/calypso-adventures-lahaina",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "yelp"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "calypso"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3cd1ac96-1522-4a0a-bba0-983c0953af7b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver — Facebook",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.facebook.com/QuicksilverMaui",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "fb"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "quicksilver"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "61604148-6a9a-4ed7-b471-a17712692c06",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver — Instagram",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.instagram.com/quicksilvermaui",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "ig"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "quicksilver"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "385c96ad-581a-44b0-8fa8-700afc40b0ba",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver — TripAdvisor",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.tripadvisor.com/Attraction_Review-g60714-d7124380-Reviews-Quicksilver_Maui-Lahaina_Maui_Hawaii.html",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "ta"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "quicksilver"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f4eeda4b-a8b5-4e09-902c-59aea783d68e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver — Yelp",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@url01": "https://www.yelp.com/biz/quicksilver-maui-lahaina",
+                  "@plat1": {
+                    "type": "Select",
+                    "optionId": "yelp"
+                  },
+                  "@vssl1": {
+                    "type": "Select",
+                    "optionId": "quicksilver"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "fbb0c97e-7f21-41bc-8a48-93f5f16ecb30",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Manager Alert Contacts",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "fce8ed66-339e-4251-8fed-01e7e071b68d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Michael Worrell — Email: (update email here) | Phone: (update phone here)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a66f36a9-65c8-46a9-b93b-728fc54a5bb7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Zach LaPrade — Email: (update email here) | Phone: (update phone here)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "fd4d006b-cde3-4f41-9a84-bb2bbb006f48",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Crew & Captain Names to Watch",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "aa009e65-006f-472a-8714-ef12f237eddd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Add crew and captain names here — one per line — the AI bot will watch for any of these names in reviews",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "99c81b63-ad41-45d3-8504-8ca06dc71265",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Example: Captain Mike, Captain Dave, Crew Member John",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z"
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z"
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z"
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z"
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@plat1": {
+            "id": "/attributes/@plat1",
+            "fieldPath": "/attributes/@plat1",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "zk",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@url01": {
+        "type": "string",
+        "displayName": "URL"
+      },
+      "@plat1": {
+        "type": "Select",
+        "displayName": "Platform",
+        "options": {
+          "fb": {
+            "id": "fb",
+            "name": "Facebook",
+            "color": "#1877F2",
+            "rank": "0"
+          },
+          "ig": {
+            "id": "ig",
+            "name": "Instagram",
+            "color": "#E1306C",
+            "rank": "1"
+          },
+          "ta": {
+            "id": "ta",
+            "name": "TripAdvisor",
+            "color": "#34E0A1",
+            "rank": "2"
+          },
+          "yelp": {
+            "id": "yelp",
+            "name": "Yelp",
+            "color": "#FF1A1A",
+            "rank": "3"
+          }
+        }
+      },
+      "@vssl1": {
+        "type": "Select",
+        "displayName": "Vessel",
+        "options": {
+          "calypso": {
+            "id": "calypso",
+            "name": "Calypso Malolo",
+            "color": "#0EA5E9",
+            "rank": "0"
+          },
+          "quicksilver": {
+            "id": "quicksilver",
+            "name": "Quicksilver",
+            "color": "#8B5CF6",
+            "rank": "1"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📒"
+    }
+  }
+}

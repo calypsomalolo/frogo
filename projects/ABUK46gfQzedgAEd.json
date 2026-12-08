@@ -1,0 +1,2334 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "5d0c2a75-2d9e-4b8a-9c3f-1f0b4c7a6e11",
+        "text": {
+          "ops": [
+            {
+              "insert": "FLEET EQUIPMENT LIBRARY"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "9f1c2a44-7b10-4d51-9a2e-3c5d8e71b0a1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso main engines are separate cards in the Equipment Library. Port and Starboard each open their own detail card; returning from a card goes back to the library. Root cause was Select option ids (opt-calypso, opt-cat-me) being stringified instead of resolved to labels, so grouping never matched Calypso. Port still has no manufacturer, model or rated power in the record, so it shows Not recorded.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": true,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f1c2a44-7b10-4d51-9a2e-3c5d8e71b0a2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso port engine record is missing manufacturer, model and rated power. Starboard has Cummins / QSK19-M Tier 3 / 660 HP. Port values have not been invented; they need an authoritative source or owner approval before being written.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": true,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7d3e104-8c62-4b57-9e21-6f0c4b8d5a19",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Port Main Engine",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@eqstat": {
+                "type": "Select",
+                "optionId": "opt-stat-active"
+              },
+              "@eqside": {
+                "type": "Select",
+                "optionId": "opt-side-port"
+              },
+              "@eqrpm": "1,800 RPM",
+              "@eqoil": "60.6 L (16 U.S. gal), standard pan, as configured",
+              "@eqcat": {
+                "type": "Select",
+                "optionId": "opt-cat-me"
+              },
+              "@eqspecs": "Engine family | QSK19 MCRS\nApplication | Marine propulsion\nRating definition | Continuous\nConfiguration | In-line 6-cylinder, 4-stroke diesel\nDisplacement | 19 L / 1,150 cu in\nBore | 159 mm (6.25 in)\nStroke | 159 mm (6.25 in)\nRotation | Counterclockwise facing flywheel\nAspiration | Turbocharged / Aftercooled\nEmissions | IMO Tier II / EPA Tier 3\nReference length | 2,007 mm / 79 in\nReference width | 963 mm / 38 in\nReference height | 1,880 mm / 74 in\nReference weight | 2,189 kg / 4,825 lb\nDocument | Cummins bulletin M10109, QSK19 MCRS ratings sheet, stored in Equipment documents",
+              "@eqnotes": "Equipment record only. Specifications, photographs, parts and documents are entered from this card and are not copied from work orders.",
+              "@eqves": {
+                "type": "Select",
+                "optionId": "opt-calypso"
+              },
+              "@eqpower": "660 HP / 492 kW",
+              "@eqmake": "Cummins",
+              "@eqmodel": "QSK19-M",
+              "@eqpid": "CALY-ENG-PORT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d9f2c4e8-7b1a-4d56-9e3c-8a2f6b4d5e79",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starboard Main Engine",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@eqstat": {
+                "type": "Select",
+                "optionId": "opt-stat-active"
+              },
+              "@eqside": {
+                "type": "Select",
+                "optionId": "opt-side-stbd"
+              },
+              "@eqrpm": "1,800 RPM",
+              "@eqoil": "60.6 L (16 U.S. gal), standard pan, as configured",
+              "@eqcat": {
+                "type": "Select",
+                "optionId": "opt-cat-me"
+              },
+              "@eqspecs": "Engine family | QSK19 MCRS\nApplication | Marine propulsion\nRating definition | Continuous\nConfiguration | In-line 6-cylinder, 4-stroke diesel\nDisplacement | 19 L / 1,150 cu in\nBore | 159 mm (6.25 in)\nStroke | 159 mm (6.25 in)\nRotation | Counterclockwise facing flywheel\nAspiration | Turbocharged / Aftercooled\nEmissions | IMO Tier II / EPA Tier 3\nReference length | 2,007 mm / 79 in\nReference width | 963 mm / 38 in\nReference height | 1,880 mm / 74 in\nReference weight | 2,189 kg / 4,825 lb\nDocument | Cummins bulletin M10109, QSK19 MCRS ratings sheet, stored in Equipment documents",
+              "@eqnotes": "Equipment record only. Specifications, photographs, parts and documents are entered from this card and are not copied from work orders. Leave any figure blank rather than estimating it.",
+              "@eqves": {
+                "type": "Select",
+                "optionId": "opt-calypso"
+              },
+              "@eqpower": "660 HP / 492 kW",
+              "@eqmake": "Cummins",
+              "@eqmodel": "QSK19-M",
+              "@eqpid": "CALY-ENG-STBD"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8f2a41c6-6b1d-4a2e-b7c9-0d4e6a1f3b21",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3c9b7e52-41d8-4f6c-8a15-2e7d9b0c4a32",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "32f0b7a8-1357-46ab-99e3-75e333deff97",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Head Flush Solenoid/diaphram"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@eqstat": {
+                "type": "Select",
+                "optionId": "opt-stat-active"
+              },
+              "@eqside": {
+                "type": "Select",
+                "optionId": "opt-side-other"
+              },
+              "@eqphoto": "https://files.taskade.com/space-files/26c5cbaf-1084-4a99-bcfb-4f9134ce5c71/original/image.jpg",
+              "@eqcat": {
+                "type": "Select",
+                "optionId": "opt-cat-pump"
+              },
+              "@eqphotos": "",
+              "@eqloc": "Heads",
+              "@eqves": {
+                "type": "Select",
+                "optionId": "opt-calypso"
+              },
+              "@eqmake": "Headhunter",
+              "@eqmodel": "VO-2400",
+              "@eqpid": "CALY-EQ-003"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a3421722-0155-4566-8302-0630b7b6c7f2",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a8fd269a-4a92-40f1-b1f5-0428668eb052",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "efed5845-2a42-4494-b4e9-2317c6ad9f6a",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6820a53f-0a37-40c4-b83a-cf4e717d444f",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d6751fed-a62b-40e1-9d75-d65f10a83563",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "97925448-0f41-4ae2-9f6b-07235e9ff213",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9d48e694-1544-45c6-87c4-8ec70668b23a",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "43e355b6-8e4b-4900-a7b8-46cb70367179",
+            "text": {
+              "ops": []
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ec764b7f-f292-4825-8b38-b6438fd21674",
+            "text": {
+              "ops": [
+                {
+                  "insert": "QA slug2"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@eqves": {
+                "type": "Select",
+                "optionId": "opt-malolo"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0cc265f8-b477-46eb-8e38-b2fd27351465",
+            "text": {
+              "ops": [
+                {
+                  "insert": "QA probe titled"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@eqpid": "QA-PROBE-001",
+              "@eqves": {
+                "type": "Select",
+                "optionId": "opt-malolo"
+              },
+              "@eqcat": {
+                "type": "Select",
+                "optionId": "opt-cat-other"
+              },
+              "@eqstat": {
+                "type": "Select",
+                "optionId": "opt-stat-active"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z"
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV"
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk"
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs"
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw"
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy"
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz"
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV"
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk"
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs"
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw"
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy"
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz"
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV"
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk"
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs"
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy"
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz"
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV"
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk"
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs"
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw"
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy"
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz"
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV"
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk"
+          },
+          "003437cb-8c3c-4fa5-8d1a-8e0448b3d568": {
+            "id": "003437cb-8c3c-4fa5-8d1a-8e0448b3d568",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "e4fcd9f3-fe4b-49ac-b1a1-031d1794a5b6": {
+            "id": "e4fcd9f3-fe4b-49ac-b1a1-031d1794a5b6",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "18564e73-9c73-41a9-a6d0-8740428d1d48": {
+            "id": "18564e73-9c73-41a9-a6d0-8740428d1d48",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "a512a8ef-d551-4394-8f95-f6b4e7464c41": {
+            "id": "a512a8ef-d551-4394-8f95-f6b4e7464c41",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "7d0f0d64-0674-4a11-8f98-1ac401760fa3": {
+            "id": "7d0f0d64-0674-4a11-8f98-1ac401760fa3",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z"
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV"
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk"
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs"
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw"
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy"
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz"
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV"
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk"
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs"
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw"
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy"
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz"
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV"
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk"
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs"
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy"
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz"
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV"
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk"
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs"
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw"
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy"
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz"
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV"
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk"
+          },
+          "2a1c5e47-b9d0-4bf2-8abd-14ac397ad16f": {
+            "id": "2a1c5e47-b9d0-4bf2-8abd-14ac397ad16f",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "c00232cb-6b98-4853-af29-5d16a4d5d5e3": {
+            "id": "c00232cb-6b98-4853-af29-5d16a4d5d5e3",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "2a8aabfb-d3d4-45e6-b06f-1dc5456d6a04": {
+            "id": "2a8aabfb-d3d4-45e6-b06f-1dc5456d6a04",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "1b08d339-add9-4b5a-946a-722dd5efc662": {
+            "id": "1b08d339-add9-4b5a-946a-722dd5efc662",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "33b45796-37b7-4d7b-9ce7-1c17a2f0e033": {
+            "id": "33b45796-37b7-4d7b-9ce7-1c17a2f0e033",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z"
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV"
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk"
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs"
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw"
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy"
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz"
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV"
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk"
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs"
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw"
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy"
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz"
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV"
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk"
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs"
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy"
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz"
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV"
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk"
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs"
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw"
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy"
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz"
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV"
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk"
+          },
+          "e9ce479d-ac70-46b3-895d-9b891f7a335a": {
+            "id": "e9ce479d-ac70-46b3-895d-9b891f7a335a",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "fceb285c-bc39-43c0-964f-d43725dd8158": {
+            "id": "fceb285c-bc39-43c0-964f-d43725dd8158",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "4fc8a9f4-0498-4cef-9eab-3c665e2041c4": {
+            "id": "4fc8a9f4-0498-4cef-9eab-3c665e2041c4",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "eb080db7-5999-42b3-a132-77883f861f6a": {
+            "id": "eb080db7-5999-42b3-a132-77883f861f6a",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "939c5102-cb37-45e2-b35a-5a4916cd694c": {
+            "id": "939c5102-cb37-45e2-b35a-5a4916cd694c",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z"
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV"
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk"
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs"
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw"
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy"
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz"
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV"
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk"
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs"
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw"
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy"
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz"
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV"
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk"
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs"
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy"
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz"
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV"
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk"
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs"
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw"
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy"
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz"
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV"
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk"
+          },
+          "59b6592d-4c09-4037-bd27-e33e078c2e70": {
+            "id": "59b6592d-4c09-4037-bd27-e33e078c2e70",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "c258c72a-c60d-42b3-8d88-1f5289e4e489": {
+            "id": "c258c72a-c60d-42b3-8d88-1f5289e4e489",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "3e11bc34-6928-466a-8427-11f930db63ab": {
+            "id": "3e11bc34-6928-466a-8427-11f930db63ab",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "86cf5a62-a506-49b1-abc5-0e941f292e1b": {
+            "id": "86cf5a62-a506-49b1-abc5-0e941f292e1b",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "cf3bce69-895a-48ab-85c5-79c6b07001fc": {
+            "id": "cf3bce69-895a-48ab-85c5-79c6b07001fc",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs",
+            "hidden": false
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw",
+            "hidden": false
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy",
+            "hidden": false
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz",
+            "hidden": false
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV",
+            "hidden": false
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk",
+            "hidden": false
+          },
+          "0005ce8a-4a95-4c6b-b11b-0302497d2d61": {
+            "id": "0005ce8a-4a95-4c6b-b11b-0302497d2d61",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "f55fc3b7-273c-4dd3-86e8-942ae9defd77": {
+            "id": "f55fc3b7-273c-4dd3-86e8-942ae9defd77",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "56f83378-d84d-4cb2-9f47-351322e1e3e8": {
+            "id": "56f83378-d84d-4cb2-9f47-351322e1e3e8",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "865ee922-174c-4842-97c7-d0b10ca966a9": {
+            "id": "865ee922-174c-4842-97c7-d0b10ca966a9",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "187e8020-dbd0-40b4-97ae-2689c44a6e06": {
+            "id": "187e8020-dbd0-40b4-97ae-2689c44a6e06",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@eqpid": {
+            "id": "/attributes/@eqpid",
+            "fieldPath": "/attributes/@eqpid",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@eqves": {
+            "id": "/attributes/@eqves",
+            "fieldPath": "/attributes/@eqves",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@eqcat": {
+            "id": "/attributes/@eqcat",
+            "fieldPath": "/attributes/@eqcat",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@eqside": {
+            "id": "/attributes/@eqside",
+            "fieldPath": "/attributes/@eqside",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@eqloc": {
+            "id": "/attributes/@eqloc",
+            "fieldPath": "/attributes/@eqloc",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@eqmake": {
+            "id": "/attributes/@eqmake",
+            "fieldPath": "/attributes/@eqmake",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@eqmodel": {
+            "id": "/attributes/@eqmodel",
+            "fieldPath": "/attributes/@eqmodel",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@eqserial": {
+            "id": "/attributes/@eqserial",
+            "fieldPath": "/attributes/@eqserial",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@eqmpn": {
+            "id": "/attributes/@eqmpn",
+            "fieldPath": "/attributes/@eqmpn",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@eqinst": {
+            "id": "/attributes/@eqinst",
+            "fieldPath": "/attributes/@eqinst",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@eqstat": {
+            "id": "/attributes/@eqstat",
+            "fieldPath": "/attributes/@eqstat",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@eqpower": {
+            "id": "/attributes/@eqpower",
+            "fieldPath": "/attributes/@eqpower",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@eqrpm": {
+            "id": "/attributes/@eqrpm",
+            "fieldPath": "/attributes/@eqrpm",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@eqvolt": {
+            "id": "/attributes/@eqvolt",
+            "fieldPath": "/attributes/@eqvolt",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@eqfluid": {
+            "id": "/attributes/@eqfluid",
+            "fieldPath": "/attributes/@eqfluid",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@eqhrs": {
+            "id": "/attributes/@eqhrs",
+            "fieldPath": "/attributes/@eqhrs",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@eqcurhrs": {
+            "id": "/attributes/@eqcurhrs",
+            "fieldPath": "/attributes/@eqcurhrs",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@eqspecs": {
+            "id": "/attributes/@eqspecs",
+            "fieldPath": "/attributes/@eqspecs",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@eqphoto": {
+            "id": "/attributes/@eqphoto",
+            "fieldPath": "/attributes/@eqphoto",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@eqphotos": {
+            "id": "/attributes/@eqphotos",
+            "fieldPath": "/attributes/@eqphotos",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@eqmanual": {
+            "id": "/attributes/@eqmanual",
+            "fieldPath": "/attributes/@eqmanual",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@eqdocs": {
+            "id": "/attributes/@eqdocs",
+            "fieldPath": "/attributes/@eqdocs",
+            "rank": "zzzzs",
+            "hidden": false
+          },
+          "/attributes/@eqwiring": {
+            "id": "/attributes/@eqwiring",
+            "fieldPath": "/attributes/@eqwiring",
+            "rank": "zzzzw",
+            "hidden": false
+          },
+          "/attributes/@eqpartsd": {
+            "id": "/attributes/@eqpartsd",
+            "fieldPath": "/attributes/@eqpartsd",
+            "rank": "zzzzy",
+            "hidden": false
+          },
+          "/attributes/@eqparts": {
+            "id": "/attributes/@eqparts",
+            "fieldPath": "/attributes/@eqparts",
+            "rank": "zzzzz",
+            "hidden": false
+          },
+          "/attributes/@eqitems": {
+            "id": "/attributes/@eqitems",
+            "fieldPath": "/attributes/@eqitems",
+            "rank": "zzzzzV",
+            "hidden": false
+          },
+          "/attributes/@eqnotes": {
+            "id": "/attributes/@eqnotes",
+            "fieldPath": "/attributes/@eqnotes",
+            "rank": "zzzzzk",
+            "hidden": false
+          },
+          "99ca35b5-6743-40b4-9b09-7d8c9fe97efc": {
+            "id": "99ca35b5-6743-40b4-9b09-7d8c9fe97efc",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "zzzzzs"
+          },
+          "3c491cbe-ea7f-487b-b371-8986bdb20367": {
+            "id": "3c491cbe-ea7f-487b-b371-8986bdb20367",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zzzzzw"
+          },
+          "4e6fddbd-0680-451d-9388-f5c09fd79c62": {
+            "id": "4e6fddbd-0680-451d-9388-f5c09fd79c62",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zzzzzy"
+          },
+          "7cfd7892-16b1-4d23-8750-5b645787652c": {
+            "id": "7cfd7892-16b1-4d23-8750-5b645787652c",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zzzzzz"
+          },
+          "4e76be52-b958-4d82-baf6-2211869e198b": {
+            "id": "4e76be52-b958-4d82-baf6-2211869e198b",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zzzzzzV"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "982331d5-8662-4a68-b2eb-d283fa2c2e41": {
+            "id": "982331d5-8662-4a68-b2eb-d283fa2c2e41",
+            "fieldPath": "/attributes/@eqoil",
+            "rank": "z"
+          },
+          "d7e34910-50c1-43b6-9278-7a47927d9302": {
+            "id": "d7e34910-50c1-43b6-9278-7a47927d9302",
+            "fieldPath": "/attributes/@eqcool",
+            "rank": "zV"
+          },
+          "d32fce6c-7c97-4b5a-b26f-2f14112af533": {
+            "id": "d32fce6c-7c97-4b5a-b26f-2f14112af533",
+            "fieldPath": "/attributes/@eqtrans",
+            "rank": "zk"
+          },
+          "8f568f83-d655-4900-9057-845c9a156af7": {
+            "id": "8f568f83-d655-4900-9057-845c9a156af7",
+            "fieldPath": "/attributes/@eqpartsj",
+            "rank": "zs"
+          },
+          "5fe7ac42-6631-4c55-8e20-6953eb58821b": {
+            "id": "5fe7ac42-6631-4c55-8e20-6953eb58821b",
+            "fieldPath": "/attributes/@eqdocsj",
+            "rank": "zw"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@eqstat": {
+        "type": "Select",
+        "displayName": "Equipment status",
+        "options": {
+          "opt-stat-active": {
+            "id": "opt-stat-active",
+            "name": "Active",
+            "color": "#2E8B57",
+            "rank": "0"
+          },
+          "opt-stat-shop": {
+            "id": "opt-stat-shop",
+            "name": "Out of service",
+            "color": "#B45309",
+            "rank": "1"
+          },
+          "opt-stat-inactive": {
+            "id": "opt-stat-inactive",
+            "name": "Inactive",
+            "color": "#6B7280",
+            "rank": "2"
+          },
+          "opt-stat-replaced": {
+            "id": "opt-stat-replaced",
+            "name": "Replaced",
+            "color": "#6B7280",
+            "rank": "3"
+          }
+        }
+      },
+      "@eqserial": {
+        "type": "string",
+        "displayName": "Serial number"
+      },
+      "@eqdocsj": {
+        "type": "string",
+        "displayName": "Documents (structured)"
+      },
+      "@eqside": {
+        "type": "Select",
+        "displayName": "Side / position",
+        "options": {
+          "opt-side-port": {
+            "id": "opt-side-port",
+            "name": "Port",
+            "color": "#1E6F9F",
+            "rank": "0"
+          },
+          "opt-side-stbd": {
+            "id": "opt-side-stbd",
+            "name": "Starboard",
+            "color": "#2E8B57",
+            "rank": "1"
+          },
+          "opt-side-gen": {
+            "id": "opt-side-gen",
+            "name": "Generator",
+            "color": "#B45309",
+            "rank": "2"
+          },
+          "opt-side-other": {
+            "id": "opt-side-other",
+            "name": "Vessel-wide",
+            "color": "#6B7280",
+            "rank": "3"
+          }
+        }
+      },
+      "@eqrpm": {
+        "type": "string",
+        "displayName": "Operating RPM"
+      },
+      "@eqphoto": {
+        "type": "string",
+        "displayName": "Main photograph"
+      },
+      "@eqoil": {
+        "type": "string",
+        "displayName": "Oil capacity"
+      },
+      "@eqdocs": {
+        "type": "string",
+        "displayName": "Technical documents"
+      },
+      "@eqcat": {
+        "type": "Select",
+        "displayName": "Category",
+        "options": {
+          "opt-cat-me": {
+            "id": "opt-cat-me",
+            "name": "Main Engines",
+            "color": "#B45309",
+            "rank": "0"
+          },
+          "opt-cat-gen": {
+            "id": "opt-cat-gen",
+            "name": "Generators",
+            "color": "#B45309",
+            "rank": "1"
+          },
+          "opt-cat-trans": {
+            "id": "opt-cat-trans",
+            "name": "Transmissions",
+            "color": "#B45309",
+            "rank": "2"
+          },
+          "opt-cat-fuel": {
+            "id": "opt-cat-fuel",
+            "name": "Fuel Systems",
+            "color": "#1E6F9F",
+            "rank": "3"
+          },
+          "opt-cat-cool": {
+            "id": "opt-cat-cool",
+            "name": "Cooling Systems",
+            "color": "#1E6F9F",
+            "rank": "4"
+          },
+          "opt-cat-elec": {
+            "id": "opt-cat-elec",
+            "name": "Electrical & Batteries",
+            "color": "#1E6F9F",
+            "rank": "5"
+          },
+          "opt-cat-steer": {
+            "id": "opt-cat-steer",
+            "name": "Steering & Hydraulics",
+            "color": "#1E6F9F",
+            "rank": "6"
+          },
+          "opt-cat-pump": {
+            "id": "opt-cat-pump",
+            "name": "Pumps & Plumbing",
+            "color": "#1E6F9F",
+            "rank": "7"
+          },
+          "opt-cat-nav": {
+            "id": "opt-cat-nav",
+            "name": "Navigation Electronics",
+            "color": "#7A4E9E",
+            "rank": "8"
+          },
+          "opt-cat-hvac": {
+            "id": "opt-cat-hvac",
+            "name": "HVAC & Refrigeration",
+            "color": "#7A4E9E",
+            "rank": "9"
+          },
+          "opt-cat-deck": {
+            "id": "opt-cat-deck",
+            "name": "Deck Equipment",
+            "color": "#7A4E9E",
+            "rank": "10"
+          },
+          "opt-cat-safety": {
+            "id": "opt-cat-safety",
+            "name": "Safety Equipment",
+            "color": "#B91C1C",
+            "rank": "11"
+          },
+          "opt-cat-other": {
+            "id": "opt-cat-other",
+            "name": "Other Equipment",
+            "color": "#6B7280",
+            "rank": "12"
+          }
+        }
+      },
+      "@eqspecs": {
+        "type": "string",
+        "displayName": "Other specifications"
+      },
+      "@eqphotos": {
+        "type": "string",
+        "displayName": "Additional photographs"
+      },
+      "@eqvolt": {
+        "type": "string",
+        "displayName": "Voltage"
+      },
+      "@eqwiring": {
+        "type": "string",
+        "displayName": "Wiring diagrams"
+      },
+      "@eqpartsd": {
+        "type": "string",
+        "displayName": "Parts diagrams"
+      },
+      "@eqinst": {
+        "type": "DateTime",
+        "title": "Installation date"
+      },
+      "@eqmanual": {
+        "type": "string",
+        "displayName": "Equipment manual"
+      },
+      "@eqparts": {
+        "type": "string",
+        "displayName": "Replacement parts and suppliers"
+      },
+      "@eqitems": {
+        "type": "string",
+        "displayName": "Equipment register key"
+      },
+      "@eqloc": {
+        "type": "string",
+        "displayName": "Location aboard"
+      },
+      "@eqnotes": {
+        "type": "string",
+        "displayName": "Notes"
+      },
+      "@eqcool": {
+        "type": "string",
+        "displayName": "Coolant capacity"
+      },
+      "@eqcurhrs": {
+        "type": "number",
+        "displayName": "Hours on gauge",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@eqpartsj": {
+        "type": "string",
+        "displayName": "Parts list (structured)"
+      },
+      "@eqves": {
+        "type": "Select",
+        "displayName": "Vessel",
+        "options": {
+          "opt-calypso": {
+            "id": "opt-calypso",
+            "name": "Calypso",
+            "color": "#1E6F9F",
+            "rank": "0"
+          },
+          "opt-malolo": {
+            "id": "opt-malolo",
+            "name": "Malolo",
+            "color": "#2E8B57",
+            "rank": "1"
+          },
+          "opt-quicksilver": {
+            "id": "opt-quicksilver",
+            "name": "QuickSilver",
+            "color": "#7A4E9E",
+            "rank": "2"
+          }
+        }
+      },
+      "@eqpower": {
+        "type": "string",
+        "displayName": "Rated power"
+      },
+      "@eqmake": {
+        "type": "string",
+        "displayName": "Manufacturer"
+      },
+      "@eqtrans": {
+        "type": "string",
+        "displayName": "Transmission fluid capacity"
+      },
+      "@eqhrs": {
+        "type": "string",
+        "displayName": "Operating hours"
+      },
+      "@eqmodel": {
+        "type": "string",
+        "displayName": "Model"
+      },
+      "@eqfluid": {
+        "type": "string",
+        "displayName": "Fluid capacities"
+      },
+      "@eqpid": {
+        "type": "string",
+        "displayName": "Equipment ID"
+      },
+      "@eqmpn": {
+        "type": "string",
+        "displayName": "Manufacturer part number"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "💌"
+    }
+  }
+}

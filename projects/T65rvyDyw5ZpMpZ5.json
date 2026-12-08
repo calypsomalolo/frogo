@@ -1,0 +1,414 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "ffe85a8a-f956-4da3-b24f-fafdfe994fb7",
+        "text": {
+          "ops": [
+            {
+              "insert": "Malolo Engines - YANMAR 4LV Series Manual"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "28a4b9ff-de17-4c43-b4b0-6e720d5c70d4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "YANMAR 4LV Series Operation Manual",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5200b9d2-5655-4ca3-9283-44a51148d8c3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "For Malolo engines. Source: YANMAR 4LV150, 4LV170, 4LV195, 4LV230, 4LV250 and Z-series operation manual, code 0A4LV-EN001A, October 2025.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "854a8d56-72cd-4390-83ba-f249861d39e4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Safety and operation",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "2542ae57-e0f7-47d1-b335-c1efc5968ce4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "The 4LV is a four-cylinder, turbocharged, liquid-cooled common-rail diesel. Do not disassemble high-pressure fuel components. ECU, injector, and calibration work belongs with an authorized YANMAR dealer.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dd92936d-3915-43c6-b95c-7505709b237e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Before starting: open seacock and fuel cock, verify neutral, turn on battery and control power, confirm alarm test, then start. Never jump-start or use ether.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "52423ee3-35c4-4d6b-89a9-c998d9a0e5d2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "After starting: confirm normal gauges, leaks, smoke, sound, vibration, and seawater discharge. Stop immediately for insufficient discharge, audible alarms, oil pressure loss, overheating, or abnormal vibration.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "7eec3cc7-8e04-42fe-9a33-fc3a068bb465",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fluids and capacities",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "5c4195ab-5dfe-4e9c-ba1e-2f87bf878b0f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Use clean diesel meeting applicable specifications. B7 biodiesel is approved when compliant. U.S. and Canada require ultra-low-sulfur diesel. Do not mix kerosene, used oil, residual fuel, or biocide with diesel.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a735ed8e-a3af-499d-87c6-55d52b66b2c5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Engine oil: API CD, CF, CF-4, CI, or CI-4 minimum. SAE 15W-40 recommended. Total capacity 8.5 L with a 2.5 L dipstick effective range. Change after initial 50 hours, then every 250 hours or annually.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "48a680ce-fb18-4376-b725-7311469206b1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Cooling system: use proper long-life coolant with soft water, at 30% to 60% concentration. Engine coolant capacity 10.0 L plus 0.8 L reservoir. Never open a hot coolant cap or add cold coolant to a hot engine.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "ecfdbefb-03b7-4cb2-b790-51a9f4fa3f9a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Maintenance, troubleshooting, and storage",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "7d9d294d-0a88-4fd7-b650-6aa1d3bc167c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Maintenance: daily checks, initial 50-hour service, every 50 hours or monthly, 250 hours or yearly, 500 hours or 2 years, 750 hours or 4 years, and 2000 hours or 8 years. Replace the seawater impeller at 750 hours even if undamaged.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5ac6cdc3-d3c9-4fb4-b532-159b8934e536",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "No-start response: verify neutral, battery and terminals, fuel level and fuel cock, prime the fuel system, inspect filters, then read displayed DTCs. Never crank longer than 15 seconds and wait about 15 seconds before retrying.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9ad00c80-909e-4bbb-ace7-6d1d187e4e8f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Normal shutdown: neutral, cool at low idle below 1000 rpm for about 5 minutes, stop engine, power off, wait at least 6 seconds before battery isolation, and close the fuel cock and seacock. Emergency stop controls are for emergencies only.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d4c9bf30-1097-4f5b-898e-2826fd0276c2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "For storage up to six months: protect cooling and fuel systems, drain seawater but not engine coolant, protect intake and exhaust openings, keep bilge dry, and charge battery monthly. Before return to service, replace oil and filter, replenish and prime fuel as needed, verify coolant, idle for one minute, and check for leaks.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📉"
+    }
+  }
+}

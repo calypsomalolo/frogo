@@ -1,0 +1,1040 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "f083f069-dea8-4120-a4a2-3a9714397fff",
+        "text": {
+          "ops": [
+            {
+              "insert": "COI Inspection Sessions"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b7651400-21f6-4282-a93d-4b0700342bc8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Active Sessions",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b4d61560-b404-4b72-a1ad-0d7072a337f5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Completed Inspections",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "29cc969f-cec4-463c-b15e-8e58fe6fdd1a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "HOW TO USE THIS PROJECT",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ec65fb2a-c6c2-4dab-abdb-8c2ac05ba168",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Each row = one COI inspection session for a specific vessel + date",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7424fb22-dd26-4ad1-b829-abd78a409a52",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "The assistant reads and writes session progress here so any crew member can continue",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ce54ebaf-2533-488c-9ddf-dd5fffc2471e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Section Progress field stores which tasks passed, failed, or were skipped as JSON",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "cdbc12e8-aeab-45cf-933e-6f0175049b35",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Deficiencies Noted field stores comma-separated list of any flagged items",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z"
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV"
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk"
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs"
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw"
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy"
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz"
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z"
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV"
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk"
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs"
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw"
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy"
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz"
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z"
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV"
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk"
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs"
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw"
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy"
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz"
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z"
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV"
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk"
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs"
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw"
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy"
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz"
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vessel": {
+            "id": "/attributes/@vessel",
+            "fieldPath": "/attributes/@vessel",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@insp_date": {
+            "id": "/attributes/@insp_date",
+            "fieldPath": "/attributes/@insp_date",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@status": {
+            "id": "/attributes/@status",
+            "fieldPath": "/attributes/@status",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@current_section": {
+            "id": "/attributes/@current_section",
+            "fieldPath": "/attributes/@current_section",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@last_updated": {
+            "id": "/attributes/@last_updated",
+            "fieldPath": "/attributes/@last_updated",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@inspector": {
+            "id": "/attributes/@inspector",
+            "fieldPath": "/attributes/@inspector",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@deficiencies": {
+            "id": "/attributes/@deficiencies",
+            "fieldPath": "/attributes/@deficiencies",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@section_progress": {
+            "id": "/attributes/@section_progress",
+            "fieldPath": "/attributes/@section_progress",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@vessel": {
+        "type": "Select",
+        "displayName": "Vessel",
+        "options": {
+          "calypso": {
+            "id": "calypso",
+            "name": "Calypso",
+            "color": "#2563eb",
+            "rank": "0"
+          },
+          "quicksilver": {
+            "id": "quicksilver",
+            "name": "Quicksilver",
+            "color": "#16a34a",
+            "rank": "1"
+          },
+          "malolo": {
+            "id": "malolo",
+            "name": "Malolo",
+            "color": "#d97706",
+            "rank": "2"
+          }
+        }
+      },
+      "@insp_date": {
+        "type": "DateTime",
+        "title": "Inspection Date"
+      },
+      "@status": {
+        "type": "Select",
+        "displayName": "Status",
+        "options": {
+          "in_progress": {
+            "id": "in_progress",
+            "name": "In Progress",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "complete": {
+            "id": "complete",
+            "name": "Complete",
+            "color": "#16a34a",
+            "rank": "1"
+          },
+          "deficiencies": {
+            "id": "deficiencies",
+            "name": "Has Deficiencies",
+            "color": "#dc2626",
+            "rank": "2"
+          }
+        }
+      },
+      "@current_section": {
+        "type": "number",
+        "displayName": "Current Section",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@last_updated": {
+        "type": "DateTime",
+        "title": "Last Updated"
+      },
+      "@inspector": {
+        "type": "string",
+        "displayName": "Inspector Name"
+      },
+      "@deficiencies": {
+        "type": "string",
+        "displayName": "Deficiencies Noted"
+      },
+      "@section_progress": {
+        "type": "string",
+        "displayName": "Section Progress (JSON)"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "board",
+    "avatar": {
+      "type": "emoji",
+      "value": "📉"
+    }
+  }
+}

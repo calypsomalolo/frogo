@@ -1,0 +1,149 @@
+{
+  "version": "2",
+  "flowTitle": "Frogo Compliance PDF OCR",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "file-uri"
+          },
+          "filename": {
+            "type": "string",
+            "description": "Input for filename"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "00c9e560-3f4b-4c6e-9888-6c3a7150c5f9",
+      "valid": true,
+      "displayName": "Preserve Original PDF",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"body\"][\"file\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "da1357ea-1315-4a91-93f4-1884a839189f",
+      "valid": true,
+      "displayName": "Read Every PDF Page",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "pdf.convertToText",
+        "input": {
+          "pdfUrl": "{{ 00c9e560-3f4b-4c6e-9888-6c3a7150c5f9[\"mediaUrl\"] }}"
+        }
+      }
+    },
+    {
+      "name": "5b13dbbb-ec8a-4ea0-829e-184b682787c1",
+      "valid": true,
+      "displayName": "Create Searchable Viewing Copy",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "{{ da1357ea-1315-4a91-93f4-1884a839189f[\"content\"] }}",
+          "output": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "required": [
+              "richHtml",
+              "documentTitle",
+              "vessel",
+              "complianceCategory",
+              "issuingAuthority",
+              "effectiveDate",
+              "expirationDate"
+            ],
+            "properties": {
+              "vessel": {
+                "type": "string"
+              },
+              "richHtml": {
+                "type": "string"
+              },
+              "documentTitle": {
+                "type": "string"
+              },
+              "effectiveDate": {
+                "type": "string"
+              },
+              "expirationDate": {
+                "type": "string"
+              },
+              "issuingAuthority": {
+                "type": "string"
+              },
+              "complianceCategory": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "prompt": "Transform the OCR transcript into a searchable viewing copy. Preserve the original compliance language exactly. Do not summarize, rewrite, correct, or omit recognized content. For any uncertain or unreadable text, use [UNREADABLE]. Return only safe semantic HTML using h1,h2,h3,p,ul,ol,li,table,thead,tbody,tr,th,td,blockquote,br,strong,em,hr. Do not return scripts, styles, embeds, links, images, forms, or event handlers. Preserve document order, headings, paragraphs, numbered sections, bullet lists, tables, checkboxes, page numbers, dates, stamps, signatures, and diagram placeholders where present. Also extract document title, vessel, compliance category, issuing authority, effective date, and expiration date. If a value is not present, return an empty string.",
+          "outputType": "structuredoutput"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "originalPdfUrl": "{{ 00c9e560-3f4b-4c6e-9888-6c3a7150c5f9[\"mediaUrl\"] }}"
+            },
+            {
+              "originalPdfId": "{{ 00c9e560-3f4b-4c6e-9888-6c3a7150c5f9[\"mediaId\"] }}"
+            },
+            {
+              "richHtml": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"richHtml\"] }}"
+            },
+            {
+              "documentTitle": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"documentTitle\"] }}"
+            },
+            {
+              "vessel": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"vessel\"] }}"
+            },
+            {
+              "complianceCategory": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"complianceCategory\"] }}"
+            },
+            {
+              "issuingAuthority": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"issuingAuthority\"] }}"
+            },
+            {
+              "effectiveDate": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"effectiveDate\"] }}"
+            },
+            {
+              "expirationDate": "{{ 5b13dbbb-ec8a-4ea0-829e-184b682787c1[\"expirationDate\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

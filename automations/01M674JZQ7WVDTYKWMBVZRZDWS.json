@@ -1,0 +1,34 @@
+{
+  "version": "2",
+  "flowTitle": "TEMP QA Task4A Maintenance Reader Validation (delete after run)",
+  "trigger": {
+    "valid": true,
+    "displayName": "Run now",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "valid": true,
+      "displayName": "Ask AI - reader validation probe",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "prompt": "Reply with exactly: PROBE-OK",
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ]
+}

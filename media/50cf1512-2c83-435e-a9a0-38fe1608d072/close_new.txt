@@ -1,0 +1,30 @@
+  // A card opened from the Information Center returns to the center's landing page, so Back
+  // behaves the same whether the crew member arrived through a door or through search.
+  const closeEquipmentCard = () => {
+    const fromInfo = infoReturn.current;
+    infoReturn.current = null;
+    setEquipmentCard(null);
+    if (fromInfo) {
+      setInfoOpen(true);
+      setInfoDestination(null);
+    } else {
+      setShowEquipmentLibrary(Boolean(equipmentCard?.recordId));
+    }
+    void load();
+  };
+  // A maintenance record opened from the Information Center returns to the center, not to the
+  // Maintenance home screen. Records opened anywhere else keep their existing Back route.
+  const closeAlertRecord = () => {
+    const fromInfo = recordFromInfo.current;
+    recordFromInfo.current = false;
+    setAlertWorkOrder(null);
+    if (fromInfo) {
+      setInfoOpen(true);
+      setInfoDestination(null);
+    }
+    void load();
+  };
+  const openRecordFromInfo = (row: MaintenanceRow) => {
+    recordFromInfo.current = true;
+    setAlertWorkOrder(row);
+  };

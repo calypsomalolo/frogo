@@ -1,0 +1,1 @@
+{"secretAlias":"square_production_access_token","url":"https://connect.squareup.com/v2/locations","method":"GET","headers":{"Authorization":"Bearer {{secret}}","Square-Version":"2025-01-23","Accept":"application/json"},"spaceId":"9bxyofke2dpccotc"}

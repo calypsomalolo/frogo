@@ -1,0 +1,108 @@
+{
+  "version": "2",
+  "flowTitle": "Social Review Monitor — Calypso & Quicksilver",
+  "trigger": {
+    "valid": true,
+    "displayName": "Daily 8:00 AM HST — Scan Social Feeds",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.daily",
+      "input": {
+        "timezone": "Pacific/Honolulu",
+        "timeOfDay": "8:00 AM"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b1d2a86b-52d4-41d2-ade8-b547c62d5e68",
+      "valid": true,
+      "displayName": "Scrape Calypso Yelp",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "website.extract",
+        "input": {
+          "websiteUrl": "https://yelp.to/Z6It4RBtr3",
+          "errorBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "de3f9bd5-39c1-4bac-8ac8-1dde0bd64c6a",
+      "valid": true,
+      "displayName": "Scrape Calypso Facebook",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "web.search",
+        "input": {
+          "query": "site:facebook.com/CalypsoMaui reviews OR comments 2024 OR 2025"
+        }
+      }
+    },
+    {
+      "name": "ca1ec628-f459-44b0-91f2-e4bbb45f790a",
+      "valid": true,
+      "displayName": "Scrape Calypso TripAdvisor",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "website.extract",
+        "input": {
+          "websiteUrl": "https://www.tripadvisor.com/Attraction_Review-g60639-d12577255-Reviews-Calypso-Wailuku_Maui_Hawaii.html",
+          "errorBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "2144a9c7-06bb-4a1b-980a-d69687011d1d",
+      "valid": true,
+      "displayName": "Scrape Quicksilver Facebook",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "web.search",
+        "input": {
+          "query": "site:facebook.com/QuicksilverMaui reviews OR complaints OR comments 2024 OR 2025"
+        }
+      }
+    },
+    {
+      "name": "fdbf968c-68ef-45f9-8601-d5f3e526c7e1",
+      "valid": true,
+      "displayName": "Scrape Quicksilver TripAdvisor",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "website.extract",
+        "input": {
+          "websiteUrl": "https://www.tripadvisor.com/Attraction_Review-g60714-d7124380-Reviews-Quicksilver_Maui-Lahaina_Maui_Hawaii.html",
+          "errorBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "5cbdcbf0-d26a-4883-8e5b-4a8a9f06a8c0",
+      "valid": true,
+      "displayName": "AI — Analyze All Social Feeds for Alerts",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "model": "openai/gpt-5.4-mini",
+          "prompt": "You are a social media monitor for Calypso Adventures (vessels: Calypso Malolo and Quicksilver Maui), a boat tour company in Maui, Hawaii. Analyze recent content and flag:\n\n1. NEGATIVE REVIEW: dissatisfaction, complaints, safety concerns, rudeness, or 1-2 star ratings.\n2. CREW/CAPTAIN MENTION: any post naming a crew member or captain by name.\n\nFor each flagged item return:\n- ALERT TYPE (NEGATIVE or CREW_MENTION or BOTH)\n- VESSEL (Calypso Malolo or Quicksilver)\n- PLATFORM (Facebook, TripAdvisor, Yelp)\n- EXCERPT (max 200 chars)\n- SUMMARY (1 sentence)\n\nIf nothing flagged, respond exactly: NO_ALERTS\n\n--- CALYPSO FACEBOOK ---\n{{ de3f9bd5-39c1-4bac-8ac8-1dde0bd64c6a[\"summary\"] }}\n\n--- CALYPSO TRIPADVISOR ---\n{{ ca1ec628-f459-44b0-91f2-e4bbb45f790a[\"content\"] }}\n\n--- CALYPSO YELP ---\n{{ b1d2a86b-52d4-41d2-ade8-b547c62d5e68[\"content\"] }}\n\n--- QUICKSILVER FACEBOOK ---\n{{ 2144a9c7-06bb-4a1b-980a-d69687011d1d[\"summary\"] }}\n\n--- QUICKSILVER TRIPADVISOR ---\n{{ fdbf968c-68ef-45f9-8601-d5f3e526c7e1[\"content\"] }}\n\nProvide your analysis now:"
+        }
+      }
+    }
+  ]
+}

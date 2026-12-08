@@ -1,0 +1,4 @@
+        {/* Content */}
+        <div className="relative z-10 w-full">
+          <TopicTabs ref={topicTabsHandle} onEnter={onEnter} onOpenQuiz={onOpenQuiz} onBack={() => leaveScreen('resources')} />
+        </div>

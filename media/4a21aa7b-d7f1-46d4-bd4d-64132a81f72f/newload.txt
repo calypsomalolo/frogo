@@ -1,0 +1,107 @@
+  /**
+   * Reads the card in two stages so tapping never waits on history:
+   *  1. the library record (cached from the library screen) paints name, id, vessel,
+   *     specifications and photograph, and the skeleton is replaced at once;
+   *  2. maintenance records, photographs and engine history fill in behind it.
+   * A failure in stage 2 says so in the history area only; the rest of the card stays.
+   */
+  const loadingRun = useRef(0);
+
+  const load = async () => {
+    const run = ++loadingRun.current;
+    if (!record) setLoading(true);
+    setError('');
+    try {
+      // Reuse the record already held when the library list supplied it, so a reopened
+      // card never re-downloads the project before showing anything.
+      const libraryRecord = recordId
+        ? record ?? await loadEquipmentRecord(recordId)
+        : null;
+      if (loadingRun.current !== run) return;
+      if (libraryRecord) setRecord(libraryRecord);
+      setLoading(false);
+      setHistoryLoading(true);
+      const scopePromise = loadEquipmentScope(boat, equipmentKey, libraryRecord?.linkedKey ?? '', seedFromRecord(libraryRecord));
+      // The work-order list and its photo register are read once, in parallel, instead
+      // of one project read per work order.
+      const [next, orderNodes] = await Promise.all([scopePromise, getNodes(WORK_ORDER_PROJECT)]);
+      if (loadingRun.current !== run) return;
+      const created = new Map<string, string>();
+      for (const node of orderNodes) created.set(node.id, node.createdAt ?? '');
+      setCreatedAt(created);
+      if (!next) {
+        setScope(null);
+        setOrderPhotos(new Map());
+        setPhotos([]);
+        return;
+      }
+      setScope(next);
+      // Photographs belong to the photo register this equipment's records are filed in.
+      // Photographs belong to their own work order: the photo register first, then any
+      // older URL still stored on the work order's own photo column. Both are read only,
+      // so nothing about a work order is changed by looking at it.
+      const byOrder = new Map<string, WorkOrderPhoto[]>();
+      const merged = new Map<string, WorkOrderPhoto[]>();
+      for (const row of next.rows) {
+        let registered: WorkOrderPhoto[];
+        try {
+          registered = await loadWorkOrderPhotos(row.id);
+        } catch {
+          registered = [];
+        }
+        const usable = registered.filter((photo) => /\S/.test(photo.url));
+        byOrder.set(row.id, usable);
+        const seen = new Set(usable.map((photo) => photo.url));
+        const fromRow = photoUrlsIn(row.documents)
+          .filter((url) => !seen.has(url))
+          .map((url, index) => ({
+            id: `row-${row.id}-${index}`,
+            url,
+            attachmentId: '',
+            fileName: 'Work order photo',
+            uploadedAt: '',
+            caption: '',
+          }));
+        if (usable.length || fromRow.length) merged.set(row.id, [...usable, ...fromRow]);
+      }
+      if (loadingRun.current !== run) return;
+      const all = next.rows.flatMap((row) => byOrder.get(row.id) ?? []);
+      // A main engine also owns the records that cover both engines in one visit. That
+      // lookup only reads the work orders; nothing on them is written.
+      const engineSide = next.side === 'Port' || next.side === 'Starboard' ? next.side : null;
+      const history = engineSide
+        ? await loadEngineServiceHistory(next.boat, engineSide, next.equipmentId, next.rows)
+        : null;
+      if (loadingRun.current !== run) return;
+      // Records reached only by the wider engine match still show their own photographs.
+      // Work orders touched by THIS load go into the history map only; the shared map keeps
+      // this card's own records, from this load or an earlier one.
+      const historyPhotos = new Map(byOrder);
+      for (const entry of [...(history?.completed ?? []), ...(history?.open ?? [])]) {
+        if (historyPhotos.has(entry.row.id)) continue;
+        let registered: WorkOrderPhoto[];
+        try {
+          registered = await loadWorkOrderPhotos(entry.row.id);
+        } catch {
+          registered = [];
+        }
+        historyPhotos.set(entry.row.id, registered.filter((photo) => /\S/.test(photo.url)));
+      }
+      if (loadingRun.current !== run) return;
+      // The gallery above stays this card's own records, while each history entry shows the
+      // photographs filed against its own work order, including the shared ones.
+      setOrderPhotos((previous) => new Map([...previous, ...historyPhotos]));
+      setPhotos(all.map((photo) => ({ id: photo.id, url: photo.url, fileName: photo.fileName, uploadedAt: photo.uploadedAt })));
+      setEngineHistory(history);
+    } catch {
+      if (loadingRun.current !== run) return;
+      // The record is already on screen, so a failed history read reports itself there.
+      if (record) setHistoryError('The maintenance history could not be loaded. Check the connection and try again.');
+      else setError('This equipment card could not be loaded. Check the connection and try again.');
+    } finally {
+      if (loadingRun.current === run) {
+        setLoading(false);
+        setHistoryLoading(false);
+      }
+    }
+  };

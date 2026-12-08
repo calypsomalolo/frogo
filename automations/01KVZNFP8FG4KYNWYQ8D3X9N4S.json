@@ -1,0 +1,8 @@
+{
+  "version": "2",
+  "flowTitle": "Malolo SMS Alert",
+  "trigger": {
+    "type": "EMPTY"
+  },
+  "actions": []
+}

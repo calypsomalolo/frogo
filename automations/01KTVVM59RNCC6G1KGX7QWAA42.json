@@ -1,0 +1,8 @@
+{
+  "version": "2",
+  "flowTitle": "Send SMS Alert",
+  "trigger": {
+    "type": "EMPTY"
+  },
+  "actions": []
+}

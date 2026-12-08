@@ -1,0 +1,7 @@
+  /**
+   * Reads the card in two stages so tapping never waits on history:
+   *  1. the library record (cached from the library screen) paints name, id, vessel,
+   *     specifications and photograph, and the skeleton is replaced at once;
+   *  2. maintenance records, photographs and engine history fill in behind it.
+   * A failure in stage 2 says so in the history area only; the rest of the card stays.
+   */

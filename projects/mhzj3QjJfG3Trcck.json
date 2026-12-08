@@ -1,0 +1,186 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "017a4653-3d15-4869-afe7-5f7c8f33d2ad",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-3A-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "ab074520-4eae-45bb-9245-94d4bd675951",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 3A pre-change baseline - 2026-12-02 05:31 UTC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3deb4865-e6f3-45bf-8043-3617e21c1638",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Purpose: recoverable restore point before any Phase 3A stabilization edit. Platform Version History is the actual restore mechanism; this project records the exact starting file/edit state.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a7a726a-6478-4db5-8cf2-188cea69542c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Starting state (already present from the prior Phase 3 continuation): maintenanceSelects.ts readField/readOptionId added; readers in maintenanceCalendar, maintenanceBriefing, CompletedMaintenanceHistory, MaintenanceWorkflow, OpenWorkOrders, MaintenanceRecordDetail, FleetMaintenanceProgram, completeScheduled use readField.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "08d4bf00-ac97-47e9-bf35-109c56497d9f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Known defects still open at checkpoint: FixList.tsx line ~66 status uses generic read (not readOptionId); maintenanceCalendar.ts val() line ~105 stringifies the calendar-events Select fields @ceboa @cecat @cepri @cesta @cerec @ceald; workOrderPhotos.ts uploadPhoto uses a hand-rolled XHR to the raw webhook URL instead of runFlow().",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "58c079b8-ebcc-4d03-a57f-1627ae07f494",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched: Fleet Maintenance 474wkz2BmbpiHfbW, Work Order Status Updates JfQagpqSXFZofzzj, Work Order Photos BowDgvC7wgPTmMxC, Captain's Log TjPzMUKZ83vUSiVf, Equipment Library ABUK46gfQzedgAEd, Service Settings 8MAtJ98ZXrcXRfUT, Maintenance Calendar Events QWeedX4hzWEZvuaT. No production rows modified.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "937002ec-9772-446e-a697-dece5fa2517f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Flows: Work Order Photo Upload 01M1FP27EK0B33R550TFRCH21K is OFF (webhook). Source at /automations. To restore code: app menu > Version history.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🗂️"
+    }
+  }
+}

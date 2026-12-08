@@ -1,0 +1,79 @@
+{
+  "version": "2",
+  "flowTitle": "Work Order Photo Upload",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "file-uri"
+          },
+          "filename": {
+            "type": "string",
+            "description": "Input for filename"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "c3f1a6d2-9b47-4e58-8a21-5d6e7f8a9b10",
+      "valid": true,
+      "displayName": "Store Photo in Frogo Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"body\"][\"file\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "d4a2b7e3-0c58-4f69-9b32-6e7f8a9b0c21",
+      "valid": true,
+      "displayName": "Prepare uploaded filename",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-utils",
+        "pieceVersion": "1.0.0",
+        "actionName": "utils.textTrim",
+        "input": {
+          "mode": "both",
+          "text": "{{ trigger[\"body\"][\"filename\"] }}"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "fileUrl": "{{ c3f1a6d2-9b47-4e58-8a21-5d6e7f8a9b10[\"mediaUrl\"] }}"
+            },
+            {
+              "fileId": "{{ c3f1a6d2-9b47-4e58-8a21-5d6e7f8a9b10[\"mediaId\"] }}"
+            },
+            {
+              "fileName": "{{ d4a2b7e3-0c58-4f69-9b32-6e7f8a9b0c21[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+/*
+ * Location verification.
+ *
+ * The secrets proxy substitutes ONE stored secret, and it does so as the
+ * request's credential (`Authorization: Bearer {{secret}}`). There is no
+ * documented way to inject a stored secret into a query parameter, and a
+ * Location ID is not a bearer token, so the browser cannot read the stored ID
+ * value and compare it itself.
+ *
+ * What it CAN do is ask Square, server-side, which location an ID belongs to.
+ * Square's read-only `POST /v2/inventory/changes/batch-retrieve` body carries
+ * the location's own inventory records. Square answers 200 only for a location
+ * that exists on this account, and it echoes that location's ID in every change
+ * record. Running it with an ID taken from Square's own Locations response makes
+ * Square name the location, with no name matching and no guess.
+ *
+ * Verification is therefore true only when Square itself returned records whose
+ * `location_id` equals the ID being verified. A refused or empty answer leaves
+ * verification false, and then no transaction read is issued.
+ */
+export interface SquareLocationVerification {
+  ok: boolean;
+  /** The location record Square itself confirmed. */
+  location: SquareLocation | null;
+  /** Every location ID Square returned for this account. Never a secret. */
+  locationIds: string[];
+  locationNames: string[];
+  /** Human-readable verification sentence for the administrator. */
+  detail: string;
+  /** True when Square refused the confirmation read for a credential reason. */
+  idReadFailed: boolean;
+  /** Sanitized reason Square could not confirm the location, when known. */
+  reason?: string;
+  error?: string;
+  credentialProblem?: boolean;
+  status: number;
+}
+
+const VERIFY_WINDOW_DAYS = 90;
+
+/**
+ * Asks Square to confirm, from its own records, which location an ID belongs to.
+ * Read-only: it never writes, and it never sends the Location ID as a credential.
+ */
+export async function verifySquareLocation(
+  candidateIds: string[],
+): Promise<SquareLocationVerification> {
+  const base = await testSquareLocations();
+  if (!base.ok) {
+    return {
+      ok: false,
+      location: null,
+      locationIds: [],
+      locationNames: [],
+      detail: 'Square did not accept the Production access token, so the location could not be checked.',
+      idReadFailed: true,
+      error: base.error,
+      credentialProblem: base.credentialProblem,
+      status: base.status,
+    };
+  }
+
+  const accountLocations = base.locations;
+  const locationIds = accountLocations
+    .map((l) => l.id)
+    .filter((id): id is string => typeof id === 'string' && id.length > 0);
+  const locationNames = accountLocations.map((l) => l.name ?? 'Unnamed location');
+
+  if (locationIds.length === 0) {
+    return {
+      ok: false,
+      location: null,
+      locationIds,
+      locationNames,
+      detail: 'Square accepted the request but this account returned no locations, so nothing could be verified.',
+      idReadFailed: false,
+      status: base.status,
+    };
+  }
+
+  const candidates = (candidateIds.length > 0 ? candidateIds : locationIds)
+    .filter((id): id is string => typeof id === 'string' && id.length > 0)
+    .filter((id, i, all) => all.indexOf(id) === i);
+
+  const endAt = new Date().toISOString();
+  const beginAt = new Date(Date.now() - VERIFY_WINDOW_DAYS * 86_400_000).toISOString();
+  let lastFailure: SquareReadResult<unknown> | null = null;
+
+  for (const id of candidates) {
+    const res = await squareRead<{
+      changes?: Array<{ location_id?: string }>;
+    }>('/inventory/changes/batch-retrieve', {
+      method: 'POST',
+      maxAttempts: 2,
+      body: {
+        location_ids: [id],
+        begin_time: beginAt,
+        end_time: endAt,
+        updated_after: beginAt,
+      },
+    });
+
+    if (!res.ok) {
+      lastFailure = res;
+      continue;
+    }
+
+    const returnedIds = new Set(
+      (res.data?.changes ?? [])
+        .map((c) => c.location_id)
+        .filter((v): v is string => typeof v === 'string' && v.length > 0),
+    );
+
+    /* Square itself answered with this location ID, so the ID is real and current. */
+    if (returnedIds.has(id)) {
+      const matched = accountLocations.find((l) => l.id === id) ?? null;
+      return {
+        ok: true,
+        location: matched != null ? matched : { id },
+        locationIds,
+        locationNames,
+        detail: `Square confirmed this location ID is on the account${
+          matched?.name != null ? ` and names it "${matched.name}"` : ''
+        }.`,
+        idReadFailed: false,
+        status: res.status,
+      };
+    }
+  }
+
+  if (lastFailure != null) {
+    return {
+      ok: false,
+      location: null,
+      locationIds,
+      locationNames,
+      detail: 'Square refused the location confirmation read, so no location was verified and no transaction request was issued.',
+      idReadFailed: lastFailure.credentialProblem === true,
+      reason: lastFailure.error,
+      error: lastFailure.error,
+      credentialProblem: lastFailure.credentialProblem,
+      status: lastFailure.status,
+    };
+  }
+
+  /*
+   * Square answered cleanly but returned no records for any candidate, so the
+   * account cannot confirm which location the stored ID is. Verification stays
+   * false: a name match is not proof, and guessing would mix vessels.
+   */
+  return {
+    ok: false,
+    location: null,
+    locationIds,
+    locationNames,
+    detail: `Square accepted the request but returned no inventory records for the last ${VERIFY_WINDOW_DAYS} days, so the location could not be confirmed from Square's own data. This account has ${locationIds.length} location(s); compare the stored Location ID with this list: ${locationIds.join(', ')}.`,
+    idReadFailed: false,
+    status: 200,
+  };
+}
+

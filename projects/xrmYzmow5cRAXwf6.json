@@ -1,0 +1,86 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "588c72ac-4368-4f78-97aa-1d3d4c01c39e",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO — PDF STUCK AT 8 PERCENT — PRE-REPAIR"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "f6d34cd3-5cb4-414f-8001-b43faa604dd0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Observed regression: ordinary existing PDFs stall at 8% after the scanner integration.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e412392b-eb3d-4609-9154-314706f2aa80",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Repair boundary: preserve compliance records, Taskade Media content, categories, permissions, navigation, styling, and the existing library.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🖌️"
+    }
+  }
+}

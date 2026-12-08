@@ -1,0 +1,284 @@
+{
+  "version": "2",
+  "flowTitle": "CG-2692 Read Vessel Certificate",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "vesselName": {
+            "type": "string",
+            "description": "Input for vesselName"
+          },
+          "documentUrl": {
+            "type": "string",
+            "description": "Input for documentUrl"
+          },
+          "documentKind": {
+            "type": "string",
+            "description": "Input for documentKind"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "345e1ce6-e214-4b20-8fe5-f79dade60ec4",
+      "valid": true,
+      "displayName": "Read Certificate File",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "pdf.convertToText",
+        "input": {
+          "pdfUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+        }
+      }
+    },
+    {
+      "name": "6cdcba24-4083-42d6-ab56-0d18be2ff8ae",
+      "valid": true,
+      "displayName": "Extract Vessel Particulars",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Certificate kind: {{ trigger[\"body\"][\"documentKind\"] }}\nVessel: {{ trigger[\"body\"][\"vesselName\"] }}\n\nCertificate text:\n{{ 345e1ce6-e214-4b20-8fe5-f79dade60ec4[\"content\"] }}",
+          "output": {
+            "type": "object",
+            "required": [
+              "documentKind",
+              "vesselName",
+              "officialNumber",
+              "imoNumber",
+              "callSign",
+              "flag",
+              "hailingPort",
+              "lengthFt",
+              "breadthFt",
+              "depthFt",
+              "grossTons",
+              "netTons",
+              "propulsion",
+              "hullMaterial",
+              "vesselType",
+              "vesselService",
+              "routePermitted",
+              "yearBuilt",
+              "ownerName",
+              "ownerAddress",
+              "operatorName",
+              "operatorAddress",
+              "maxPersons",
+              "crewRequired",
+              "issueDate",
+              "expirationDate",
+              "unreadable"
+            ],
+            "properties": {
+              "flag": {
+                "type": "string",
+                "description": "Flag or country of registry, e.g. United States"
+              },
+              "depthFt": {
+                "type": "string"
+              },
+              "netTons": {
+                "type": "string"
+              },
+              "callSign": {
+                "type": "string"
+              },
+              "lengthFt": {
+                "type": "string",
+                "description": "Registered length as printed, e.g. 69.8 ft"
+              },
+              "breadthFt": {
+                "type": "string"
+              },
+              "grossTons": {
+                "type": "string"
+              },
+              "imoNumber": {
+                "type": "string"
+              },
+              "issueDate": {
+                "type": "string"
+              },
+              "ownerName": {
+                "type": "string"
+              },
+              "yearBuilt": {
+                "type": "string"
+              },
+              "maxPersons": {
+                "type": "string",
+                "description": "Maximum persons permitted, as printed"
+              },
+              "propulsion": {
+                "type": "string",
+                "description": "Propulsion as printed, e.g. Diesel Reduction"
+              },
+              "unreadable": {
+                "type": "string",
+                "description": "If the certificate text was empty or unreadable say so plainly here, otherwise return an empty string"
+              },
+              "vesselName": {
+                "type": "string"
+              },
+              "vesselType": {
+                "type": "string",
+                "description": "Vessel type or class as printed"
+              },
+              "hailingPort": {
+                "type": "string"
+              },
+              "crewRequired": {
+                "type": "string",
+                "description": "Required crew or manning as printed"
+              },
+              "documentKind": {
+                "type": "string",
+                "description": "COI or COD, whichever this certificate is"
+              },
+              "hullMaterial": {
+                "type": "string"
+              },
+              "operatorName": {
+                "type": "string",
+                "description": "Operator, managing owner or manager as printed"
+              },
+              "ownerAddress": {
+                "type": "string"
+              },
+              "vesselService": {
+                "type": "string",
+                "description": "Service or occupation as printed, e.g. Passenger (Inspected)"
+              },
+              "expirationDate": {
+                "type": "string"
+              },
+              "officialNumber": {
+                "type": "string"
+              },
+              "routePermitted": {
+                "type": "string"
+              },
+              "operatorAddress": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "prompt": "You are reading a United States Coast Guard vessel certificate: either a Certificate of Inspection (COI) or a Certificate of Documentation (COD). Extract the vessel particulars exactly as printed on the certificate. Copy values verbatim, including units, and do not calculate, infer, normalise or invent anything. If a value is not printed on this certificate, return an empty string for that key. Dates must be returned in YYYY-MM-DD format when a date is printed. Return every key in the schema.",
+          "outputType": "structuredoutput"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "documentUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+            },
+            {
+              "documentKind": "{{ trigger[\"body\"][\"documentKind\"] }}"
+            },
+            {
+              "vesselName": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"vesselName\"] }}"
+            },
+            {
+              "officialNumber": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"officialNumber\"] }}"
+            },
+            {
+              "imoNumber": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"imoNumber\"] }}"
+            },
+            {
+              "callSign": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"callSign\"] }}"
+            },
+            {
+              "flag": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"flag\"] }}"
+            },
+            {
+              "hailingPort": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"hailingPort\"] }}"
+            },
+            {
+              "lengthFt": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"lengthFt\"] }}"
+            },
+            {
+              "breadthFt": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"breadthFt\"] }}"
+            },
+            {
+              "depthFt": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"depthFt\"] }}"
+            },
+            {
+              "grossTons": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"grossTons\"] }}"
+            },
+            {
+              "netTons": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"netTons\"] }}"
+            },
+            {
+              "propulsion": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"propulsion\"] }}"
+            },
+            {
+              "hullMaterial": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"hullMaterial\"] }}"
+            },
+            {
+              "vesselType": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"vesselType\"] }}"
+            },
+            {
+              "vesselService": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"vesselService\"] }}"
+            },
+            {
+              "routePermitted": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"routePermitted\"] }}"
+            },
+            {
+              "yearBuilt": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"yearBuilt\"] }}"
+            },
+            {
+              "ownerName": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"ownerName\"] }}"
+            },
+            {
+              "ownerAddress": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"ownerAddress\"] }}"
+            },
+            {
+              "operatorName": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"operatorName\"] }}"
+            },
+            {
+              "operatorAddress": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"operatorAddress\"] }}"
+            },
+            {
+              "maxPersons": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"maxPersons\"] }}"
+            },
+            {
+              "crewRequired": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"crewRequired\"] }}"
+            },
+            {
+              "issueDate": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"issueDate\"] }}"
+            },
+            {
+              "expirationDate": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"expirationDate\"] }}"
+            },
+            {
+              "unreadable": "{{ 6cdcba24-4083-42d6-ab56-0d18be2ff8ae[\"unreadable\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

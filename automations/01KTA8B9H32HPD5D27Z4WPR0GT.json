@@ -1,0 +1,111 @@
+{
+  "version": "2",
+  "flowTitle": "QR Share — Save Answer",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "description": "Input for key"
+          },
+          "flag": {
+            "type": "string",
+            "description": "Input for flag"
+          },
+          "lang": {
+            "type": "string",
+            "description": "Input for lang"
+          },
+          "answer": {
+            "type": "string",
+            "description": "Input for answer"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "040119e6-5575-45ff-a7b5-1bc1c1027c8a",
+      "valid": false,
+      "displayName": "Store answer in project",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@flagEmj": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"flag\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@flagEmj"
+            },
+            "@langLbl": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"lang\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@langLbl"
+            },
+            "@shareKey": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"key\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@shareKey"
+            },
+            "@answerTxt": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"answer\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@answerTxt"
+            }
+          },
+          "content": "{{ trigger[\"body\"][\"key\"] }}",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "z5j8rcYqVwwv4PAv"
+          }
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "ok": "true"
+            },
+            {
+              "key": "{{ trigger[\"body\"][\"key\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "z5j8rcYqVwwv4PAv": {
+      "id": "z5j8rcYqVwwv4PAv",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

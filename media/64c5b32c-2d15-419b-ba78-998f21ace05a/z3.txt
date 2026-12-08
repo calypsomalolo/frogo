@@ -1,0 +1,16 @@
+  /**
+   * Reads the card in two stages so tapping never waits on history:
+   *  1. the library record (cached from the library screen) paints name, id, vessel,
+   *     specifications and photograph, and the skeleton is replaced at once;
+   *  2. maintenance records, photographs and engine history fill in behind it.
+   * A failure in stage 2 says so in the history area only; the rest of the card stays.
+   */
+      // Reuse the record already held when the library list supplied it, so a reopened
+      // card never re-downloads the project before showing anything.
+      const libraryRecord = recordId
+        ? peekEquipmentRecord(recordId) ?? await loadEquipmentRecord(recordId)
+        : null;
+      if (loadingRun.current !== run) return;
+      if (libraryRecord) setRecord(libraryRecord);
+      setLoading(false);
+      setHistoryLoading(true);

@@ -1,0 +1,1 @@
+  const reviewDue = () => document.getElementById('needs-attention')?.scrollIntoView({ behavior: 'smooth', block: 'start' });

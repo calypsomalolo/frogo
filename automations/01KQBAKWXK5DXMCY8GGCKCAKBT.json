@@ -1,0 +1,44 @@
+{
+  "version": "2",
+  "flowTitle": "Google Sheets → Vessel Dashboard Sync",
+  "trigger": {
+    "valid": false,
+    "displayName": "New Row in Google Sheet",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-piece-googlesheets",
+      "pieceVersion": "1.0.0",
+      "triggerName": "new_row_found",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "89903587-6dc3-4f29-9866-03cf94e409a3",
+      "valid": false,
+      "displayName": "Add Row to Vessel Dashboard",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "content": "{{ trigger[\"row\"] }}",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "CvJXtcUde6ERh6Et"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "CvJXtcUde6ERh6Et": {
+      "id": "CvJXtcUde6ERh6Et",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

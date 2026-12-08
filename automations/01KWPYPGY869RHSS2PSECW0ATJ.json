@@ -1,0 +1,183 @@
+{
+  "version": "2",
+  "flowTitle": "Homebase Calendar Sync (App Launch)",
+  "trigger": {
+    "valid": true,
+    "displayName": "App Launch — Homebase Calendar Sync",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "end_date": {
+            "type": "string",
+            "description": "Input for end_date"
+          },
+          "start_date": {
+            "type": "string",
+            "description": "Input for start_date"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "53463c78-ada8-4852-811f-725d41206e4a",
+      "valid": false,
+      "displayName": "Fetch Homebase Locations",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://api.joinhomebase.com/locations",
+          "method": "GET",
+          "headers": [
+            {
+              "Accept": "application/vnd.homebase-v1+json"
+            }
+          ],
+          "bodyType": "none",
+          "responseType": "json",
+          "responseSchema": ""
+        }
+      }
+    },
+    {
+      "name": "f03bdaed-8101-49f7-9932-5f6affc91786",
+      "valid": false,
+      "displayName": "Fetch Today's Shifts from Homebase API",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://api.joinhomebase.com/locations/98afeb46-25db-4ea4-abd8-8a454437f581/shifts",
+          "method": "GET",
+          "headers": [
+            {
+              "Accept": "application/vnd.homebase-v1+json"
+            }
+          ],
+          "bodyType": "none",
+          "queryParams": [],
+          "responseType": "json",
+          "responseSchema": ""
+        }
+      }
+    },
+    {
+      "name": "766f23cd-e865-4f44-b82d-a1636c1e0ce8",
+      "valid": true,
+      "displayName": "Analyze Schedule Changes",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Homebase API Shift Data (app-launch sync):\n\nLocations: {{ 53463c78-ada8-4852-811f-725d41206e4a[\"data\"] }}\n\nShifts: {{ f03bdaed-8101-49f7-9932-5f6affc91786[\"data\"] }}",
+          "model": "openai/gpt-5.4-mini",
+          "prompt": "You are a Homebase schedule sync analyzer for Pacific Whale Foundation / Calypso Safety Portal.\n\nYou receive structured JSON from the Homebase REST API containing location and shift data.\n\nFor each shift in the JSON, extract and format:\n- Employee Name (from the employee object: first_name + last_name)\n- Role / Position (from the role field)\n- Shift Date (YYYY-MM-DD)\n- Start Time (formatted as h:mm AM/PM in Hawaii time)\n- End Time (formatted as h:mm AM/PM in Hawaii time)\n- Location name\n- Whether this is published, unpublished, or an open shift\n- Break duration if present\n- Any shift notes\n\nMap vessels based on location name or role context (Calypso, Malolo, Quicksilver).\n\nOutput a structured sync summary:\n1. Start with SYNC SUMMARY line (e.g. '5 shifts found for 2026-07-04')\n2. List each shift with all fields\n3. Flag any open/unclaimed shifts\n4. Flag any time-off entries\n\nIf the API returned an error, empty array, or authentication failure (401/403), report: 'SYNC STATUS: Homebase API returned error — check API key in workflow credentials.'\nIf the shifts array is empty, report: 'SYNC STATUS: No shifts scheduled for the requested period.'"
+        }
+      }
+    },
+    {
+      "name": "189473f9-ac55-495b-b3fb-5e80fb9a7546",
+      "valid": false,
+      "displayName": "Log Sync Result to Calendar Sync",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@empNm": {
+              "data": {
+                "value": "System Sync"
+              },
+              "rank": "0",
+              "fieldId": "@empNm"
+            },
+            "@hbSid": {
+              "data": {
+                "value": "SYNC-APP-{{ 766f23cd-e865-4f44-b82d-a1636c1e0ce8[\"id\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@hbSid"
+            },
+            "@loctn": {
+              "data": {
+                "value": "All Locations"
+              },
+              "rank": "2",
+              "fieldId": "@loctn"
+            },
+            "@notes": {
+              "data": {
+                "value": "{{ 766f23cd-e865-4f44-b82d-a1636c1e0ce8[\"result\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@notes"
+            },
+            "@role_": {
+              "data": {
+                "value": "Automated Sync"
+              },
+              "rank": "4",
+              "fieldId": "@role_"
+            },
+            "@shSts": {
+              "data": {
+                "value": "st-published"
+              },
+              "rank": "5",
+              "fieldId": "@shSts"
+            },
+            "@synSt": {
+              "data": {
+                "value": "sy-synced"
+              },
+              "rank": "6",
+              "fieldId": "@synSt"
+            },
+            "@vessl": {
+              "data": {
+                "value": "All Vessels"
+              },
+              "rank": "7",
+              "fieldId": "@vessl"
+            }
+          },
+          "content": "Homebase Sync — App Launch",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "AophaEKWmmW1PcdP"
+          }
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "text_block",
+      "template": "{{ f03bdaed-8101-49f7-9932-5f6affc91786['data'] }}",
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "AophaEKWmmW1PcdP": {
+      "id": "AophaEKWmmW1PcdP",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

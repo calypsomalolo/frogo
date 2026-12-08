@@ -1,0 +1,76 @@
+
+const COI_VESSELS = ['Calypso', 'Malolo', 'Quicksilver'] as const;
+
+type CoiVessel = typeof COI_VESSELS[number];
+
+// Returns days remaining until a date string like "12 Apr 2027". Negative = already expired.
+function coiDaysRemaining(dateStr: string): number {
+  const expiry = new Date(dateStr);
+  const now = new Date();
+  now.setHours(0, 0, 0, 0);
+  expiry.setHours(0, 0, 0, 0);
+  return Math.round((expiry.getTime() - now.getTime()) / 86_400_000);
+}
+
+const COI_DATA: Record<CoiVessel, { items: string[]; prompt: string; docUrl: string; expiryDate: string }> = {
+  Calypso: {
+    expiryDate: '12 Apr 2027',
+    items: [
+      'Vessel: CALYPSO · Official No. 1254243 · Call Sign WDJ3970 · Passenger (Inspected)',
+      'Hailing Port: Maalaea, HI · Hull: Aluminum · 1320 HP · Diesel Reduction · Built: Honolulu, HI (2017)',
+      'Owner/Operator: Kahikolu Ltd, PO Box 3059, Wailuku, HI 96793',
+      'COI Certified: 12 Apr 2022 · Expires: 12 Apr 2027',
+      'Manning: 1 Master + 5 Deckhands · Max persons: 163 (149 passengers + 8 crew + others)',
+      'Route: Lakes, Bays & Sounds + Limited Coastwise — Pacific Ocean, HI, not more than 20 miles from a harbor of safe refuge',
+      'Deck limits: max 80 passengers on 2nd deck · max 30 on 3rd deck · Underwater viewing compartment closed while underway or after dark',
+      'Whale Watch / Dinner Cruise: deckhands may reduce to 3 — NO in-water passenger activities while manning is reduced',
+      'Speed limits by wave height: <1.5 ft → 29 kts · 3–4.5 ft → 20 kts · 6–7.5 ft → 16 kts · >13 ft → seek shelter',
+      'Lifesaving: 163 adult life preservers · 17 child PFDs · 3 ring buoys · 4 life floats (88-person capacity) · EPIRB: YES',
+      'Fire: 1 fire pump · Halocarbon fixed systems (port & stbd machinery spaces, 1,250 cu ft each) · Extinguishers: 1×10-B:C, 2×2-A, 2×40-B:C',
+      'Hull exam: Last 04 Jun 2025 · Next 30 Jun 2027 · Stability Letter issued 09 Jul 2025 by Marine Safety Center',
+      'If vessel/passengers exceed 12 hrs in any 24-hr period, an alternate Master and crew must be provided',
+      'One child-size life preserver required for every person weighing less than 90 lbs',
+    ],
+    prompt: 'Tell me about the Calypso Certificate of Inspection — manning, routes, safety equipment, and operating limits.',
+    docUrl: 'https://drive.google.com/drive/folders/1sV6X3BOxspviPSpqFgHaoz1F5tJOWG1M',
+  },
+  Malolo: {
+    expiryDate: '31 Aug 2026',
+    items: [
+      'Vessel: MALOLO · Official No. 592928 · Call Sign WCP9808 · Passenger (Inspected)',
+      'Hailing Port: Maalaea, HI · Hull: FRP (Fiberglass) · 230 HP · Diesel · Built: Honolulu, HI (1978)',
+      'Owner: Kahikolu Ltd, 150 Lahainaluna Rd, Lahaina, HI 96761 · Operator: Idle Wild Charters, Inc.',
+      'COI Certified: 31 Aug 2021 · Expires: 31 Aug 2026',
+      'Manning: 1 Master + 1 Deckhand · Max persons: 72 (66 passengers + 4 other persons in crew)',
+      'Route: Lakes, Bays & Sounds + Limited Coastwise — Pacific Ocean, HI coasts of Maui, Lanai & Molokai, not more than 20 miles from a harbor of safe refuge',
+      'Lifesaving: 72 adult life preservers · 8 child PFDs · 1 ring buoy (with light & line) · 2 life floats (36-person capacity) · EPIRB: YES',
+      'Fire: 1 fire pump · Halocarbon fixed systems (port & stbd engine rooms, 275 cu ft each) · Extinguishers: 1×10-B:C, 1×40-B:C',
+      'Hull exam (Drydock): Last 22 Oct 2024 · Next 31 Oct 2026 · Stability Letter issued 06 Mar 2023 by Marine Safety Center',
+      'If vessel/passengers exceed 12 hrs in any 24-hr period, an alternate Master and crew must be provided',
+      'One child-size life preserver required for every person weighing less than 90 lbs',
+    ],
+    prompt: 'Tell me about the Malolo Certificate of Inspection — manning, routes, safety equipment, and operating limits.',
+    docUrl: 'https://drive.google.com/drive/folders/1qAXh3dP922aOWKqKSnrVaEYAwxUte9er',
+  },
+  Quicksilver: {
+    expiryDate: '13 Dec 2028',
+    items: [
+      'Vessel: QUICKSILVER · Official No. 1144887 · Call Sign WDH2369 · Passenger (Inspected)',
+      'Hailing Port: Maalaea, HI · Hull: Aluminum · 1200 HP · Diesel Reduction · Built: Jeanerette, LA (2003)',
+      'Owner: Kahikolu Ltd, PO Box 3059, Wailuku, HI 96793 · Operator: Sumner H Bates, Incorporated',
+      'COI Certified: 13 Dec 2023 · Expires: 13 Dec 2028',
+      'Manning: 1 Master + 2 Deckhands · Max persons: 152 (149 passengers + 0 other persons in crew)',
+      'Route: Lakes, Bays & Sounds + Limited Coastwise — Pacific Ocean, Hawaiian Islands, not more than 20 nautical miles from a harbor of safe refuge',
+      'Dinner Cruise: max 86 people total (80 passengers) on vessel with tables · Max 72 passengers on upper deck',
+      'In-water activities: 1 required deckhand may enter water while moored or at anchor (per COI conditions)',
+      'Annual internal structural exams required per 46 CFR 176.600 and MSM Vol. II, Section B., Chap. 4-A-8',
+      'Lifesaving: 152 adult life preservers · 16 child PFDs · 1 ring buoy (with light & line) · 4 life floats (76-person capacity) · EPIRB: YES',
+      'Fire: 1 fire pump · Halocarbon fixed systems (port & stbd engine rooms, 500 cu ft each) · Extinguishers: 4×40-B:C · Hose: Main Deck, 1×1.5" dia, 50 ft',
+      'Hull exam (Drydock): Last 05 Dec 2023 · Next 31 Dec 2025 · Stability Letter issued 27 May 2011 by Marine Safety Center',
+      'If vessel/passengers exceed 12 hrs in any 24-hr period, an alternate Master and crew must be provided',
+      'One child-size life preserver required for every person weighing less than 90 lbs',
+    ],
+    prompt: 'Tell me about the Quicksilver Certificate of Inspection — manning, routes, safety equipment, and operating limits.',
+    docUrl: 'https://drive.google.com/drive/folders/1RxUnl20h-nr1-Z2K9O7WUJVGXEqoFGK5',
+  },
+};

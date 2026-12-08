@@ -1,0 +1,2137 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "19f8e614-60d5-4b66-8e8a-71b1ca5fc5f8",
+        "text": {
+          "ops": [
+            {
+              "insert": "Maintenance Calendar Events"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "1ee501d8-209d-49c1-a6e6-a59556e2d7f7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo Drydock"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-10-06",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ceemp": "John, Shiloh, Henore",
+              "@cehrs": 0,
+              "@cestm": "08:00",
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@cedsc": "Haul out at 8 AM",
+              "@ceedt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-06",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cecat": {
+                "type": "Select",
+                "optionId": "haulout"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "John, Shiloh, Henore",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@celoc": "Keehi Marina "
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3e47faf3-d4d9-40f8-8558-302d12dc395c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "COI"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ceemp": "Adam, John, Cole, Shiloh",
+              "@cehrs": 0,
+              "@cestm": "09:00",
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@cedsc": "COI",
+              "@cecat": {
+                "type": "Select",
+                "optionId": "inspections"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "Adam, John, Cole, Shiloh",
+              "@ceetm": "13:00",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@celoc": "Maalaea "
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e761980e-45f9-47ed-ad01-4134bed34491",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Manta install"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ceemp": "John, Cole, Shiloh",
+              "@cehrs": 0,
+              "@cestm": "13:00",
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@cedsc": "Need 4- 2x4x8 boards, ratchet straps, and fenders",
+              "@ceedt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cecat": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "John, Cole, Shiloh",
+              "@ceetm": "17:29",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@celoc": "Calypso Slip"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f0fe877b-8830-4e60-a845-d8eb32a74a1e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Get flares from Valley Isle Marine"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ceemp": "Cole, Shiloh",
+              "@cehrs": 0,
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@cedsc": "Need six orange and six red flares for QuickSilver if Valley Isle does not have them order them from West Marine they need to be hazmat to Maui",
+              "@cecat": {
+                "type": "Select",
+                "optionId": "other"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "Cole, Shiloh",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "completed"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "32e4ce12-a1db-42dc-a01c-0400be4c742b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Kihei Vans need attention"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ceemp": "Cole, Shiloh",
+              "@cehrs": 0,
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "fleet"
+              },
+              "@cedsc": "Vans need to be washed and started",
+              "@cecat": {
+                "type": "Select",
+                "optionId": "equipservice"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "Cole, Shiloh",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "completed"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c52ac041-5f3a-425f-a47e-9a1d51f40414",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Coast Gaurd inspection"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-10-07",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ceemp": "Michael, John, Henore",
+              "@cehrs": 0,
+              "@cestm": "10:30",
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@cedsc": "Drydock inspection",
+              "@cecat": {
+                "type": "Select",
+                "optionId": "inspections"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "Michael, John, Henore",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@celoc": "Keehi marine center"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1c8f127e-671b-4af0-bdf5-95f10bb72027",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Ortho spray for roaches behind galley and who quarters"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cesdt": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-12",
+                  "time": "12:00:00",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@cepri": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ceemp": "Cole ",
+              "@cehrs": 0,
+              "@cerec": {
+                "type": "Select",
+                "optionId": "none"
+              },
+              "@ceboa": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@cedsc": "Ortho spray Calypso behind Galley and crew quarters",
+              "@cecat": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@cerin": 1,
+              "@ceald": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@cecby": "Cole ",
+              "@cesta": {
+                "type": "Select",
+                "optionId": "scheduled"
+              },
+              "@celoc": "Calypso"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z"
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV"
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk"
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs"
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw"
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy"
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz"
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV"
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk"
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs"
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw"
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy"
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz"
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV"
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk"
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs"
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy"
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz"
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV"
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk"
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs"
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw"
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy"
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz"
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z"
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV"
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk"
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs"
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw"
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy"
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz"
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV"
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk"
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs"
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw"
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy"
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz"
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV"
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk"
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs"
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy"
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz"
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV"
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk"
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs"
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw"
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy"
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz"
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z"
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV"
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk"
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs"
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw"
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy"
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz"
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV"
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk"
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs"
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw"
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy"
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz"
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV"
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk"
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs"
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy"
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz"
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV"
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk"
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs"
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw"
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy"
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz"
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z"
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV"
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk"
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs"
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw"
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy"
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz"
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV"
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk"
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs"
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw"
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy"
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz"
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV"
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk"
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs"
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw"
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy"
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz"
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV"
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk"
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs"
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw"
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy"
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz"
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs",
+            "hidden": false
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw",
+            "hidden": false
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy",
+            "hidden": false
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz",
+            "hidden": false
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@ceboa": {
+            "id": "/attributes/@ceboa",
+            "fieldPath": "/attributes/@ceboa",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@cecat": {
+            "id": "/attributes/@cecat",
+            "fieldPath": "/attributes/@cecat",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@cepri": {
+            "id": "/attributes/@cepri",
+            "fieldPath": "/attributes/@cepri",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@cesta": {
+            "id": "/attributes/@cesta",
+            "fieldPath": "/attributes/@cesta",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@ceemp": {
+            "id": "/attributes/@ceemp",
+            "fieldPath": "/attributes/@ceemp",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@cesdt": {
+            "id": "/attributes/@cesdt",
+            "fieldPath": "/attributes/@cesdt",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@ceedt": {
+            "id": "/attributes/@ceedt",
+            "fieldPath": "/attributes/@ceedt",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@cestm": {
+            "id": "/attributes/@cestm",
+            "fieldPath": "/attributes/@cestm",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@ceetm": {
+            "id": "/attributes/@ceetm",
+            "fieldPath": "/attributes/@ceetm",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@ceald": {
+            "id": "/attributes/@ceald",
+            "fieldPath": "/attributes/@ceald",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@cedsc": {
+            "id": "/attributes/@cedsc",
+            "fieldPath": "/attributes/@cedsc",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@celoc": {
+            "id": "/attributes/@celoc",
+            "fieldPath": "/attributes/@celoc",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@cewoi": {
+            "id": "/attributes/@cewoi",
+            "fieldPath": "/attributes/@cewoi",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@cerec": {
+            "id": "/attributes/@cerec",
+            "fieldPath": "/attributes/@cerec",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@cerin": {
+            "id": "/attributes/@cerin",
+            "fieldPath": "/attributes/@cerin",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@cerel": {
+            "id": "/attributes/@cerel",
+            "fieldPath": "/attributes/@cerel",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@cehrs": {
+            "id": "/attributes/@cehrs",
+            "fieldPath": "/attributes/@cehrs",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@cerdn": {
+            "id": "/attributes/@cerdn",
+            "fieldPath": "/attributes/@cerdn",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@cercn": {
+            "id": "/attributes/@cercn",
+            "fieldPath": "/attributes/@cercn",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@ceatt": {
+            "id": "/attributes/@ceatt",
+            "fieldPath": "/attributes/@ceatt",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@cecby": {
+            "id": "/attributes/@cecby",
+            "fieldPath": "/attributes/@cecby",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@cesrc": {
+            "id": "/attributes/@cesrc",
+            "fieldPath": "/attributes/@cesrc",
+            "rank": "zzzzs",
+            "hidden": true
+          },
+          "/attributes/@cecid": {
+            "id": "/attributes/@cecid",
+            "fieldPath": "/attributes/@cecid",
+            "rank": "zzzzw",
+            "hidden": true
+          },
+          "/attributes/@ceeid": {
+            "id": "/attributes/@ceeid",
+            "fieldPath": "/attributes/@ceeid",
+            "rank": "zzzzy",
+            "hidden": true
+          },
+          "/attributes/@cesyn": {
+            "id": "/attributes/@cesyn",
+            "fieldPath": "/attributes/@cesyn",
+            "rank": "zzzzz",
+            "hidden": true
+          },
+          "/attributes/@cesst": {
+            "id": "/attributes/@cesst",
+            "fieldPath": "/attributes/@cesst",
+            "rank": "zzzzzV",
+            "hidden": true
+          }
+        }
+      }
+    },
+    "fields": {
+      "@cesdt": {
+        "type": "DateTime",
+        "title": "Date"
+      },
+      "@cesrc": {
+        "type": "string",
+        "displayName": "External Source"
+      },
+      "@cepri": {
+        "type": "Select",
+        "displayName": "Priority",
+        "options": {
+          "critical": {
+            "id": "critical",
+            "name": "Critical",
+            "color": "#ef4444",
+            "rank": "0"
+          },
+          "high": {
+            "id": "high",
+            "name": "High",
+            "color": "#f97316",
+            "rank": "1"
+          },
+          "medium": {
+            "id": "medium",
+            "name": "Medium",
+            "color": "#eab308",
+            "rank": "2"
+          },
+          "low": {
+            "id": "low",
+            "name": "Low",
+            "color": "#94a3b8",
+            "rank": "3"
+          }
+        }
+      },
+      "@ceemp": {
+        "type": "string",
+        "displayName": "Assigned Employee"
+      },
+      "@cesyn": {
+        "type": "DateTime",
+        "title": "Last Synchronized"
+      },
+      "@cehrs": {
+        "type": "number",
+        "displayName": "Engine Hours At Setup",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@cestm": {
+        "type": "string",
+        "displayName": "Start Time"
+      },
+      "@cerec": {
+        "type": "Select",
+        "displayName": "Recurrence",
+        "options": {
+          "none": {
+            "id": "none",
+            "name": "None",
+            "color": "#94a3b8",
+            "rank": "0"
+          },
+          "daily": {
+            "id": "daily",
+            "name": "Daily",
+            "color": "#0ea5e9",
+            "rank": "1"
+          },
+          "weekly": {
+            "id": "weekly",
+            "name": "Weekly",
+            "color": "#38bdf8",
+            "rank": "2"
+          },
+          "monthly": {
+            "id": "monthly",
+            "name": "Monthly",
+            "color": "#a78bfa",
+            "rank": "3"
+          },
+          "quarterly": {
+            "id": "quarterly",
+            "name": "Quarterly",
+            "color": "#f472b6",
+            "rank": "4"
+          },
+          "annually": {
+            "id": "annually",
+            "name": "Annually",
+            "color": "#fb923c",
+            "rank": "5"
+          },
+          "enginehours": {
+            "id": "enginehours",
+            "name": "Engine Hours",
+            "color": "#eab308",
+            "rank": "6"
+          },
+          "custom": {
+            "id": "custom",
+            "name": "Custom",
+            "color": "#34d399",
+            "rank": "7"
+          }
+        }
+      },
+      "@cewoi": {
+        "type": "string",
+        "displayName": "Related Work Order ID"
+      },
+      "@ceboa": {
+        "type": "Select",
+        "displayName": "Boat",
+        "options": {
+          "calypso": {
+            "id": "calypso",
+            "name": "Calypso",
+            "color": "#0284c7",
+            "rank": "0"
+          },
+          "malolo": {
+            "id": "malolo",
+            "name": "Malolo",
+            "color": "#d97706",
+            "rank": "1"
+          },
+          "quicksilver": {
+            "id": "quicksilver",
+            "name": "Quicksilver",
+            "color": "#059669",
+            "rank": "2"
+          },
+          "fleet": {
+            "id": "fleet",
+            "name": "Fleet",
+            "color": "#64748b",
+            "rank": "3"
+          }
+        }
+      },
+      "@cedsc": {
+        "type": "string",
+        "displayName": "Description"
+      },
+      "@cesst": {
+        "type": "Select",
+        "displayName": "Sync Status",
+        "options": {
+          "notsynced": {
+            "id": "notsynced",
+            "name": "Not Synced",
+            "color": "#94a3b8",
+            "rank": "0"
+          },
+          "synced": {
+            "id": "synced",
+            "name": "Synced",
+            "color": "#22c55e",
+            "rank": "1"
+          },
+          "syncerror": {
+            "id": "syncerror",
+            "name": "Error",
+            "color": "#ef4444",
+            "rank": "2"
+          }
+        }
+      },
+      "@ceedt": {
+        "type": "DateTime",
+        "title": "End Date"
+      },
+      "@cecat": {
+        "type": "Select",
+        "displayName": "Category",
+        "options": {
+          "scheduled": {
+            "id": "scheduled",
+            "name": "Scheduled Maintenance",
+            "color": "#0ea5e9",
+            "rank": "0"
+          },
+          "preventive": {
+            "id": "preventive",
+            "name": "Preventive Maintenance",
+            "color": "#38bdf8",
+            "rank": "1"
+          },
+          "repairs": {
+            "id": "repairs",
+            "name": "Repairs",
+            "color": "#ef4444",
+            "rank": "2"
+          },
+          "inspections": {
+            "id": "inspections",
+            "name": "Vessel Inspections",
+            "color": "#eab308",
+            "rank": "3"
+          },
+          "equipservice": {
+            "id": "equipservice",
+            "name": "Equipment Service",
+            "color": "#a78bfa",
+            "rank": "4"
+          },
+          "haulout": {
+            "id": "haulout",
+            "name": "Haul-outs",
+            "color": "#fb923c",
+            "rank": "5"
+          },
+          "parts": {
+            "id": "parts",
+            "name": "Parts Installation",
+            "color": "#34d399",
+            "rank": "6"
+          },
+          "contractor": {
+            "id": "contractor",
+            "name": "Contractor Appointments",
+            "color": "#f472b6",
+            "rank": "7"
+          },
+          "other": {
+            "id": "other",
+            "name": "Other",
+            "color": "#94a3b8",
+            "rank": "8"
+          }
+        }
+      },
+      "@cerin": {
+        "type": "number",
+        "displayName": "Recurrence Interval",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@cerel": {
+        "type": "DateTime",
+        "title": "Recurrence End Date"
+      },
+      "@ceald": {
+        "type": "Select",
+        "displayName": "All Day",
+        "options": {
+          "yes": {
+            "id": "yes",
+            "name": "Yes",
+            "color": "#64748b",
+            "rank": "0"
+          },
+          "no": {
+            "id": "no",
+            "name": "No",
+            "color": "#94a3b8",
+            "rank": "1"
+          }
+        }
+      },
+      "@cecby": {
+        "type": "string",
+        "displayName": "Created By"
+      },
+      "@cerdn": {
+        "type": "string",
+        "displayName": "Completed Occurrences"
+      },
+      "@cercn": {
+        "type": "string",
+        "displayName": "Cancelled Occurrences"
+      },
+      "@cecid": {
+        "type": "string",
+        "displayName": "External Calendar ID"
+      },
+      "@ceetm": {
+        "type": "string",
+        "displayName": "End Time"
+      },
+      "@ceeid": {
+        "type": "string",
+        "displayName": "External Event ID"
+      },
+      "@cesta": {
+        "type": "Select",
+        "displayName": "Event Status",
+        "options": {
+          "scheduled": {
+            "id": "scheduled",
+            "name": "Scheduled",
+            "color": "#0ea5e9",
+            "rank": "0"
+          },
+          "completed": {
+            "id": "completed",
+            "name": "Completed",
+            "color": "#22c55e",
+            "rank": "1"
+          },
+          "cancelled": {
+            "id": "cancelled",
+            "name": "Cancelled",
+            "color": "#94a3b8",
+            "rank": "2"
+          }
+        }
+      },
+      "@celoc": {
+        "type": "string",
+        "displayName": "Location"
+      },
+      "@ceatt": {
+        "type": "string",
+        "displayName": "Attachments"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🎨"
+    }
+  }
+}

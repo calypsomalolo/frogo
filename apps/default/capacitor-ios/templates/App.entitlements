@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Required for native push notifications. -->
+  <key>aps-environment</key>
+  <string>development</string>
+
+  <!-- Enable if using a custom URL scheme for OIDC redirect (e.g. frogos://auth/callback). -->
+  <!--
+  <key>com.apple.developer.associated-domains</key>
+  <array>
+    <string>applinks:calypso-safety-portal-4145.taskade.app</string>
+  </array>
+  -->
+
+  <!-- Allow opening files exported by the app in other apps. -->
+  <key>keychain-access-groups</key>
+  <array>
+    <string>$(AppIdentifierPrefix)com.bossfrogoperations.frogos</string>
+  </array>
+</dict>
+</plist>

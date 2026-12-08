@@ -1,0 +1,11 @@
+      {/* Recipe Card opens in the shared crew frame, so it carries one Back control. */}
+      {recipeCardOpen && (
+        <CrewImageViewer
+          title="Crew Recipe Card"
+          subtitle="Malolo Sunset Cruise kitchen card"
+          imageUrl="https://files.taskade.com/space-files/91c32efa-a22f-43c0-9934-4aeadca6d533/original/F883F52D-A950-4926-B5F2-29672369547B.png"
+          imageAlt="Malolo Sunset Crew Recipe Card"
+          onClose={() => setRecipeCardOpen(false)}
+        />
+      )}
+

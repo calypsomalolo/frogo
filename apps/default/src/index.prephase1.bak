@@ -1,0 +1,925 @@
+/* Tailwind CSS v3 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Create Combined Manifest button: bright yellow with bold black lettering and a soft
+   yellow glow that reads well on the paper-white FROGos background. The glow is painted
+   with box-shadow rather than a filter, so no ancestor stacking context can clip it. */
+.frogo-combined-button {
+  background: linear-gradient(180deg, #ffe066 0%, #ffd21f 100%);
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  border: 1px solid rgba(163, 118, 8, 0.55);
+  box-shadow:
+    0 0 0 1px rgba(255, 214, 51, 0.35),
+    0 0 12px 2px rgba(255, 210, 31, 0.45),
+    0 2px 6px rgba(146, 104, 6, 0.18);
+  transition: transform 120ms ease-out, box-shadow 160ms ease-out, background 160ms ease-out;
+}
+
+.frogo-combined-button:hover,
+.frogo-combined-button:active {
+  background: linear-gradient(180deg, #ffe680 0%, #ffcb00 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 214, 51, 0.45),
+    0 0 16px 3px rgba(255, 205, 20, 0.55),
+    0 3px 8px rgba(146, 104, 6, 0.22);
+}
+
+.frogo-combined-button:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.frogo-combined-button:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.9),
+    0 0 0 5px #B58A3C,
+    0 0 14px 3px rgba(255, 205, 20, 0.5);
+}
+
+.frogo-combined-button[aria-pressed='true'] {
+  background: linear-gradient(180deg, #ffd21f 0%, #f5c000 100%);
+  border-color: rgba(120, 86, 4, 0.6);
+  box-shadow:
+    0 0 0 1px rgba(255, 208, 40, 0.3),
+    0 0 10px 2px rgba(255, 199, 0, 0.4),
+    inset 0 2px 4px rgba(120, 86, 4, 0.18);
+}
+
+.frogo-combined-button:disabled {
+  background: #F0E6C8;
+  color: #6B6B6B !important;
+  -webkit-text-fill-color: #6B6B6B;
+  border-color: rgba(120, 110, 80, 0.35);
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Passenger name boxes on the combined manifest: paper-white field with black text in
+   every state (typing, editing, saved) plus a clearly visible selection ring. */
+.manifest-name-input {
+  background: #fffdf9 !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000;
+}
+
+.manifest-name-input::placeholder {
+  color: #6b6b6b;
+  opacity: 1;
+}
+
+.manifest-name-input:focus,
+.manifest-name-input:focus-visible {
+  outline: none;
+  border-color: #b58a3c !important;
+  box-shadow: 0 0 0 3px rgba(181, 138, 60, 0.35);
+}
+
+.manifest-name-input::selection {
+  background: rgba(181, 138, 60, 0.4);
+  color: #000000;
+}
+
+/* âââ Tropical Marine Color Palette ââââââââââââââââââââââââââââââââââââââââ
+   Main BG:    #F4FBFF   Card BG:    #FFFFFF
+   Primary:    #102A43   Secondary:  #486581
+   Accent:     #00A8C6   Success:    #22C55E
+   Warning:    #F59E0B   Danger:     #EF4444
+   Border:     #D9EAF2
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+
+:root { --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+
+.font-fredoka {
+  font-family: 'Fredoka One', cursive;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+@layer base {
+  :root {
+    --background: 200 60% 98%;
+    --foreground: 210 55% 16%;
+    --muted: 200 30% 95%;
+    --muted-foreground: 210 20% 42%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 55% 16%;
+    --border: 200 35% 90%;
+    --input: 200 35% 90%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 55% 16%;
+    --primary: 190 100% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 30% 95%;
+    --secondary-foreground: 210 55% 16%;
+    --accent: 190 100% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 190 100% 39%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+    --card: 224 71% 4%;
+    --card-foreground: 213 31% 91%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 216 34% 17%;
+  }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+:root {
+  --sidebar: hsl(0 0% 98%);
+  --sidebar-foreground: hsl(210 55% 16%);
+  --sidebar-primary: hsl(190 100% 39%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(200 30% 95%);
+  --sidebar-accent-foreground: hsl(210 55% 16%);
+  --sidebar-border: hsl(200 35% 90%);
+  --sidebar-ring: hsl(190 100% 39%);
+}
+.dark {
+  --sidebar: hsl(240 5.9% 10%);
+  --sidebar-foreground: hsl(240 4.8% 95.9%);
+  --sidebar-primary: hsl(224.3 76.3% 48%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(240 3.7% 15.9%);
+  --sidebar-accent-foreground: hsl(240 4.8% 95.9%);
+  --sidebar-border: hsl(240 3.7% 15.9%);
+  --sidebar-ring: hsl(217.2 91.2% 59.8%);
+}
+
+/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
+   LIGHT MODE COMPREHENSIVE OVERRIDES
+   Transforms the dark maritime UI to bright tropical marine
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+
+/* ââ Page backgrounds ââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) body { background: #F4FBFF !important; }
+:root:not(.dark) [style*="background-color: rgb(9, 21, 39)"],
+:root:not(.dark) .bg-\[\#091527\] { background-color: #F4FBFF !important; }
+:root:not(.dark) [style*="background: rgb(9, 21, 39)"] { background: #F4FBFF !important; }
+
+/* ââ Glass panels & dark overlays â white cards ââââââââââââââââââââââââââ */
+:root:not(.dark) [class*="bg-\[#07111f\]"] { background-color: #FFFFFF !important; }
+:root:not(.dark) .bg-sky-950\/40, :root:not(.dark) .bg-sky-950\/50,
+:root:not(.dark) .bg-sky-950, :root:not(.dark) [class*="bg-sky-950"] { background-color: rgba(255,255,255,0.96) !important; }
+:root:not(.dark) .bg-sky-900, :root:not(.dark) [class*="bg-sky-900"] { background-color: rgba(244,251,255,0.95) !important; }
+:root:not(.dark) .bg-gray-900, :root:not(.dark) [class*="bg-gray-900"] { background-color: #FFFFFF !important; }
+:root:not(.dark) .bg-slate-900, :root:not(.dark) [class*="bg-slate-900"] { background-color: #FFFFFF !important; }
+:root:not(.dark) .bg-slate-950, :root:not(.dark) [class*="bg-slate-950"] { background-color: #F4FBFF !important; }
+:root:not(.dark) .bg-slate-800 { background-color: #EDF5FA !important; }
+
+/* Dark tinted overlays â light tinted overlays */
+:root:not(.dark) .bg-emerald-950, :root:not(.dark) [class*="bg-emerald-950"] { background-color: rgba(240,253,244,0.9) !important; }
+:root:not(.dark) .bg-emerald-900, :root:not(.dark) [class*="bg-emerald-900"] { background-color: rgba(220,252,231,0.6) !important; }
+:root:not(.dark) .bg-red-950, :root:not(.dark) [class*="bg-red-950"] { background-color: rgba(254,242,242,0.9) !important; }
+:root:not(.dark) .bg-amber-950, :root:not(.dark) [class*="bg-amber-950"] { background-color: rgba(255,251,235,0.9) !important; }
+:root:not(.dark) .bg-amber-900, :root:not(.dark) [class*="bg-amber-900"] { background-color: rgba(254,243,199,0.5) !important; }
+:root:not(.dark) .bg-rose-950, :root:not(.dark) [class*="bg-rose-950"] { background-color: rgba(255,241,242,0.9) !important; }
+:root:not(.dark) .bg-rose-900, :root:not(.dark) [class*="bg-rose-900"] { background-color: rgba(255,228,230,0.5) !important; }
+:root:not(.dark) .bg-rose-800, :root:not(.dark) [class*="bg-rose-800"] { background-color: rgba(255,228,230,0.4) !important; }
+:root:not(.dark) .bg-indigo-950, :root:not(.dark) [class*="bg-indigo-950"] { background-color: rgba(238,242,255,0.9) !important; }
+:root:not(.dark) .bg-cyan-950, :root:not(.dark) [class*="bg-cyan-950"] { background-color: rgba(236,254,255,0.9) !important; }
+:root:not(.dark) .bg-violet-950, :root:not(.dark) [class*="bg-violet-950"] { background-color: rgba(245,243,255,0.9) !important; }
+:root:not(.dark) .bg-teal-950, :root:not(.dark) [class*="bg-teal-950"] { background-color: rgba(240,253,250,0.9) !important; }
+:root:not(.dark) .bg-orange-950, :root:not(.dark) [class*="bg-orange-950"] { background-color: rgba(255,247,237,0.9) !important; }
+
+/* Subtle alpha backgrounds â light alpha */
+:root:not(.dark) [class*="bg-white\/\[0.0"] { background-color: rgba(255,255,255,0.6) !important; }
+:root:not(.dark) [class*="bg-white\/10"], :root:not(.dark) .bg-white\/10 { background-color: rgba(0,168,198,0.06) !important; }
+:root:not(.dark) [class*="bg-white\/20"], :root:not(.dark) .bg-white\/20 { background-color: rgba(0,168,198,0.08) !important; }
+:root:not(.dark) .bg-black\/60, :root:not(.dark) .bg-black\/70 { background-color: rgba(16,42,67,0.5) !important; }
+/* Modal/dialog dimmers: these sit over content that keeps light lettering, so they must stay dark in light mode */
+:root:not(.dark) .bg-black\/40, :root:not(.dark) .bg-black\/45 { background-color: rgba(16,42,67,0.45) !important; }
+
+/* Accent tinted panel bgs */
+:root:not(.dark) [class*="bg-sky-500\/1"], :root:not(.dark) [class*="bg-sky-500\/2"] { background-color: rgba(0,168,198,0.08) !important; }
+:root:not(.dark) [class*="bg-emerald-500\/1"], :root:not(.dark) [class*="bg-emerald-500\/2"] { background-color: rgba(34,197,94,0.08) !important; }
+:root:not(.dark) [class*="bg-amber-500\/1"], :root:not(.dark) [class*="bg-amber-500\/2"] { background-color: rgba(245,158,11,0.08) !important; }
+:root:not(.dark) [class*="bg-red-500\/1"], :root:not(.dark) [class*="bg-red-500\/2"] { background-color: rgba(239,68,68,0.08) !important; }
+:root:not(.dark) [class*="bg-rose-500\/1"] { background-color: rgba(244,63,94,0.08) !important; }
+:root:not(.dark) [class*="bg-indigo-500\/1"] { background-color: rgba(79,70,229,0.08) !important; }
+:root:not(.dark) [class*="bg-cyan-500\/1"] { background-color: rgba(14,116,144,0.08) !important; }
+:root:not(.dark) [class*="bg-teal-500\/1"], :root:not(.dark) [class*="bg-teal-500\/2"] { background-color: rgba(13,148,136,0.08) !important; }
+:root:not(.dark) [class*="bg-violet-500\/1"], :root:not(.dark) [class*="bg-violet-500\/2"] { background-color: rgba(139,92,246,0.08) !important; }
+:root:not(.dark) [class*="bg-orange-500\/1"], :root:not(.dark) [class*="bg-orange-500\/2"] { background-color: rgba(249,115,22,0.08) !important; }
+:root:not(.dark) [class*="bg-sky-800\/"] { background-color: rgba(0,168,198,0.06) !important; }
+:root:not(.dark) [class*="bg-sky-900\/"] { background-color: rgba(0,168,198,0.04) !important; }
+:root:not(.dark) [class*="bg-emerald-800\/"] { background-color: rgba(34,197,94,0.06) !important; }
+
+/* ââ Text colors â white â navy âââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) .text-white { color: #102A43 !important; }
+:root:not(.dark) .text-white\/90 { color: rgba(16,42,67,0.95) !important; }
+:root:not(.dark) .text-white\/80 { color: rgba(16,42,67,0.88) !important; }
+:root:not(.dark) .text-white\/70 { color: rgba(16,42,67,0.78) !important; }
+:root:not(.dark) .text-white\/60 { color: rgba(72,101,129,0.85) !important; }
+:root:not(.dark) .text-white\/50 { color: rgba(72,101,129,0.72) !important; }
+:root:not(.dark) .text-white\/40 { color: rgba(72,101,129,0.6) !important; }
+:root:not(.dark) .text-white\/30 { color: rgba(72,101,129,0.48) !important; }
+:root:not(.dark) .text-white\/20 { color: rgba(72,101,129,0.35) !important; }
+
+/* Sky text â deeper reef blue */
+:root:not(.dark) .text-sky-400 { color: #0088A8 !important; }
+:root:not(.dark) .text-sky-300 { color: #0098B8 !important; }
+:root:not(.dark) .text-sky-500 { color: #007A96 !important; }
+:root:not(.dark) .text-sky-600 { color: #006B84 !important; }
+:root:not(.dark) [class*="text-sky-600\/"] { color: rgba(0,107,132,0.5) !important; }
+:root:not(.dark) [class*="text-sky-400\/"] { color: rgba(0,136,168,0.6) !important; }
+:root:not(.dark) .text-sky-100 { color: #102A43 !important; }
+
+/* Slate/gray text â readable navy-gray */
+:root:not(.dark) .text-slate-200 { color: #243B53 !important; }
+:root:not(.dark) .text-slate-300 { color: #334E68 !important; }
+:root:not(.dark) .text-slate-400 { color: #486581 !important; }
+:root:not(.dark) .text-slate-500 { color: #627D98 !important; }
+:root:not(.dark) .text-gray-400 { color: #627D98 !important; }
+:root:not(.dark) .text-gray-500 { color: #486581 !important; }
+
+/* Accent text â darker for contrast on white */
+:root:not(.dark) .text-emerald-400 { color: #16A34A !important; }
+:root:not(.dark) .text-emerald-300 { color: #22C55E !important; }
+:root:not(.dark) .text-red-400 { color: #DC2626 !important; }
+:root:not(.dark) .text-red-300 { color: #EF4444 !important; }
+:root:not(.dark) .text-red-200 { color: #DC2626 !important; }
+:root:not(.dark) .text-amber-400 { color: #D97706 !important; }
+:root:not(.dark) .text-amber-300 { color: #B45309 !important; }
+:root:not(.dark) .text-amber-200 { color: #92400E !important; }
+:root:not(.dark) .text-amber-950 { color: #78350f !important; }
+:root:not(.dark) .text-cyan-300 { color: #0891B2 !important; }
+:root:not(.dark) .text-cyan-400 { color: #0E7490 !important; }
+:root:not(.dark) .text-teal-300 { color: #0D9488 !important; }
+:root:not(.dark) .text-teal-400 { color: #0F766E !important; }
+:root:not(.dark) .text-indigo-300 { color: #4F46E5 !important; }
+:root:not(.dark) .text-indigo-400 { color: #4338CA !important; }
+:root:not(.dark) [class*="text-indigo-400\/"] { color: rgba(67,56,202,0.6) !important; }
+:root:not(.dark) .text-violet-300 { color: #7C3AED !important; }
+:root:not(.dark) .text-violet-400 { color: #6D28D9 !important; }
+:root:not(.dark) .text-rose-200 { color: #BE123C !important; }
+:root:not(.dark) .text-rose-300 { color: #E11D48 !important; }
+:root:not(.dark) .text-rose-400 { color: #F43F5E !important; }
+:root:not(.dark) [class*="text-rose-400\/"] { color: rgba(190,18,60,0.7) !important; }
+:root:not(.dark) .text-orange-300 { color: #EA580C !important; }
+:root:not(.dark) .text-orange-400 { color: #C2410C !important; }
+:root:not(.dark) .text-purple-300, :root:not(.dark) .text-purple-400 { color: #7C3AED !important; }
+
+/* ââ Borders â mist blue ââââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) .border-sky-800, :root:not(.dark) [class*="border-sky-800"] { border-color: #D9EAF2 !important; }
+:root:not(.dark) .border-sky-700, :root:not(.dark) [class*="border-sky-700"] { border-color: #C8DDE9 !important; }
+:root:not(.dark) .border-sky-600, :root:not(.dark) [class*="border-sky-600"] { border-color: #B0D0E1 !important; }
+:root:not(.dark) .border-sky-500, :root:not(.dark) [class*="border-sky-500"] { border-color: #93C5D6 !important; }
+:root:not(.dark) .border-sky-900, :root:not(.dark) [class*="border-sky-900"] { border-color: #D9EAF2 !important; }
+:root:not(.dark) .border-slate-700, :root:not(.dark) .border-slate-800, :root:not(.dark) .border-slate-600 { border-color: #D9EAF2 !important; }
+:root:not(.dark) [class*="border-white\/"] { border-color: rgba(217,234,242,0.7) !important; }
+:root:not(.dark) .border-emerald-700, :root:not(.dark) [class*="border-emerald-700"],
+:root:not(.dark) [class*="border-emerald-600"], :root:not(.dark) [class*="border-emerald-500"] { border-color: rgba(34,197,94,0.3) !important; }
+:root:not(.dark) .border-amber-800, :root:not(.dark) [class*="border-amber-800"],
+:root:not(.dark) [class*="border-amber-600"], :root:not(.dark) [class*="border-amber-500"] { border-color: rgba(245,158,11,0.3) !important; }
+:root:not(.dark) [class*="border-red-700"], :root:not(.dark) [class*="border-red-600"],
+:root:not(.dark) [class*="border-red-500"] { border-color: rgba(239,68,68,0.3) !important; }
+:root:not(.dark) [class*="border-indigo-800"], :root:not(.dark) [class*="border-indigo-500"] { border-color: rgba(79,70,229,0.2) !important; }
+:root:not(.dark) [class*="border-rose-800"], :root:not(.dark) [class*="border-rose-700"],
+:root:not(.dark) [class*="border-rose-900"], :root:not(.dark) [class*="border-rose-500"] { border-color: rgba(225,29,72,0.2) !important; }
+:root:not(.dark) [class*="border-cyan-800"], :root:not(.dark) [class*="border-cyan-500"] { border-color: rgba(14,116,144,0.2) !important; }
+:root:not(.dark) [class*="border-amber-900"] { border-color: rgba(245,158,11,0.15) !important; }
+
+/* ââ Shadows â soft blue instead of black âââââââââââââââââââââââââââââââ */
+:root:not(.dark) [style*="shadow-black"],
+:root:not(.dark) [class*="shadow-black"] { --tw-shadow-color: rgba(16,42,67,0.06) !important; }
+
+/* ââ Cards â rounded white with soft shadow âââââââââââââââââââââââââââââ */
+:root:not(.dark) .rounded-2xl[class*="border"][class*="bg-"] {
+  box-shadow: 0 1px 3px rgba(16,42,67,0.06), 0 1px 2px rgba(16,42,67,0.04) !important;
+}
+
+/* ââ Inline gradient overrides (modal sheets) âââââââââââââââââââââââââââ */
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(10,30,70"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(5,30,65"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(60,5,25"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(20,10,70"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(5,38,55"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(5,40,38"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(5,38,22"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(30,10,70"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(55,35,5"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(70,10,10"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(60,22,5"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(70,10,30"] {
+  background: #FFFFFF !important;
+  border-color: #D9EAF2 !important;
+}
+
+/* Bottom nav sheets with dark bg */
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(10,28,68"],
+:root:not(.dark) [style*="linear-gradient(145deg, #2d0a14"],
+:root:not(.dark) [style*="linear-gradient(to right, #1a1000"],
+:root:not(.dark) [style*="linear-gradient(to right, #1a0a00"] {
+  background: #FFFFFF !important;
+}
+
+/* ââ Bottom navigation bar ââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) [class*="fixed bottom-0"] > div,
+:root:not(.dark) [class*="fixed bottom-0"] > [class*="rounded"] {
+  background: rgba(255,255,255,0.95) !important;
+  border-color: #D9EAF2 !important;
+  box-shadow: 0 -1px 10px rgba(16,42,67,0.06) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+}
+
+/* ââ Hover states âââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) .hover\:bg-white\/10:hover { background-color: rgba(0,168,198,0.08) !important; }
+:root:not(.dark) .hover\:bg-sky-900\/40:hover { background-color: rgba(0,168,198,0.08) !important; }
+:root:not(.dark) .hover\:text-white:hover { color: #102A43 !important; }
+
+/* ââ Scrollbar styling ââââââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) ::-webkit-scrollbar { width: 6px; }
+:root:not(.dark) ::-webkit-scrollbar-track { background: transparent; }
+:root:not(.dark) ::-webkit-scrollbar-thumb { background: rgba(0,168,198,0.15); border-radius: 3px; }
+:root:not(.dark) ::-webkit-scrollbar-thumb:hover { background: rgba(0,168,198,0.25); }
+
+/* ââ Animated star dots â subtle in light âââââââââââââââââââââââââââââââ */
+:root:not(.dark) .bg-white.rounded-full.absolute { background-color: rgba(0,168,198,0.08) !important; }
+
+/* ââ Backdrop filters â ensure crisp in light âââââââââââââââââââââââââââ */
+:root:not(.dark) [class*="backdrop-blur"] {
+  backdrop-filter: blur(16px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(130%) !important;
+}
+
+/* ââ Development mode banner â stays amber ââââââââââââââââââââââââââââââ */
+:root:not(.dark) [style*="linear-gradient(90deg, rgba(251,191,36"] {
+  background: linear-gradient(90deg, rgba(251,191,36,0.92) 0%, rgba(245,158,11,0.92) 100%) !important;
+}
+
+/* ââ Hero gradient overlays âââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) [style*="linear-gradient(to bottom, rgba(9,21,39"] {
+  background: linear-gradient(to bottom, rgba(244,251,255,0) 0%, rgba(244,251,255,0) 25%, rgba(244,251,255,0.6) 60%, rgba(244,251,255,0.85) 100%) !important;
+}
+:root:not(.dark) [style*="linear-gradient(180deg,#070710"] {
+  background: linear-gradient(180deg, #E8F4FD 0%, #F4FBFF 100%) !important;
+}
+:root:not(.dark) [style*="linear-gradient(145deg,rgba(14,42,90"],
+:root:not(.dark) [style*="linear-gradient(145deg,rgba(10,28,68"],
+:root:not(.dark) [style*="linear-gradient(145deg, rgba(8,22,55"] {
+  background: #FFFFFF !important;
+  border-color: #D9EAF2 !important;
+}
+
+/* ââ Chat screen overrides ââââââââââââââââââââââââââââââââââââââââââââââ */
+:root:not(.dark) [class*="bg-sky-500\/20"] { background-color: rgba(0,168,198,0.08) !important; }
+
+/* ââ Aqua accent text on light â darker for contrast ââââââââââââââââââââ */
+:root:not(.dark) [class*="text-\[#00A8C6\]"] { color: #007A96 !important; }
+
+/* ââ Form inputs on light background ââââââââââââââââââââââââââââââââââââ */
+/* color-scheme tells iOS/Safari to render native form-control chrome (input
+   backgrounds, spinner buttons, date/time pickers) using the light system
+   palette instead of following the device's own Dark Mode setting. Without
+   this, an unstyled or partially-styled <input> can paint with a solid
+   black native background on an iPhone/iPad set to Dark Mode even though
+   the page itself never applies a .dark class - this is what caused the
+   Manifest Check-In party-row fields (party number, name, count) to render
+   as black boxes. */
+:root:not(.dark) { color-scheme: light; }
+:root:not(.dark) input, :root:not(.dark) select, :root:not(.dark) textarea {
+  color: #102A43;
+  background-color: #FFFFFF;
+}
+:root:not(.dark) input::placeholder, :root:not(.dark) textarea::placeholder {
+  color: #9CB2C6;
+  opacity: 1;
+}
+
+/* ââ Ping animation dots â keep visible on light ââââââââââââââââââââââââ */
+:root:not(.dark) .animate-ping { opacity: 0.6 !important; }
+
+/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
+   FULL SCREEN SPINNER
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+.genesis__spinner-container {
+  position: fixed; inset: 0;
+  background: #F4FBFF;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 9999;
+}
+.genesis__spinner-ring {
+  width: 20px; height: 20px;
+  border: 1.5px solid transparent;
+  border-top: 1.5px solid rgba(0,168,198,0.8);
+  border-radius: 50%;
+  animation: genesis__spin 1s linear infinite;
+}
+@keyframes genesis__spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .genesis__spinner-ring { animation: none; border-top-color: rgba(0,168,198,0.9); }
+}
+
+/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
+   PWA / iPhone Safe Area Support
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+.pwa-safe-top { padding-top: env(safe-area-inset-top, 0px); }
+.pwa-safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.pwa-safe-all {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+}
+@supports (-webkit-touch-callout: none) {
+  html, body { height: -webkit-fill-available; overscroll-behavior: none; }
+  #root { min-height: -webkit-fill-available; }
+}
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+img, svg { -webkit-touch-callout: none; }
+.scroll-smooth-ios { -webkit-overflow-scrolling: touch; scroll-behavior: smooth; }
+
+/* âââ Mobile keyboard engagement fixes âââââââââââââââââââââââââââââââââ
+   Ensures textareas scroll into view when focused on iOS Safari / PWA.
+   The dvh unit handles viewport shrinking; these rules handle scroll.
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+textarea:focus { scroll-margin-bottom: 16px; }
+
+/* Full-screen incident reports take priority over persistent home actions. */
+body[data-incident-report-open='true'] .app-floating-action,
+body[data-incident-report-open='true'] .app-assistant-action {
+  display: none !important;
+}
+
+/* Prevent iOS from zooming into inputs (font-size must be >= 16px) */
+@supports (-webkit-touch-callout: none) {
+  input, textarea, select { font-size: max(16px, 1em) !important; }
+}
+
+/* dvh fallback for older browsers */
+@supports not (height: 100dvh) {
+  [style*="100dvh"] { height: 100vh !important; height: -webkit-fill-available !important; }
+}
+
+/* ââ Navigation drawer slide-in ââââââââââââââââââââââââââââââââââââââ */
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+/* ââ FROGos pixel checkmark pop (snorkel check-in confirm) âââââââââââ */
+@keyframes frogo-pixel-pop {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
+   DISTRESSED NAUTICAL WOOD â Boat Cards (Today's Schedule)
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+
+.card-wood {
+  /* base: dark walnut / teak gradient */
+  background:
+    /* fine grain striations */
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(255, 255, 255, 0.015) 3px,
+      rgba(255, 255, 255, 0.015) 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 7px,
+      rgba(0, 0, 0, 0.10) 7px,
+      rgba(0, 0, 0, 0.10) 8px
+    ),
+    /* subtle plank seams */
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 58px,
+      rgba(0, 0, 0, 0.06) 58px,
+      rgba(0, 0, 0, 0.06) 60px
+    ),
+    /* core wood tones â dark nautical teak */
+    linear-gradient(
+      175deg,
+      #3b2512 0%,
+      #2c1a0c 25%,
+      #1f1006 50%,
+      #2a180a 75%,
+      #362010 100%
+    );
+  border-color: rgba(180, 140, 90, 0.30) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    inset 0 2px 12px rgba(0, 0, 0, 0.45),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* ââ Text on wood: high readability ââââââââââââââââââââââââââââââââââââ */
+.card-wood .wood-captain {
+  color: #fef3c7; /* warm ivory */
+}
+.card-wood .wood-crew {
+  color: rgba(255, 251, 235, 0.78); /* soft ivory */
+}
+.card-wood .wood-boat-name {
+  color: #d4a853; /* carved gold */
+}
+.card-wood .wood-divider {
+  border-color: rgba(180, 140, 60, 0.25) !important; /* antique brass */
+}
+
+/* light-mode override: keep wood but lighten for tropical readability */
+:root:not(.dark) .card-wood {
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(255, 255, 255, 0.025) 3px,
+      rgba(255, 255, 255, 0.025) 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 7px,
+      rgba(0, 0, 0, 0.06) 7px,
+      rgba(0, 0, 0, 0.06) 8px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 58px,
+      rgba(0, 0, 0, 0.04) 58px,
+      rgba(0, 0, 0, 0.04) 60px
+    ),
+    linear-gradient(
+      175deg,
+      #7a5530 0%,
+      #5e3d1e 25%,
+      #4a2c12 50%,
+      #5a3818 75%,
+      #6e4a28 100%
+    );
+  border-color: rgba(160, 120, 70, 0.35) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    inset 0 2px 10px rgba(0, 0, 0, 0.3),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+:root:not(.dark) .card-wood .wood-captain {
+  color: #fef9ee;
+}
+:root:not(.dark) .card-wood .wood-crew {
+  color: rgba(255, 252, 242, 0.85);
+}
+:root:not(.dark) .card-wood .wood-boat-name {
+  color: #c9952e;
+}
+:root:not(.dark) .card-wood .wood-divider {
+  border-color: rgba(170, 130, 50, 0.3) !important;
+}
+
+/* âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
+   MANIFEST PARTY FIELDS â paper white, black lettering
+   Declared last so these win over every earlier override. `appearance: none`
+   plus an explicit background stops iOS/Safari from painting its native
+   (Dark Mode) form chrome over the field, which is what left these boxes
+   looking solid black on a phone even though the page itself is light.
+   âââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ */
+
+.manifest-name-input,
+.manifest-name-input:hover,
+.manifest-name-input:focus,
+.manifest-name-input:focus-visible,
+.manifest-name-input:active {
+  background-color: #fffdf9 !important;
+  background-image: none !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  opacity: 1 !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+.manifest-name-input::placeholder {
+  color: #6b6b6b !important;
+  -webkit-text-fill-color: #6b6b6b !important;
+  opacity: 1 !important;
+}
+
+.manifest-name-input:focus,
+.manifest-name-input:focus-visible {
+  outline: none !important;
+  border-color: #b58a3c !important;
+  box-shadow: 0 0 0 3px rgba(181, 138, 60, 0.35) !important;
+}
+
+.manifest-name-input::selection {
+  background: rgba(181, 138, 60, 0.4) !important;
+  color: #000000 !important;
+}
+
+/* Companion fields in the same party row: passenger count and booking boat. */
+.manifest-field,
+.manifest-field:hover,
+.manifest-field:focus,
+.manifest-field:focus-visible {
+  background-color: #fffdf9 !important;
+  background-image: none !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+.manifest-field::placeholder {
+  color: #6b6b6b !important;
+  -webkit-text-fill-color: #6b6b6b !important;
+}
+
+.manifest-field:focus,
+.manifest-field:focus-visible {
+  border-color: #b58a3c !important;
+  box-shadow: 0 0 0 3px rgba(181, 138, 60, 0.35) !important;
+}
+
+/* Native number spinners would otherwise paint dark grey on the white box. */
+.manifest-field[type='number']::-webkit-outer-spin-button,
+.manifest-field[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  margin: 0 !important;
+}
+.manifest-field[type='number'] {
+  -moz-appearance: textfield !important;
+}
+
+/* Party tab fields and native item choices stay paper-white with black text on dark-mode iPads. */
+.manifest-party-tab { color-scheme: light; }
+.manifest-party-tab form label { color: #000000; font-size: 14px; }
+.manifest-party-tab input,
+.manifest-party-tab select,
+.manifest-party-tab option,
+.manifest-party-tab optgroup {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  color-scheme: light;
+}
+.manifest-party-tab input,
+.manifest-party-tab select {
+  min-height: 44px;
+  font-size: 16px !important;
+  border-color: #6B6258 !important;
+}
+.manifest-party-tab select option:checked {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+.manifest-party-tab input::placeholder {
+  color: #5F594F !important;
+  -webkit-text-fill-color: #5F594F !important;
+  opacity: 1;
+}
+.manifest-party-tab input:focus-visible,
+.manifest-party-tab select:focus-visible {
+  outline: 2px solid #6B4C15;
+  outline-offset: 2px;
+}
+.manifest-party-tab input::selection {
+  background-color: #D9C18B;
+  color: #111111;
+}
+
+/* Manifest and guest-tab controls stay paper white on iOS, Android, desktop, and OS dark mode. */
+.manifest-button-theme { color-scheme: light !important; }
+.manifest-button-theme button:not(.manifest-party-status-tile),
+.manifest-button-theme [role='button'],
+.manifest-button-theme [role='menuitem'],
+.manifest-button-theme [role='option'],
+.manifest-button-theme [role='combobox'],
+
+.manifest-button-theme input[type='button'],
+.manifest-button-theme input[type='submit'],
+.manifest-button-theme input[type='reset'],
+.manifest-button-theme select {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  color-scheme: light !important;
+  opacity: 1 !important;
+}
+.manifest-button-theme button:not(.manifest-party-status-tile):hover,
+.manifest-button-theme button:not(.manifest-party-status-tile):active,
+.manifest-button-theme button:not(.manifest-party-status-tile):focus,
+.manifest-button-theme button:not(.manifest-party-status-tile):focus-visible,
+.manifest-button-theme button:not(.manifest-party-status-tile):disabled,
+.manifest-button-theme button:not(.manifest-party-status-tile)[aria-pressed='true'],
+.manifest-button-theme button:not(.manifest-party-status-tile)[data-state='on'],
+.manifest-button-theme button:not(.manifest-party-status-tile)[data-state='checked'],
+.manifest-button-theme [role='button']:hover,
+.manifest-button-theme [role='button']:active,
+.manifest-button-theme [role='button']:focus,
+.manifest-button-theme [role='button']:focus-visible,
+.manifest-button-theme [role='button']:disabled,
+.manifest-button-theme [role='button'][aria-pressed='true'],
+.manifest-button-theme [role='menuitem']:hover,
+.manifest-button-theme [role='menuitem']:focus,
+.manifest-button-theme [role='option'][aria-selected='true'],
+.manifest-button-theme [role='combobox'][data-state='open'],
+.manifest-button-theme select:hover,
+.manifest-button-theme select:focus,
+.manifest-button-theme select:active,
+.manifest-button-theme select:disabled {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  opacity: 1 !important;
+}
+.manifest-button-theme select option,
+.manifest-button-theme select optgroup {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  color-scheme: light !important;
+}
+.manifest-button-theme .manifest-party-status-tile,
+.manifest-button-theme .manifest-party-status-tile * {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+
+/* Finish Check-In is intentionally stronger than the paper-white manifest theme. */
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button,
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:hover,
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:active,
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:focus,
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:focus-visible,
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:disabled {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background: #CCFF00 !important;
+  background-color: #CCFF00 !important;
+  background-image: none !important;
+  border: 3px solid #000000 !important;
+  border-color: #000000 !important;
+  border-radius: 0.75rem !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  min-height: 64px !important;
+  opacity: 1 !important;
+  padding: 16px 20px !important;
+  box-shadow: 0 3px 0 #000000 !important;
+  text-shadow: none !important;
+}
+
+.manifest-button-theme button:not(.manifest-party-status-tile).manifest-finish-button:disabled {
+  cursor: not-allowed !important;
+  opacity: 0.55 !important;
+}
+
+.manifest-finish-save-button:not(:disabled) { animation: manifest-save-glow 2.2s ease-in-out infinite; }
+.manifest-finish-save-button:disabled { animation: none; }
+@keyframes manifest-save-glow {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(150, 190, 0, 0)); }
+  50% { filter: drop-shadow(0 0 9px rgba(150, 190, 0, 0.6)); }
+}
+@media (prefers-reduced-motion: reduce) { .manifest-finish-save-button:not(:disabled) { animation: none; } }
+
+.manifest-button-theme .manifest-checkin-complete {
+  background: #DCFCE7 !important;
+  border: 3px solid #16A34A !important;
+  border-radius: 0.75rem !important;
+  color: #166534 !important;
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  min-height: 64px !important;
+  padding: 16px 20px !important;
+  text-align: center !important;
+}
+.manifest-button-theme .manifest-checkin-complete,
+.manifest-button-theme .manifest-checkin-complete * {
+  color: #166534 !important;
+  -webkit-text-fill-color: #166534 !important;
+}
+
+
+/* Ã¢ÂÂÃ¢ÂÂ Fleet Maintenance paper-white surface Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂÃ¢ÂÂ
+   Scoped only to Fleet Maintenance screens (the .fleet-paper wrapper each of
+   its full-screen surfaces carries). Guarantees the FROGos light palette no
+   matter what the device theme is: paper-white pages and cards, very light
+   gray secondary panels, dark readable text, light gray borders, gold accents.
+   Nothing outside Fleet Maintenance is affected. */
+.fleet-paper {
+  background-color: #FFFFFF !important;
+  color: #17212B !important;
+  color-scheme: light !important;
+}
+
+/* Secondary panels and inputs sit on the very light gray. */
+.fleet-paper .bg-gray-50,
+.fleet-paper .bg-gray-100,
+.fleet-paper .bg-gray-200 {
+  background-color: #F7F8FA !important;
+}
+
+/* Native controls must never paint themselves dark on a tablet in Dark Mode. */
+.fleet-paper button,
+.fleet-paper a,
+.fleet-paper input,
+.fleet-paper select,
+.fleet-paper textarea,
+.fleet-paper label {
+  color-scheme: light !important;
+}
+.fleet-paper input,
+.fleet-paper select,
+.fleet-paper textarea {
+  background-color: #FFFFFF;
+  color: #17212B;
+  border-color: #E2E6EA;
+  -webkit-text-fill-color: #17212B;
+}
+.fleet-paper input::placeholder,
+.fleet-paper textarea::placeholder {
+  color: #52606D;
+  -webkit-text-fill-color: #52606D;
+  opacity: 1;
+}
+.fleet-paper select option,
+.fleet-paper optgroup {
+  background-color: #FFFFFF;
+  color: #17212B;
+}
+
+/* Any leftover dark-filled surface inside Fleet Maintenance becomes white paper
+   with dark text, so an un-updated card can never show as a black box. */
+.fleet-paper [class*="bg-gray-800"],
+.fleet-paper [class*="bg-gray-900"],
+.fleet-paper [class*="bg-zinc-8"],
+.fleet-paper [class*="bg-zinc-9"],
+.fleet-paper [class*="bg-neutral-8"],
+.fleet-paper [class*="bg-neutral-9"],
+.fleet-paper [class*="bg-slate-8"],
+.fleet-paper [class*="bg-slate-9"] {
+  background-color: #FFFFFF !important;
+  color: #17212B !important;
+}
+
+/* Light lettering on those light surfaces would be invisible. */
+.fleet-paper .text-white,
+.fleet-paper [class^="text-white/"],
+.fleet-paper [class*=" text-white/"],
+.fleet-paper [class*="text-gray-100"],
+.fleet-paper [class*="text-gray-200"],
+.fleet-paper [class*="text-slate-100"],
+.fleet-paper [class*="text-slate-200"] {
+  color: #17212B !important;
+  -webkit-text-fill-color: #17212B !important;
+}
+
+/* Photo viewers keep their deliberate dark stage: white controls stay white. */
+.fleet-paper .fleet-photo-stage,
+.fleet-paper .fleet-photo-stage * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}

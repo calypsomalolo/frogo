@@ -1,0 +1,162 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "e1fc1bca-f7bf-44f2-b982-e89b8a403bb2",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO — BEFORE DOCUMENT SCANNER"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "439359b9-6455-490e-a986-be5818c2e4ac",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Protected production checkpoint",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "58575248-5cb8-486b-af3b-34b078faccac",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Scope: existing Compliance Library PDF selection, direct multipart upload, Taskade Media storage, permanent media reference, record creation, preview, and refresh behavior are protected production components.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5cf2c267-0260-4fda-8a9e-2fdabb0b807c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pre-scanner source baseline: Upload Sheet 4e2586529c6b0d46c133b4f811267e6e08f6c8010f4ad19351a86e2cc682af07; Compliance Library a082c9ba11a299f6ad71ab924635b685d6402577946514d99664efecd6b2bb41; cloud record path 087d4bd079ee9f40f3fc971f1823e59dbd38141d220966cb9d0064b0cfd7e7e5; PDF viewer db278bdd929b8b5adb4f301cf916563db5cef4ea3be207fea84da4681865f6ec; scan PDF helper e78f1b08da842099614e964df186a3a4b12e147fa4f177cd17f87355e08c8560.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c633dd46-3cb6-4166-ae3b-f11067efb3da",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Rollback rule: if scanner work damages the existing PDF upload, return to this checkpoint immediately. Scanner pages must remain in temporary memory only and hand off one application/pdf File to the established uploader.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b4cde190-d857-42f9-bdd8-4f5e9b681235",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Scanner implementation stopped before app-code changes. The protected PDF chooser keeps its selected File state private, so adding the requested Scan Document button or receiving a generated File requires editing the locked component. No upload path, Media configuration, or library record path was changed.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🛠️"
+    }
+  }
+}

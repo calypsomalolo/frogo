@@ -1,0 +1,415 @@
+{
+  "version": "2",
+  "flowTitle": "Captain Log Engine Maintenance Sync",
+  "trigger": {
+    "valid": false,
+    "displayName": "When a daily captain log is saved",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.added",
+      "input": {
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "2e5UoXGq1epAiPJp"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "5499ccba-a156-45c4-92f1-cc0b6c3cee57",
+      "valid": false,
+      "displayName": "Record daily engine snapshot",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@item": {
+              "data": {
+                "value": "Daily captain's engine-room snapshot"
+              },
+              "rank": "0",
+              "fieldId": "@item"
+            },
+            "@boat1": {
+              "data": {
+                "value": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@vessl\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@boat1"
+            },
+            "@equip": {
+              "data": {
+                "value": "Main Engines and Generator"
+              },
+              "rank": "2",
+              "fieldId": "@equip"
+            },
+            "@hours": {
+              "data": {
+                "value": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@pengh\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@hours"
+            },
+            "@prior": {
+              "data": {
+                "value": "medium"
+              },
+              "rank": "4",
+              "fieldId": "@prior"
+            },
+            "@docs01": {
+              "data": {
+                "value": "{{ trigger[\"projectLink\"] }}"
+              },
+              "rank": "5",
+              "fieldId": "@docs01"
+            },
+            "@notes1": {
+              "data": {
+                "value": "Log date: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@lgdat\"] }} | Port hours: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@pengh\"] }} | Starboard hours: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sengh\"] }} | Oil PSI: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@oipsi\"] }} / {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sboip\"] }} | Temp: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@temp\"] }} / {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbtmp\"] }} | RPM: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@rpm\"] }} / {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbrpm\"] }} | VDC: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@vdc\"] }} / {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbdvc\"] }}"
+              },
+              "rank": "6",
+              "fieldId": "@notes1"
+            },
+            "@status": {
+              "data": {
+                "value": "complete"
+              },
+              "rank": "7",
+              "fieldId": "@status"
+            },
+            "@history": {
+              "data": {
+                "value": "Engine oil: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@enoil\"] }}; Port coolant: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@coolt\"] }}; Port gear oil: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gotmp\"] }}; Port rudder: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@ruddr\"] }}; Port dripless: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@drpls\"] }}; Port mounts: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@engmt\"] }}; Starboard oil: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sboil\"] }}; Starboard coolant: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbcool\"] }}; Starboard gear oil: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbgeo\"] }}; Starboard rudder: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbrud\"] }}; Starboard dripless: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbdrp\"] }}; Starboard mounts: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbenm\"] }}; Generator: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gen\"] }}, oil {{ trigger[\"2e5UoXGq1epAiPJp/fields/@genoi\"] }}, coolant {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gencl\"] }}, PSI {{ trigger[\"2e5UoXGq1epAiPJp/fields/@genps\"] }}, output {{ trigger[\"2e5UoXGq1epAiPJp/fields/@genop\"] }}. Generator 2: oil {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2oi\"] }}, coolant {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2cl\"] }}, PSI {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2ps\"] }}, output {{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2op\"] }}. Maintenance needed: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@mtnce\"] }}. Notes: {{ trigger[\"2e5UoXGq1epAiPJp/fields/@notes\"] }}"
+              },
+              "rank": "8",
+              "fieldId": "@history"
+            },
+            "@approved": {
+              "data": {
+                "value": "approved"
+              },
+              "rank": "9",
+              "fieldId": "@approved"
+            }
+          },
+          "content": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@vessl\"] }} engine snapshot - {{ trigger[\"2e5UoXGq1epAiPJp/fields/@lgdat\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "474wkz2BmbpiHfbW"
+          }
+        }
+      }
+    },
+    {
+      "name": "5d940c40-c2ef-4109-82ed-d43bd621ccab",
+      "valid": true,
+      "displayName": "Only import logs with maintenance details",
+      "type": "FILTER",
+      "settings": {
+        "input": {
+          "type": "or",
+          "value": [
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "af3ea974-f0e5-4d3c-bb4c-246dcfe9abba",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@mtnce\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "d88f1336-f849-403c-a7b3-0cbf036404a3",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@notes\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "3ca51279-a1f5-4f90-9907-1ae44f8734f5",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@enoil\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "eb7fbe1a-d675-44a2-b4d6-0f0b36c5caff",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@coolt\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "80850e97-bfdb-4fe8-9acf-1033d0c43d40",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gotmp\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "e6101818-f212-49df-be30-f941ada35285",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@ruddr\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "54067a0d-b1f6-42a5-93ab-3fb904d370b6",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@drpls\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "2b364a14-e551-459e-bfbd-8916dc22be62",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@engmt\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "b58c9e6f-92c2-45d1-b797-43721875493d",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sboil\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "1ef3e747-4a26-461a-b2a0-6ddbc6baba36",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbcool\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "ec66bbbe-528f-4ff8-9e6b-ab461fc11e59",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbgeo\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "6c2893f2-93da-4968-9ebc-0ad63e6a29f4",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbrud\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "9d4e10b3-e4f8-4838-bc8a-f40add31b117",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbdrp\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "5d991d9a-ac6b-4f3a-a6ce-2ec722d2e117",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sbenm\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "03ee281c-f35f-4aea-852b-0a9929be368f",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gen\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "ab24c2a0-1465-4add-90e4-1657ed4270df",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@genoi\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "d5ae1030-7eed-4069-a171-9f1c748f479d",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gencl\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "eaa1cc80-4365-4cfa-a43e-f0746da7faaf",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@genps\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "ef55fe71-ece6-427e-9054-25d1b1718aa0",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@genop\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "0c8172d7-439b-47af-ba3a-73d1d15d869f",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2oi\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "558cb00d-5b62-4dd8-97c2-bc76f755fa04",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2cl\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "81fa513d-44e7-4ba5-bb35-cfbbbfe1a873",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2ps\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "faa46adf-cf53-404e-a5a6-b0f788ae4f89",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@gn2op\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "245cd6a2-c3bf-4d02-aa0c-4dccfabf62f7",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@pengh\"] }}",
+                  "comparator": ""
+                }
+              ]
+            },
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_is_not_empty",
+                  "id": "7b7f1dd7-c540-4cee-8102-048d32f37233",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sengh\"] }}",
+                  "comparator": ""
+                }
+              ]
+            }
+          ]
+        },
+        "inputUiInfo": {}
+      }
+    }
+  ],
+  "variables": {
+    "2e5UoXGq1epAiPJp": {
+      "id": "2e5UoXGq1epAiPJp",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "474wkz2BmbpiHfbW": {
+      "id": "474wkz2BmbpiHfbW",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

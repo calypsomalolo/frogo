@@ -1,0 +1,261 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c1a1c8c0-0001-4a11-8b11-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Safety-Finalization-Reuse-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0002-4a11-8b11-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Checkpoint source hashes (SHA-256) captured 2026-12-04, before Safety/Drill finalization reuse.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0003-4a11-8b11-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "components/SafetyDrillsLog.tsx = e3848b8e7015bc065765e8f8ba952a9a15101be2d4f0ddf01fab0ac85535b33c",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0004-4a11-8b11-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "components/QuarterlyDrillsLog.tsx = 1babbf38f7377f526ddc4bd650c44b694b76a0b1a0a06b3898c49aa0d922e131",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0005-4a11-8b11-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "lib/safetyDrillsDB.ts = 9e7f5f964c8b2b3b6c4ace25e02a7f7b933150b6366cebfa9f3fd9e8e60ab92c",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0006-4a11-8b11-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "lib/quarterlyDrillsDB.ts = 384b89c65ca2db1c4aa2749b9e7e5627551bd38645fffcc5d7c0efda562dfcf4",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0007-4a11-8b11-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "lib/logLibraryCloud.ts = 9623a9f76b009d6f0a38e654d813149abe0d0f7bc24f7ff5146e9f345d834414",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0008-4a11-8b11-000000000008",
+            "text": {
+              "ops": [
+                {
+                  "insert": "lib/complianceFinalization.ts = f877367d22cd9c80de34b6eaba38c16ae3653e89f7a491dd58db28ff3a817660",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0009-4a11-8b11-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Intent: reuse Incident Report persist-then-document finalization; make PDF archival optional, never a gate to Final.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1a1c8c0-0010-4a11-8b11-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Protections: no production/recovered/finalized records altered; Incident behavior unchanged.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📐"
+    }
+  }
+}

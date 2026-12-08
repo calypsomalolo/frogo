@@ -1,0 +1,5 @@
+   const docCounts = useDocStore(s => ({
+     commission: s.docs.filter(d => d.category === 'commission').length,
+     'boat-log': s.docs.filter(d => d.category === 'boat-log').length,
+     maintenance: s.docs.filter(d => d.category === 'maintenance').length,
+   }));

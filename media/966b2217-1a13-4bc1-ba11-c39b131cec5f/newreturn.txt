@@ -1,0 +1,27 @@
+  const homeCounts = { fixing: metrics.open, due: metrics.due + metrics.overdue };
+  return <>
+    <MaintenanceHomeScreen
+      vessel={vessel}
+      onSelectVessel={chooseVessel}
+      onAction={runHomeAction}
+      onBack={onBack}
+      onOpenAdmin={() => setShowMoreTools(true)}
+      loading={loading}
+      counts={loading || error ? null : homeCounts}
+    />
+    {showMoreTools && <MaintenanceMoreSheet
+      onClose={() => setShowMoreTools(false)}
+      options={[
+        { id: 'status', label: 'Fleet Status Dashboard', detail: 'See every work order on one screen.', icon: 'status', onSelect: () => { setShowMoreTools(false); setActiveTile({}); } },
+        { id: 'open', label: 'Open Work Orders', detail: 'Every repair still open.', icon: 'status', onSelect: () => { setShowMoreTools(false); setShowOpenWorkOrders(true); } },
+        { id: 'completed', label: 'Completed Work History', detail: 'Everything finished, newest first.', icon: 'briefing', onSelect: () => { setShowMoreTools(false); setShowCompletedHistory(true); } },
+        { id: 'briefing', label: 'Maintenance Briefing', detail: 'This week at a glance.', icon: 'briefing', onSelect: () => { setShowMoreTools(false); setShowBriefing(true); } },
+        { id: 'calendar', label: 'Service Calendar', detail: 'Everything scheduled by date.', icon: 'calendar', onSelect: () => { setShowMoreTools(false); setCalendarInitialView(undefined); setCalendarInitialItem(undefined); setShowCalendar(true); } },
+        { id: 'library', label: 'Equipment Library', detail: 'Equipment, specs and manuals.', icon: 'library', onSelect: () => { setShowMoreTools(false); setLibraryVessel(vessel); setShowEquipmentLibrary(true); } },
+        { id: 'map', label: 'Vessel Map', detail: 'Equipment plotted on the boat.', icon: 'map', onSelect: () => { setShowMoreTools(false); setInitialMapLayer(undefined); setShowVesselMap(true); } },
+        { id: 'settings', label: 'Service Settings', detail: 'Service intervals and reminders.', icon: 'settings', onSelect: () => { setShowMoreTools(false); setDetailVessel(vessel); setDetailSystem('Equipment Details'); } },
+      ]}
+    />}
+    {showWorkOrder && <WorkOrder form={form} setForm={setForm} saving={saving} error={error} photos={photos} addPhotos={(files) => void addPhotos(files)} removePhoto={removePhoto} retryPhoto={(key) => void retryPhoto(key)} captureMode={captureMode} close={() => { setShowWorkOrder(false); setCaptureMode(false); setError(''); }} save={() => void saveWorkOrder()} />}
+  </>;
+}

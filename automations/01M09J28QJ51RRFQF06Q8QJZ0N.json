@@ -1,0 +1,271 @@
+{
+  "version": "2",
+  "flowTitle": "Compliance Library PDF Intake",
+  "trigger": {
+    "type": "FORM",
+    "displayName": "Receive Compliance PDF",
+    "settings": {
+      "description": "",
+      "inputs": [
+        {
+          "id": "file",
+          "title": "Compliance PDF",
+          "description": "Original PDF to store in the Compliance Library.",
+          "type": "file"
+        },
+        {
+          "id": "title",
+          "title": "Document name",
+          "description": "Name of the compliance document.",
+          "type": "short_text"
+        },
+        {
+          "id": "vessel",
+          "title": "Vessel",
+          "description": "Vessel this document belongs to.",
+          "type": "static_dropdown",
+          "options": [
+            {
+              "id": "calypso",
+              "type": "text",
+              "value": "calypso"
+            },
+            {
+              "id": "malolo",
+              "type": "text",
+              "value": "malolo"
+            },
+            {
+              "id": "quicksilver",
+              "type": "text",
+              "value": "quicksilver"
+            }
+          ]
+        },
+        {
+          "id": "category",
+          "title": "Category",
+          "description": "Compliance category.",
+          "type": "short_text"
+        },
+        {
+          "id": "issuingAuthority",
+          "title": "Issuing authority",
+          "description": "Issuing authority, if known.",
+          "type": "short_text"
+        },
+        {
+          "id": "issueDate",
+          "title": "Issue date",
+          "description": "Issue date, if known.",
+          "type": "short_text",
+          "format": {
+            "type": "date-time"
+          }
+        },
+        {
+          "id": "expirationDate",
+          "title": "Expiration date",
+          "description": "Expiration date, if known.",
+          "type": "short_text",
+          "format": {
+            "type": "date-time"
+          }
+        },
+        {
+          "id": "notes",
+          "title": "Notes",
+          "description": "Optional notes.",
+          "type": "long_text"
+        },
+        {
+          "id": "fileName",
+          "title": "Input for fileName",
+          "description": "",
+          "type": "short_text"
+        },
+        {
+          "id": "fileSize",
+          "title": "Input for fileSize",
+          "description": "",
+          "type": "number"
+        },
+        {
+          "id": "recordId",
+          "title": "Input for recordId",
+          "description": "",
+          "type": "short_text"
+        },
+        {
+          "id": "uploadedBy",
+          "title": "Input for uploadedBy",
+          "description": "",
+          "type": "short_text"
+        },
+        {
+          "id": "uploadedAt",
+          "title": "Input for uploadedAt",
+          "description": "",
+          "type": "short_text"
+        }
+      ],
+      "isEndPageEnabled": false
+    }
+  },
+  "actions": [
+    {
+      "name": "f3dfaff6-72db-4902-8000-77066947d5b0",
+      "valid": false,
+      "displayName": "File Compliance Document",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@cauth": {
+              "data": {
+                "value": "{{ trigger[\"issuingAuthority\"] }}"
+              },
+              "rank": "9",
+              "fieldId": "@cauth"
+            },
+            "@ccatg": {
+              "data": {
+                "value": "{{ trigger[\"category\"] }}"
+              },
+              "rank": "12",
+              "fieldId": "@ccatg"
+            },
+            "@cexpd": {
+              "data": {
+                "value": "{{ trigger[\"expirationDate\"] }}"
+              },
+              "rank": "8",
+              "fieldId": "@cexpd"
+            },
+            "@cflag": {
+              "data": {
+                "value": "true"
+              },
+              "rank": "11",
+              "fieldId": "@cflag"
+            },
+            "@cfnme": {
+              "data": {
+                "value": "{{ trigger[\"fileName\"] }}"
+              },
+              "rank": "5",
+              "fieldId": "@cfnme"
+            },
+            "@cfurl": {
+              "data": {
+                "value": "{{ trigger[\"file\"] }}"
+              },
+              "rank": "10",
+              "fieldId": "@cfurl"
+            },
+            "@cissd": {
+              "data": {
+                "value": "{{ trigger[\"issueDate\"] }}"
+              },
+              "rank": "16",
+              "fieldId": "@cissd"
+            },
+            "@csrcx": {
+              "data": {
+                "value": "pdf"
+              },
+              "rank": "13",
+              "fieldId": "@csrcx"
+            },
+            "@rcreb": {
+              "data": {
+                "value": "{{ trigger[\"uploadedBy\"] }}"
+              },
+              "rank": "15",
+              "fieldId": "@rcreb"
+            },
+            "@rdate": {
+              "data": {
+                "value": "{{ trigger[\"uploadedAt\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@rdate"
+            },
+            "@redtb": {
+              "data": {
+                "value": "{{ trigger[\"uploadedBy\"] }}"
+              },
+              "rank": "17",
+              "fieldId": "@redtb"
+            },
+            "@redtd": {
+              "data": {
+                "value": "{{ trigger[\"uploadedAt\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@redtd"
+            },
+            "@rvers": {
+              "data": {
+                "value": "1"
+              },
+              "rank": "4",
+              "fieldId": "@rvers"
+            },
+            "@rvess": {
+              "data": {
+                "value": "{{ trigger[\"vessel\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@rvess"
+            },
+            "@cfsize": {
+              "data": {
+                "value": "{{ trigger[\"fileSize\"] }}"
+              },
+              "rank": "6",
+              "fieldId": "@cfsize"
+            },
+            "@cuplat": {
+              "data": {
+                "value": "{{ trigger[\"uploadedAt\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@cuplat"
+            },
+            "@cuplby": {
+              "data": {
+                "value": "{{ trigger[\"uploadedBy\"] }}"
+              },
+              "rank": "7",
+              "fieldId": "@cuplby"
+            },
+            "@rrecid": {
+              "data": {
+                "value": "{{ trigger[\"recordId\"] }}"
+              },
+              "rank": "14",
+              "fieldId": "@rrecid"
+            }
+          },
+          "content": "{{ trigger[\"title\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "TjPzMUKZ83vUSiVf"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "TjPzMUKZ83vUSiVf": {
+      "id": "TjPzMUKZ83vUSiVf",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

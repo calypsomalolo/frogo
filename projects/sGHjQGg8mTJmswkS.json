@@ -1,0 +1,1636 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "cb8597c1-3606-4ccd-bd28-2cfb8a43531f",
+        "text": {
+          "ops": [
+            {
+              "insert": "Fleet Maintenance Knowledge Base"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c005e2eb-2471-4049-baec-27334cf82dde",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Engine & Drive Systems",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fdb22d4e-bcbb-4532-a8d4-8bffb06fe4ba",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Check engine oil level — top off with CAT DEO-ULS 15W-40 if below MIN mark",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "engine"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "20ee2fd1-4619-4cc6-97cf-eb422f1f3e62",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Inspect belts and hoses for cracks, wear, or loose connections",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "engine"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "high"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b26a58e3-0e33-4a80-8cb7-edb7ae879a2b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Check coolant level in header tank — maintain between MIN and MAX",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "cooling"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9678ad00-fac5-48f5-8353-42dc0396ae84",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Visually inspect raw water strainer — clear of debris before departure",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "cooling"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4b739dc2-ba0a-4aae-ab00-f9ad79e676e5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Check bilge for water and oil accumulation — pump if needed, investigate oil sources",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "bilge"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "44a2dc08-ef82-444a-8d77-72b7da369326",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Engine oil change — Caterpillar C32 & C18 require CAT DEO-ULS 15W-40, change every 250 hours",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "engine"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "quarterly"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@notes": "250-hour interval; use only CAT-approved DEO-ULS oil; replace filter at each change"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c6f740a8-8939-44aa-82aa-e46a4d34a6a7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fuel filter replacement — primary and secondary diesel filters on each engine",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "fuel"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "monthly"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@notes": "Check water separator bowl daily; replace filter if water or debris found"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "55ea9567-e230-4776-9764-c5953d05e886",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Impeller inspection/replacement — raw water pump impeller for cooling system",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "cooling"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "biannual"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@notes": "Replace every 500 hours or at signs of wear; always carry spare impellers aboard"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a2bac6d3-4bf6-4394-87a3-4111132b3a15",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Electrical & Navigation Systems",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9fe1bccc-3bc4-4e96-8e77-514604e9fa63",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Check all nav lights — running lights, anchor light, and steaming light operational",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "electrical"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "40b944bf-2ce7-42c3-bab5-07d109dcb285",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Confirm VHF radio operational on Channel 16 — test before departure",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "nav"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8e10eaca-5904-4c0b-a0f7-beb8846a1dd7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GPS chartplotter check — verify position accuracy and chart updates",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "nav"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "high"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2ff3428c-63d8-4311-a413-b646e0a58e51",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Battery bank inspection — check terminals for corrosion, test voltage (12.6V+ fully charged)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "electrical"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "weekly"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@notes": "Start batteries should read 12.6V+; house bank 12.4V+ at rest"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1674f881-ec91-4971-ad26-86c050679156",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Safety Equipment",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "733d4e1e-dac9-463b-9f8d-2d1d9a7bfe00",
+            "text": {
+              "ops": [
+                {
+                  "insert": "EPIRB battery and registration — replace battery per manufacturer date (typically 5 years); re-register with NOAA if vessel info changes",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "safety"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "annual"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3409a714-0875-4359-bd10-caf9cdd3b500",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fire extinguisher inspection — check pressure gauge in green, pin intact, no corrosion",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "safety"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "monthly"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@notes": "Annual professional inspection required by USCG; engine room fixed system must be hydro-tested every 5 years"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5e9a176f-2357-427d-8594-08869217ec67",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Life jacket count and condition check — verify all PFDs accessible, undamaged, and properly stowed",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "safety"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "daily"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "critical"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ce8b9fa3-8608-4a63-9b93-908046211f63",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bilge pump automatic float switch test — trigger manually, confirm pump activates",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@vssl1": {
+                "type": "Select",
+                "optionId": "all"
+              },
+              "@sys01": {
+                "type": "Select",
+                "optionId": "bilge"
+              },
+              "@int01": {
+                "type": "Select",
+                "optionId": "weekly"
+              },
+              "@pri01": {
+                "type": "Select",
+                "optionId": "high"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z"
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV"
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk"
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs"
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z"
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV"
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk"
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs"
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z"
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV"
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk"
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs"
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z"
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV"
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk"
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs"
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@vssl1": {
+            "id": "/attributes/@vssl1",
+            "fieldPath": "/attributes/@vssl1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@sys01": {
+            "id": "/attributes/@sys01",
+            "fieldPath": "/attributes/@sys01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@int01": {
+            "id": "/attributes/@int01",
+            "fieldPath": "/attributes/@int01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@pri01": {
+            "id": "/attributes/@pri01",
+            "fieldPath": "/attributes/@pri01",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@notes": {
+            "id": "/attributes/@notes",
+            "fieldPath": "/attributes/@notes",
+            "rank": "zw",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@vssl1": {
+        "type": "Select",
+        "displayName": "Vessel",
+        "options": {
+          "calypso": {
+            "id": "calypso",
+            "name": "Calypso",
+            "color": "#0ea5e9",
+            "rank": "0"
+          },
+          "quicksilver": {
+            "id": "quicksilver",
+            "name": "Quicksilver",
+            "color": "#8b5cf6",
+            "rank": "1"
+          },
+          "malolo": {
+            "id": "malolo",
+            "name": "Malolo",
+            "color": "#f59e0b",
+            "rank": "2"
+          },
+          "all": {
+            "id": "all",
+            "name": "All Vessels",
+            "color": "#6b7280",
+            "rank": "3"
+          }
+        }
+      },
+      "@sys01": {
+        "type": "Select",
+        "displayName": "System",
+        "options": {
+          "engine": {
+            "id": "engine",
+            "name": "Engine",
+            "color": "#ef4444",
+            "rank": "0"
+          },
+          "electrical": {
+            "id": "electrical",
+            "name": "Electrical",
+            "color": "#f59e0b",
+            "rank": "1"
+          },
+          "fuel": {
+            "id": "fuel",
+            "name": "Fuel",
+            "color": "#f97316",
+            "rank": "2"
+          },
+          "cooling": {
+            "id": "cooling",
+            "name": "Cooling",
+            "color": "#06b6d4",
+            "rank": "3"
+          },
+          "bilge": {
+            "id": "bilge",
+            "name": "Bilge / Pumps",
+            "color": "#3b82f6",
+            "rank": "4"
+          },
+          "safety": {
+            "id": "safety",
+            "name": "Safety Equipment",
+            "color": "#22c55e",
+            "rank": "5"
+          },
+          "hull": {
+            "id": "hull",
+            "name": "Hull & Deck",
+            "color": "#84cc16",
+            "rank": "6"
+          },
+          "nav": {
+            "id": "nav",
+            "name": "Navigation / Electronics",
+            "color": "#a855f7",
+            "rank": "7"
+          },
+          "steering": {
+            "id": "steering",
+            "name": "Steering & Hydraulics",
+            "color": "#ec4899",
+            "rank": "8"
+          },
+          "plumbing": {
+            "id": "plumbing",
+            "name": "Plumbing",
+            "color": "#14b8a6",
+            "rank": "9"
+          }
+        }
+      },
+      "@int01": {
+        "type": "Select",
+        "displayName": "Interval",
+        "options": {
+          "daily": {
+            "id": "daily",
+            "name": "Daily",
+            "color": "#22c55e",
+            "rank": "0"
+          },
+          "weekly": {
+            "id": "weekly",
+            "name": "Weekly",
+            "color": "#84cc16",
+            "rank": "1"
+          },
+          "monthly": {
+            "id": "monthly",
+            "name": "Monthly",
+            "color": "#f59e0b",
+            "rank": "2"
+          },
+          "quarterly": {
+            "id": "quarterly",
+            "name": "Quarterly (90 days)",
+            "color": "#f97316",
+            "rank": "3"
+          },
+          "biannual": {
+            "id": "biannual",
+            "name": "Bi-Annual (180 days)",
+            "color": "#ef4444",
+            "rank": "4"
+          },
+          "annual": {
+            "id": "annual",
+            "name": "Annual",
+            "color": "#dc2626",
+            "rank": "5"
+          },
+          "asneeded": {
+            "id": "asneeded",
+            "name": "As Needed",
+            "color": "#6b7280",
+            "rank": "6"
+          }
+        }
+      },
+      "@pri01": {
+        "type": "Select",
+        "displayName": "Priority",
+        "options": {
+          "critical": {
+            "id": "critical",
+            "name": "Critical",
+            "color": "#ef4444",
+            "rank": "0"
+          },
+          "high": {
+            "id": "high",
+            "name": "High",
+            "color": "#f97316",
+            "rank": "1"
+          },
+          "medium": {
+            "id": "medium",
+            "name": "Medium",
+            "color": "#f59e0b",
+            "rank": "2"
+          },
+          "low": {
+            "id": "low",
+            "name": "Low",
+            "color": "#22c55e",
+            "rank": "3"
+          }
+        }
+      },
+      "@notes": {
+        "type": "string",
+        "displayName": "Notes / Specs"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🛰️"
+    }
+  }
+}

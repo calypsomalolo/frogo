@@ -1,0 +1,104 @@
+{
+  "version": "2",
+  "flowTitle": "Charter Manifest: Read Passenger Document",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "description": "Input for filename"
+          },
+          "documentUrl": {
+            "type": "string",
+            "description": "Input for documentUrl"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "655eee51-589c-409f-89bc-a7fde2cfbf6f",
+      "valid": true,
+      "displayName": "Convert File to Text",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "pdf.convertToText",
+        "input": {
+          "pdfUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+        }
+      }
+    },
+    {
+      "name": "41df0e87-b75d-4a20-b9d1-fd600dfa759e",
+      "valid": true,
+      "displayName": "Extract Passenger Names",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Charter passenger document text:\n{{ 655eee51-589c-409f-89bc-a7fde2cfbf6f[\"content\"] }}",
+          "output": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "required": [
+              "passengersJson",
+              "unreadable"
+            ],
+            "properties": {
+              "unreadable": {
+                "type": "string",
+                "description": "Empty when readable, otherwise the reason"
+              },
+              "passengersJson": {
+                "type": "string",
+                "description": "JSON-encoded array of one passenger object per printed row in source order"
+              }
+            },
+            "additionalProperties": false
+          },
+          "prompt": "Read every page of this private charter passenger document. Return passengersJson as a JSON-encoded array with one object per printed passenger ROW, in source order, including repeated names as separate rows. Each object must have fullName and lastName strings. Copy fullName from the printed name columns, preserving spelling, initials, punctuation, accents, and internal spacing; never reorder or infer missing names from context. lastName is only an optional party-grouping hint: use the printed surname column if it is unambiguous, otherwise return an empty string. Do not collapse two rows because names match. Do not list header, crew, captain, or staff rows. If the document cannot be read at all, return passengersJson as \"[]\" and explain why in unreadable; otherwise return unreadable as an empty string. Do not invent or correct names.",
+          "outputType": "structuredoutput"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "fileUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+            },
+            {
+              "fileName": "{{ trigger[\"body\"][\"filename\"] }}"
+            },
+            {
+              "rawText": "{{ 655eee51-589c-409f-89bc-a7fde2cfbf6f[\"content\"] }}"
+            },
+            {
+              "passengersJson": "{{ 41df0e87-b75d-4a20-b9d1-fd600dfa759e[\"passengersJson\"] }}"
+            },
+            {
+              "unreadable": "{{ 41df0e87-b75d-4a20-b9d1-fd600dfa759e[\"unreadable\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

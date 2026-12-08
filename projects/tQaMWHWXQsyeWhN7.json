@@ -1,0 +1,945 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "e85cbea4-591c-4dab-bdd4-6d0e84f8b008",
+        "text": {
+          "ops": [
+            {
+              "insert": "Crew Profiles"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "adae5722-8666-4f5b-9ae0-80d8f659338f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Profiles are synced from the Calypso Safety Portal app. Each row = one crew member. Manager can delete rows here or via the app.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z"
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV"
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk"
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs"
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw"
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy"
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz"
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV"
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk"
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z"
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV"
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk"
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs"
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw"
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy"
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz"
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV"
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk"
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z"
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV"
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk"
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs"
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw"
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy"
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz"
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV"
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk"
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z"
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV"
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk"
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs"
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw"
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy"
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz"
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV"
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk"
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@role1": {
+            "id": "/attributes/@role1",
+            "fieldPath": "/attributes/@role1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@dob01": {
+            "id": "/attributes/@dob01",
+            "fieldPath": "/attributes/@dob01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@eml01": {
+            "id": "/attributes/@eml01",
+            "fieldPath": "/attributes/@eml01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@phn01": {
+            "id": "/attributes/@phn01",
+            "fieldPath": "/attributes/@phn01",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@join1": {
+            "id": "/attributes/@join1",
+            "fieldPath": "/attributes/@join1",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@pct01": {
+            "id": "/attributes/@pct01",
+            "fieldPath": "/attributes/@pct01",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@hash1": {
+            "id": "/attributes/@hash1",
+            "fieldPath": "/attributes/@hash1",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@plain": {
+            "id": "/attributes/@plain",
+            "fieldPath": "/attributes/@plain",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@blob1": {
+            "id": "/attributes/@blob1",
+            "fieldPath": "/attributes/@blob1",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@stat1": {
+            "id": "/attributes/@stat1",
+            "fieldPath": "/attributes/@stat1",
+            "rank": "zzs",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@pct01": {
+        "type": "number",
+        "displayName": "Training %",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "unit",
+          "config": {
+            "type": "standard",
+            "unit": "percent"
+          }
+        }
+      },
+      "@hash1": {
+        "type": "string",
+        "displayName": "Passcode Hash"
+      },
+      "@eml01": {
+        "type": "string",
+        "displayName": "Email"
+      },
+      "@join1": {
+        "type": "DateTime",
+        "title": "Joined Date"
+      },
+      "@plain": {
+        "type": "string",
+        "displayName": "Plain Passcode"
+      },
+      "@blob1": {
+        "type": "string",
+        "displayName": "Profile Data (JSON)"
+      },
+      "@phn01": {
+        "type": "string",
+        "displayName": "Phone"
+      },
+      "@dob01": {
+        "type": "string",
+        "displayName": "Date of Birth"
+      },
+      "@role1": {
+        "type": "string",
+        "displayName": "Role"
+      },
+      "@stat1": {
+        "type": "Select",
+        "displayName": "Status",
+        "options": {
+          "active": {
+            "id": "active",
+            "name": "Active",
+            "color": "#22c55e",
+            "rank": "0"
+          },
+          "training": {
+            "id": "training",
+            "name": "In Training",
+            "color": "#f59e0b",
+            "rank": "1"
+          },
+          "inactive": {
+            "id": "inactive",
+            "name": "Inactive",
+            "color": "#6b7280",
+            "rank": "2"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📉"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c5f0a1b2-3d4e-4f5a-9b6c-7d8e9f0a1b2c",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-7-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "d5f0a1b2-3d4e-4f5a-9b6c-7d8e9f0a1b2d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 7 pre-change checkpoint - created before any Phase 7 file modification. Platform Version History is the actual restore mechanism; this project records the exact starting file/edit state.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5f0a1b2-3d4e-4f5a-9b6c-7d8e9f0a1b2e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Code state at checkpoint: Phase 6 Information Center is built and rendering (app_logs_review render success 2026-12-02T08:05:31.888Z). Files under src/components/maintenance/info/* and src/lib/informationCenter.ts plus read-only/embedded additions to FleetMaintenanceVesselMap.tsx.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f5f0a1b2-3d4e-4f5a-9b6c-7d8e9f0a1b2f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched by Phase 7 at checkpoint: Fleet Maintenance 474wkz2BmbpiHfbW, Equipment Library ABUK46gfQzedgAEd, Service Settings 8MAtJ98ZXrcXRfUT, Maintenance Calendar QWeedX4hzWEZvuaT, Work Order Photos BowDgvC7wgPTmMxC, Captain's Log TjPzMUKZ83vUSiVf, Vessel Layout YuAJjEuekzNgcNpw.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0a6f1b2c-3d4e-4f5a-9b6c-7d8e9f0a1b2e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Flows unchanged at checkpoint: Work Order Photo Upload 01M1FP27EK0B33R550TFRCH21K, Captain's Log refresh 01M698RXWHXXD7S0932RHW6H8H, Captain's Log maintenance sync 01M0H7PZVDY98RCTA32ZNJVD5F.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a6f1b2c-3d4e-4f5a-9b6c-7d8e9f0a1b2f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "To restore: Version history in the app menu, or revert changes to the files named above. Phase 6 checkpoint reference MUS2jrdXF4vP2783 precedes this.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "⌨️"
+    }
+  }
+}

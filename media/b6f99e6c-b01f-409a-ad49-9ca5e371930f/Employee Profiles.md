@@ -1,0 +1,1177 @@
+# Employee Profiles
+
+- [ ] Homebase Sync Report — 2026-07-13T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Based on the Employee Profiles project data (latest snapshot from 2026-07-12), here is the sync status report:
+
+## Homebase Roster Sync Status Report
+
+**Date:** 2026-07-12
+
+**Data Source:** Employee Profiles Project (latest snapshot)
+
+**Overview**
+
+- **Total profiles in scope:** 6
+  - Named employees: 5 (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+  - Placeholder / pending new hire: 1 (New Hire – Pending)
+
+**Summary by Category**
+
+Category Auto‑Detected Manual Action Needed
+
+**1. Employees needing ‘Homebase Review’** 0 Check all 6 in source system
+
+**2. Incomplete profiles (<60% completion)** 0 Audit all 6 for core fields
+
+**3. Potentially inactive employees** 0 Verify status for all 5 named
+
+**4. New employees to add** 1 Onboard “New Hire – Pending”
+
+**Action Items**
+
+1. ✅ **Status Review** – For all 6 entries, check if the source HR/crew system flags any as “Needs Homebase Review”; mirror that status in Homebase and update the tracker.
+2. ✅ **Profile Completeness Audit** – For each of the 6 profiles, verify identity, contact, role/assignment, compliance, and payroll fields. Flag any missing multiple core fields as **“Incomplete Profile (<60%)”** and update.
+3. ✅ **Inactive Employee Check** – Confirm whether Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, or Stacy Pang are offboarded, contract-ended, or have no expected return. If so, mark as **Inactive** in Homebase and record the end date.
+4. ✅ **New Hire Onboarding** – Collect full details for “New Hire – Pending” (name, contact, role, vessel, start date, pay structure). Create the profile in Homebase, replace the placeholder, and target ≥90% completion.
+
+*Next sync recommended after manual actions are completed.*
+
+- [ ] Homebase Sync Report — 2026-07-12T06:00:00.000-10:00\[Pacific/Honolulu]
+
+**Homebase Roster Sync Status Report**
+
+**Date:** 2026-07-11
+
+**Data Source:** Employee Profiles Project (latest snapshot)
+
+**Overview**
+
+- **Total Profiles in Scope:** 6
+  - Named employees: 5 (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+  - Placeholder / pending new hire: 1 (New Hire – Pending)
+- **Auto‑detected flags:** 0 (no status, completion, or inactivity metadata available in the project data)
+- **All items require manual verification.**
+
+**1. Employees Requiring Homebase Review (Status = "Needs Homebase Review")**
+
+Criteria Count
+
+Auto‑detected 0
+
+Manual check needed 6
+
+**Action:**
+
+- Manager must cross‑reference each employee against the HR/crew system.
+- If any profile is flagged “Needs Homebase Review” in the source, mirror that status in Homebase and update the Employee Profiles tracker.
+
+**2. Incomplete Profiles (<60% Completion)**
+
+Criteria Count
+
+Auto‑flagged 0
+
+Manual audit needed 6
+
+**Action:**
+
+- For each of the 6 profiles, verify core fields: identity, contact, role/assignment, compliance, payroll.
+- Mark any profile missing *multiple* core fields as **“Incomplete Profile (<60%)”** and prioritize data entry.
+
+**3. Potentially Inactive Employees**
+
+Criteria Count
+
+Confirmed inactive 0
+
+Status unknown 5 (all named employees)
+
+**Action:**
+
+- Check current crew rosters and offboarding records for: Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang.
+- For any offboarded or with no expected return: set status to **Inactive** in Homebase and record the end date.
+
+**4. New Employees to Add**
+
+Criteria Count
+
+Candidates identified 1 (New Hire – Pending)
+
+**Action:**
+
+- Collect full onboarding details (legal name, contact, role, vessel, start date, pay structure).
+- Create the profile in Homebase, replace the placeholder with the real name, and target ≥90% completion.
+
+**Summary Counts**
+
+Item Auto‑detected Manual / Pending
+
+Needs Homebase Review 0 Check all 6
+
+Incomplete Profiles (<60%) 0 Audit all 6
+
+Potentially Inactive 0 Verify 5 named
+
+New Employees to Add 1 Onboard “New Hire – Pending”
+
+**Consolidated Action Checklist**
+
+- [ ] **Status Verification:** For all 6 employees, check source system for “Needs Homebase Review” flags and update Homebase accordingly.
+- [ ] **Completeness Audit:** Audit all 6 profiles; flag and update any incomplete ones.
+- [ ] **Inactive Review:** Confirm active/inactive status for the 5 named employees; mark inactive as needed.
+- [ ] **Onboard New Hire:** Gather full details for “New Hire – Pending”, create in Homebase, and replace placeholder with real name.
+
+*Next scheduled sync: Recommend repeating this review after manual updates are applied.*
+
+- [ ] Homebase Sync Report — 2026-07-11T06:00:00.000-10:00\[Pacific/Honolulu]
+
+**Homebase Sync Status Report — July 9, 2026 (Latest Available Snapshot)**
+
+**Source:** Employee Profiles project (6 entries)
+
+**1. Employees Requiring Homebase Review**
+
+- **Auto-detected:** 0
+- **Manual verification needed:** All 6 (5 named + 1 placeholder)
+- **Action:** Manager must check HR/crew system for any status flag “Needs Homebase Review” and mirror it in Homebase.
+
+**2. Incomplete Profiles (<60% Completion)**
+
+- **Auto-flagged:** 0
+- **Manual audit needed:** All 6
+- **Action:** Verify presence of core fields (identity, contact, role/assignment, compliance, payroll) for each profile. Flag any missing multiple core fields as **“Incomplete Profile (<60%)”** and update.
+
+**3. Potentially Inactive Employees**
+
+- **Confirmed inactive:** 0
+- **Status unknown:** 5 named employees (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+- **Action:** Cross-check each against current crew rosters. If offboarded or no expected return, mark as **Inactive** in Homebase and record end date.
+
+**4. New Employees to Add**
+
+- **Candidate identified:** 1 (placeholder **“New Hire – Pending”**)
+- **Action:** Gather full onboarding details (legal name, contact, role, vessel, start date, pay). Create profile in Homebase, replace placeholder, and target ≥90% completion.
+
+**Summary Counts**
+
+Item Auto-detected Manual / Pending
+
+Needs Homebase Review 0 Check all 6
+
+Incomplete Profiles (<60%) 0 Audit all 6
+
+Potentially Inactive 0 Verify 5 named
+
+New Employees to Add 1 Onboard “New Hire – Pending”
+
+**Consolidated Action Checklist**
+
+- [ ] Verify “Needs Homebase Review”/active status for all 6 in source system; update Homebase accordingly.
+- [ ] Audit profile completeness for all 6; flag any as **Incomplete Profile (<60%)** and update missing data.
+- [ ] Confirm active/inactive status for Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive and capture end dates as needed.
+- [ ] Collect full onboarding details for **New Hire – Pending**, create in Homebase, and replace placeholder with real name.
+
+*Report generated based on data through July 9, 2026. Next sync recommended.*
+
+- [ ] Homebase Sync Report — 2026-07-10T06:00:00.000-10:00\[Pacific/Honolulu]
+
+**Homebase Sync Status Report — July 9, 2026**
+
+**Source:** Employee Profiles project (latest snapshot)
+
+**Total Employees in Scope:** 6
+
+ - Named: 5 (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+
+ - Placeholder: 1 (New Hire – Pending)
+
+**1. Employees Requiring Homebase Review**
+
+- **Auto-detected:** 0
+- **Manual verification needed:** 6
+- **Action:** Manager must check HR/crew system for any employee flagged “Needs Homebase Review” and mirror that status in Homebase.
+
+**2. Incomplete Profiles (<60% Completion)**
+
+- **Auto-flagged:** 0
+- **Manual audit needed:** 6
+- **Action:** For each profile, verify core fields (identity, contact, role, compliance, payroll). Mark any missing multiple fields as **“Incomplete Profile (<60%)”** and update.
+
+**3. Potentially Inactive Employees**
+
+- **Confirmed inactive:** 0
+- **Status unknown:** 5 (all named employees)
+- **Action:** Cross-check each named employee against current crew rosters. If offboarded or no expected return, mark as **Inactive** in Homebase and record end date.
+
+**4. New Employees to Add**
+
+- **Candidate identified:** 1 (“New Hire – Pending”)
+- **Action:** Gather full details (legal name, contact, role, vessel, start date, pay). Create profile in Homebase, replace placeholder, and aim for ≥90% completion.
+
+**Summary Counts**
+
+Item Auto-detected Manual / Pending
+
+Needs Homebase Review 0 Check all 6
+
+Incomplete Profiles (<60%) 0 Audit all 6
+
+Potentially Inactive 0 Verify 5 named
+
+New Employees to Add 1 Onboard “New Hire – Pending”
+
+**Consolidated Action Checklist**
+
+- [ ] Verify “Needs Homebase Review”/active status for all 6 in source system; update Homebase accordingly.
+- [ ] Audit profile completeness for all 6; flag any as **Incomplete Profile (<60%)** and update missing data.
+- [ ] Confirm active/inactive status for Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive and capture end dates as needed.
+- [ ] Collect full onboarding details for **New Hire – Pending**, create in Homebase, and replace placeholder with real name.
+- [ ] Homebase Sync Report — 2026-07-09T06:00:00.000-10:00\[Pacific/Honolulu]
+
+**Homebase Sync Status Report — July 7, 2026**
+
+**Data Source:** Employee Profiles project (latest snapshot)
+
+**Total Employees in Scope:** 6
+
+- Named employees: 5 (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+- Placeholder / new hire candidate: 1 (New Hire – Pending)
+
+**1. Employees Requiring Homebase Review**
+
+- **Auto-detected:** 0
+- **Manual check needed:** 6
+- **Action:** Manager must verify each employee’s status in the source HR/crew system. If any are flagged “Needs Homebase Review,” mirror that status in Homebase and update the tracker.
+
+**2. Incomplete Profiles (<60% Completion)**
+
+- **Auto-flagged:** 0
+- **Manual audit needed:** 6
+- **Action:** For all 6 profiles, confirm presence of core fields (identity, contact, role/assignment, compliance, payroll). Flag any missing multiple core fields as “Incomplete Profile (<60%)” and prioritize updates.
+
+**3. Potentially Inactive Employees**
+
+- **Confirmed inactive:** 0
+- **Status unknown:** 5 (all named employees)
+- **Action:** Cross-check against current crew/assignment rosters. If any named employee is offboarded, contract ended, or has no expected return, mark as **Inactive** in Homebase and record the end date.
+
+**4. New Employees to Add**
+
+- **Candidate identified:** 1 (“New Hire – Pending”)
+- **Action:** Gather full onboarding details (legal name, contact, role, vessel, start date, pay structure). Once confirmed, create the profile in Homebase, replace the placeholder with the real name, and aim for ≥90% completion.
+
+**Summary Counts**
+
+Item Count Status
+
+Needs Homebase Review 0 auto-detected Manual check required for all 6
+
+Incomplete Profiles (<60%) 0 auto-detected Manual audit needed for all 6
+
+Potentially Inactive 0 confirmed Verify 5 named employees
+
+New Employees to Add 1 Onboard “New Hire – Pending”
+
+**Consolidated Action Checklist**
+
+- [ ] Verify “Needs Homebase Review” / active status for all 6 in source system; update Homebase accordingly.
+- [ ] Audit profile completeness for all 6; flag and update any incomplete profiles.
+- [ ] Confirm active/inactive status for Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive as needed.
+- [ ] Complete onboarding for “New Hire – Pending” and create a full profile in Homebase.
+- [ ] Homebase Sync Report — 2026-07-08T06:00:00.000-10:00\[Pacific/Honolulu]
+
+# Homebase Sync Status Report — July 7, 2026
+
+## Overview
+
+- **Total employees in scope:** 6
+  - Named employees: 5 (Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang)
+  - Placeholder/new hire: 1 (New Hire – Pending)
+- **Review period covered:** June 30 – July 7, 2026 (all reports show identical data)
+
+## 1. Employees Requiring Homebase Review
+
+- **Auto-detected:** 0
+- **Manual verification needed:** 6
+- **Action:** Manager to check HR/crew records for all 6. If any are flagged “Needs Homebase Review” in source system, mirror that status in Homebase and record it in the Employee Profiles tracker.
+
+## 2. Incomplete Profiles (<60% Completion)
+
+- **Auto-flagged:** 0
+- **Manual audit needed:** 6
+- **Action:** For all 6 profiles, verify core fields are present (identity, contact, role, compliance, payroll). Flag any missing multiple fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Potentially Inactive Employees
+
+- **Confirmed inactive:** 0
+- **Status unknown:** 5 (all named employees)
+- **Action:** Cross-check against HR/assignment rosters for each named employee. If anyone is offboarded, contract ended, or has no expected return, mark as **Inactive** in Homebase and record end date.
+
+## 4. New Employees to Add
+
+- **Candidate identified:** 1 (“New Hire – Pending”)
+- **Action:** Gather full onboarding details (name, contact, role, vessel, start date, pay). Once confirmed, create profile in Homebase, replace placeholder with real name, and target ≥90% completion.
+
+## Summary of Sync Status
+
+Item Count Status
+
+Needs Homebase Review 0 auto-detected Manual check needed for all 6
+
+Incomplete Profiles (<60%) 0 auto-detected Manual audit needed for all 6
+
+Potentially Inactive 0 confirmed Verify all 5 named employees
+
+New Employees to Add 1 Onboard “New Hire – Pending”
+
+## Consolidated Action Checklist
+
+- [ ] Verify active/“Needs Homebase Review” status for all 6 employees in source system and update Homebase accordingly.
+- [ ] Audit profile completeness for all 6; flag and update any incomplete profiles.
+- [ ] Confirm active/inactive status for the 5 named employees; mark inactive as needed.
+- [ ] Complete onboarding for “New Hire – Pending” and create in Homebase.
+
+*End of Report*
+
+- [ ] Homebase Sync Report — 2026-07-07T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Run Date: 2026-07-06T06:00:00.000-10:00 \[Pacific/Honolulu]
+
+Source: Employee Profiles project (6 in scope)
+
+Employees in scope (6)
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+Findings:
+
+- Across all available reports (2026-06-30 through 2026-07-05), no status metadata is provided for any employee.
+- No employee can be automatically tagged as “Needs Homebase Review.”
+
+Counts:
+
+- Auto-identified “Needs Homebase Review”: **0**
+- Require manual status verification: **6**
+
+Action Items:
+
+- Manager to check HR/master crew records for all 6:
+  - If any are flagged “Needs Homebase Review” there, mirror that status in Homebase.
+  - Record the status in the Employee Profiles tracker for future automated reporting.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+Findings:
+
+- No completion percentages or field-level completeness data are present in any report.
+- No profiles can be automatically flagged as below 60% complete.
+
+Counts:
+
+- Auto-flagged “Incomplete Profile (<60%)”: **0**
+- Need manual completeness audit: **6**
+
+Action Items:
+
+- For each of the 6 profiles, audit in Homebase/source system for core fields:
+  - Identity: legal name, DOB
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position, vessel/department, home port, start date
+  - Compliance: licenses/certifications, medical, right-to-work
+  - Payroll: pay type, rate, default work location/timezone
+- Mark any profile missing multiple core fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, long-term unavailable, no upcoming assignments)
+
+Findings:
+
+- No employment status, end dates, or assignment details are supplied in any report.
+- All five named employees appear consistently across all dates; inactivity cannot be inferred from current data.
+
+Counts:
+
+- Confirmed inactive: **0**
+- Status unknown / needs verification: **5 named employees**
+
+Action Items:
+
+- Cross-check the following against HR and crew/assignment rosters:
+  - Nat Padgett
+  - Adam Bishop
+  - Sebastian Abarzua
+  - Michael Worrell
+  - Stacy Pang
+- For anyone no longer employed or with no expected return:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project.
+  - Remove from active scheduling and crew groups.
+
+## 4. New Employees That May Need to Be Added
+
+Findings:
+
+- “New Hire (Pending)” appears consistently as a placeholder record.
+- This indicates a not-yet-onboarded crew member or someone not yet created in Homebase.
+
+Counts:
+
+- Potential new employee to add: **1** (“New Hire (Pending)”)
+
+Action Items:
+
+- Gather full onboarding details for “New Hire (Pending)”:
+  - Legal name, email, mobile phone
+  - Role/position and rank
+  - Primary vessel/department and home port
+  - Start date and rotation pattern
+  - Pay structure and rates
+- Once confirmed:
+  - Create the employee in Homebase.
+  - Replace “New Hire (Pending)” in Employee Profiles with the real name.
+  - Complete key compliance and payroll fields (target ≥90% completeness).
+
+## Summary of Current Sync Status
+
+- Total entries in scope: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (manual check needed for all 6)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (all 6 need a completeness audit)
+- Confirmed inactive: **0** (status unknown for 5 named employees)
+- New employee candidate to add: **1** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+- [ ] Manually verify “Needs Homebase Review” / active status for all 6; update Homebase and Employee Profiles.
+- [ ] Audit profile completeness for all 6; flag any as **“Incomplete Profile (<60%)”** and update missing core data.
+- [ ] Confirm active vs inactive status for: Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive and capture end dates as needed.
+- [ ] Collect full details for **New Hire (Pending)**, create the Homebase profile, and replace the placeholder with the actual name in Employee Profiles.
+
+<!---->
+
+- [ ] Homebase Sync Report — 2026-07-06T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Run Date: 2026-07-05T06:00:00.000-10:00 \[Pacific/Honolulu]
+
+Source: Employee Profiles project (6 in scope)
+
+Employees in scope (6)
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+Findings:
+
+- Across all recent reports (2026-06-30 through 2026-07-04), no status metadata is present.
+- No employee can be auto-tagged as “Needs Homebase Review.”
+
+Counts:
+
+- Auto-identified “Needs Homebase Review”: **0**
+- Require manual status verification: **6**
+
+Action Items:
+
+- Manager to check HR/master crew records for all 6:
+  - If any are flagged “Needs Homebase Review” there, mirror that status in Homebase and record it in the Employee Profiles tracker.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+Findings:
+
+- No completion percentages or field-level completeness data are provided in any of the historical reports.
+- No profiles can be automatically flagged as <60%.
+
+Counts:
+
+- Auto-flagged “Incomplete Profile (<60%)”: **0**
+- Need manual completeness audit: **6**
+
+Action Items:
+
+- Audit each of the 6 profiles in Homebase/source system for core fields:
+  - Identity: legal name, DOB
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position, vessel/department, home port, start date
+  - Compliance: licenses/certs, medical, right-to-work
+  - Payroll: pay type, rate, default work location/timezone
+- Mark any missing multiple core fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, no upcoming assignments, long-term unavailable)
+
+Findings:
+
+- No employment status, end dates, or assignment details are supplied in any report.
+- All five named employees appear as current entries throughout; inactivity cannot be inferred.
+
+Counts:
+
+- Confirmed inactive: **0**
+- Status unknown / needs verification: **5 named employees**
+
+Action Items:
+
+- Cross-check the following against HR and crew/assignment rosters:
+  - Nat Padgett
+  - Adam Bishop
+  - Sebastian Abarzua
+  - Michael Worrell
+  - Stacy Pang
+- For anyone no longer employed or with no expected return:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project.
+  - Remove from active scheduling and crew groups.
+
+## 4. New Employees That May Need to Be Added
+
+Findings:
+
+- “**New Hire (Pending)**” appears consistently as a placeholder, indicating a not-yet-onboarded crew member or someone not yet created in Homebase.
+
+Counts:
+
+- Potential new employee to add: **1** (“New Hire (Pending)”)
+
+Action Items:
+
+- Gather full details for “New Hire (Pending)”:
+  - Legal name, email, mobile phone
+  - Role/position and rank
+  - Primary vessel/department and home port
+  - Start date and rotation pattern
+  - Pay structure and rates
+- Once confirmed:
+  - Create the employee in Homebase.
+  - Replace “New Hire (Pending)” in Employee Profiles with the real name.
+  - Ensure key compliance and payroll fields are completed (target ≥90% completeness).
+
+## Summary of Current Sync Status
+
+- Total entries in scope: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (all 6 require manual status check)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (all 6 require a completeness audit)
+- Confirmed inactive: **0** (status unknown for 5 named employees)
+- New employee candidate to add: **1** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+- [ ] Manually verify status (“Needs Homebase Review” / active) for all 6 employees in HR/crew systems; reflect in Homebase and Employee Profiles.
+- [ ] Audit profile completeness for all 6; flag any as **“Incomplete Profile (<60%)”** and update missing core data.
+- [ ] Confirm active vs inactive status for: Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive and capture end dates where appropriate.
+- [ ] Collect full onboarding details for **New Hire (Pending)**, create the Homebase profile, and replace the placeholder with the actual name in Employee Profiles.
+
+<!---->
+
+- [ ] Homebase Sync Report — 2026-07-05T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Date: 2026-07-04T06:00:00.000-10:00 \[Pacific/Honolulu]
+
+Source: Employee Profiles project (6 in scope)
+
+Employees in scope (6)
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+Findings:
+
+- No status metadata is available for any of the 6 employees in the current data.
+- None can be automatically tagged as “Needs Homebase Review.”
+
+Count:
+
+- Auto-identified “Needs Homebase Review”: **0**
+- Profiles needing manual status verification: **6**
+
+Action Items:
+
+- Manager to cross-check each of the 6 entries in HR/crew records or the master spreadsheet:
+  - If any are flagged “Needs Homebase Review” there, set the same status in Homebase.
+  - Record that status in the Employee Profiles tracker for future reports.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+Findings:
+
+- No profile completion percentages or field-level completeness indicators are provided.
+- No profiles can be programmatically flagged as under 60% complete.
+
+Count:
+
+- Auto-flagged “Incomplete Profile (<60%)”: **0**
+- Profiles requiring manual completeness audit: **6**
+
+Action Items:
+
+- For each of the 6 profiles, audit in Homebase/source system for core fields:
+  - Identity: full legal name, DOB
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position, vessel/department, home port, start date
+  - Compliance: licenses/certs, medical, right-to-work
+  - Payroll: pay type, rate, default work location/timezone
+- Mark any missing multiple core fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, long-term unavailable, no future assignments)
+
+Findings:
+
+- No employment status, end dates, or assignment data provided.
+- All five named crew plus “New Hire (Pending)” appear as current entries; inactivity cannot be inferred.
+
+Count:
+
+- Confirmed inactive: **0**
+- Status unknown / needs verification: **5 named employees**
+
+Action Items:
+
+- Cross-check the following against current crew/assignment rosters and HR records:
+  - Nat Padgett
+  - Adam Bishop
+  - Sebastian Abarzua
+  - Michael Worrell
+  - Stacy Pang
+- For anyone no longer employed or not expected to return:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project.
+  - Remove from active scheduling and crew groups.
+
+## 4. New Employees That May Need to Be Added
+
+Findings:
+
+- **New Hire (Pending)** is a placeholder indicating a not-yet-onboarded crew member or someone not yet created in Homebase.
+
+Count:
+
+- Potential new employee to add: **1** (“New Hire (Pending)”)
+
+Action Items:
+
+- Gather full details for “New Hire (Pending)”:
+  - Legal name, email, mobile phone
+  - Role/position and rank
+  - Primary vessel/department and home port
+  - Start date and rotation pattern
+  - Pay structure and rates
+- Once confirmed:
+  - Create the employee in Homebase.
+  - Replace “New Hire (Pending)” in Employee Profiles with the real name.
+  - Ensure mandatory compliance and payroll fields are completed (target ≥90% completeness).
+
+## Summary of Current Sync Status
+
+- Total entries reviewed: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (all 6 require manual status check)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (all 6 require completeness audit)
+- Potentially Inactive: **0 confirmed** (5 named employees need status verification)
+- New employee candidate to add: **1** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+- [ ] Manually check Homebase/HR status for all 6; tag any as **“Needs Homebase Review”** in both Homebase and the tracker.
+- [ ] Audit profile completeness for all 6; flag any as **“Incomplete Profile (<60%)”** and update.
+- [ ] Verify active vs inactive status for: - Nat Padgett - Adam Bishop - Sebastian Abarzua - Michael Worrell - Stacy Pang Mark inactive and record end dates where appropriate.
+- [ ] Collect full details for **New Hire (Pending)**, create the Homebase profile, and replace the placeholder with the actual name in Employee Profiles.
+
+<!---->
+
+- [ ] Homebase Sync Report — 2026-07-04T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Date: 2026-07-03T06:00:00.000-10:00 \[Pacific/Honolulu]
+
+Source: Employee Profiles list (6 in scope)
+
+Employees in scope (6):
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+Findings:
+
+- No status metadata is provided for any of the 6 profiles.
+- None can be definitively tagged as “Needs Homebase Review” from the available data.
+
+**Count:** 0 auto-identified
+
+**Note:** All 6 require a manual status check in the source system.
+
+Action Items:
+
+- For each of the 6 entries, check HR/crew records or your master spreadsheet:
+  - If any are marked “Needs Homebase Review” there, set the same status in Homebase.
+  - Record that status in the Employee Profiles tracker for traceability.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+Findings:
+
+- No profile completion percentage or field-level completeness details are provided.
+- No profiles can be programmatically flagged as <60% complete.
+
+**Count:** 0 auto-flagged as “Incomplete Profile”
+
+Action Items:
+
+- Audit each of the 6 profiles in Homebase or the source system for at least:
+  - Identity: full legal name, DOB
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position, vessel/department, home port/base, start date
+  - Compliance: required licenses/certs, medical clearance, right-to-work
+  - Payroll: pay type, rate, default work location/timezone
+- Mark any profile missing multiple core fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, no upcoming assignments, long-term unavailability)
+
+Findings:
+
+- No employment status, end dates, or assignment data are provided.
+- All 5 named employees plus “New Hire (Pending)” appear as current entries; inactivity cannot be inferred.
+
+**Count:** 0 confirmed inactive (status unknown)
+
+Action Items:
+
+- Cross-check each named employee against HR and current crew/assignment rosters:
+  - Nat Padgett
+  - Adam Bishop
+  - Sebastian Abarzua
+  - Michael Worrell
+  - Stacy Pang
+- For any no longer employed or not expected to return:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project.
+  - Remove from active scheduling groups to avoid future assignment.
+
+## 4. New Employees That May Need to Be Added
+
+Findings:
+
+- **New Hire (Pending)** is a clear placeholder for someone not yet fully onboarded or not yet created in Homebase.
+
+**Count:** 1 potential new employee to add
+
+Action Items:
+
+- Gather full details for “New Hire (Pending)”:
+  - Legal name, email, mobile phone
+  - Role/position and rank
+  - Primary vessel/department and home port
+  - Start date and rotation pattern
+  - Pay structure and rates
+- Once confirmed:
+  - Create the employee in Homebase.
+  - Replace “New Hire (Pending)” in the Employee Profiles project with the real name.
+  - Ensure mandatory compliance and payroll fields are completed (target ≥90% completeness).
+
+## Summary of Current Sync Status
+
+- Total entries reviewed: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (manual verification needed)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (requires profile audit)
+- Potentially Inactive: **0 confirmed** (all require status verification)
+- New employee to add: **1 candidate** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+- [ ] Manually check status for all 6 entries; tag any as **“Needs Homebase Review”** in Homebase and the tracker.
+- [ ] Audit profile completeness for all 6; flag and update any **Incomplete Profile (<60%)**.
+- [ ] Verify active vs inactive status for: Nat Padgett, Adam Bishop, Sebastian Abarzua, Michael Worrell, Stacy Pang; mark inactive where appropriate.
+- [ ] Collect full details for **New Hire (Pending)**, create their Homebase profile, and replace the placeholder with their real name in Employee Profiles.
+
+<!---->
+
+- [ ] Homebase Sync Report — 2026-07-03T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Date: 2026-07-02T06:00:00.000-10:00 \[Pacific/Honolulu]
+
+Source: Employee Profiles list (6 in scope)
+
+Employees in scope (6):
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+- No status metadata is provided for any of the 6 entries.
+- None can be definitively tagged as “Needs Homebase Review” from the data given.
+
+**Count:** 0 auto-identified (all require manual status check)
+
+**Action Items:**
+
+- Manager to review source HR/crew system or spreadsheet for each of the 6 entries:
+  - If any are marked “Needs Homebase Review” in the source system, set the same status in Homebase and note it in the Employee Profiles tracker.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+- No profile completion percentages or field-level completeness indicators are provided.
+- No one can be automatically flagged as <60% complete.
+
+**Count:** 0 auto-flagged as “Incomplete Profile”
+
+**Action Items:**
+
+- For each of the 6 entries, audit profile completeness in Homebase/source system for at least:
+  - Identity: full legal name, DOB
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position, vessel/department, home port/base, start date
+  - Compliance: licenses/certifications, medical, right-to-work
+  - Payroll: pay type, rate, default work location/timezone
+- Mark any profile missing multiple core fields as **“Incomplete Profile (<60%)”** and prioritize updates.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, no upcoming assignments, long-term unavailability)
+
+- No employment status, offboarding dates, or assignment details are included.
+- All 5 named employees plus “New Hire (Pending)” appear as current entries; inactivity cannot be inferred.
+
+**Count:** 0 confirmed inactive (status unknown for all)
+
+**Action Items:**
+
+- Cross-check each name against HR and current crew/assignment rosters:
+  - Nat Padgett
+  - Adam Bishop
+  - Sebastian Abarzua
+  - Michael Worrell
+  - Stacy Pang
+- For any no longer employed or not expected to return:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project.
+  - Remove from active scheduling groups to avoid future assignment.
+
+## 4. New Employees That May Need to Be Added
+
+Identified potential new hire:
+
+- **New Hire (Pending)** – clearly a placeholder for a crew member not yet fully onboarded or not yet created in Homebase.
+
+**Count:** 1 potential new employee to be added
+
+**Action Items:**
+
+- Collect full details for “New Hire (Pending)”:
+  - Legal name, email, mobile phone
+  - Role/position and rank
+  - Primary vessel/department and home port
+  - Start date and rotation pattern
+  - Pay structure and rates
+- Once confirmed:
+  - Create this employee in Homebase.
+  - Replace the “New Hire (Pending)” placeholder in the Employee Profiles project with their real name.
+  - Ensure all mandatory compliance and payroll fields are filled to your target completeness (e.g., ≥90%).
+
+## Summary of Current Sync Status
+
+- Total entries reviewed: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (manual verification required)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (needs profile audit)
+- Potentially Inactive: **0 confirmed** (all require status verification)
+- New employee to add: **1 candidate** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+- [ ] Check source system for any “Needs Homebase Review” flags and mirror in Homebase.
+- [ ] Audit profile completeness for all 6 entries; flag any as **Incomplete Profile (<60%)**.
+- [ ] Verify active/inactive status for: - Nat Padgett - Adam Bishop - Sebastian Abarzua - Michael Worrell - Stacy Pang and mark inactive in Homebase where appropriate.
+- [ ] Gather full details for **New Hire (Pending)**, create the profile in Homebase, and replace the placeholder name in the Employee Profiles list.
+
+<!---->
+
+- [ ] Homebase Sync Report — 2026-07-02T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Date: 2026-06-30
+
+Source: Employee Profiles list
+
+Employees in scope (6 total):
+
+- Nat Padgett
+- Adam Bishop
+- Sebastian Abarzua
+- Michael Worrell
+- Stacy Pang
+- New Hire (Pending)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+- No status metadata is provided in the Employee Profiles list, so none of the 6 entries can be definitively tagged as “Needs Homebase Review” based on the data given.
+
+**Count:** 0 auto-identified (manual verification required)
+
+**Action Items:**
+
+- In your source HR/crew system or spreadsheet, check each of the 5 named employees and the “New Hire (Pending)” record for any existing status of “Needs Homebase Review”.
+- For any that match:
+  - Mark their status as “Needs Homebase Review” in Homebase.
+  - Note this status in the Employee Profiles tracker for traceability.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+- No completion percentage or field-level completeness details are provided.
+- Therefore, no profiles can be programmatically flagged as below 60% from this list alone.
+
+**Count:** 0 auto-flagged as “Incomplete Profile” (requires manual audit)
+
+**Action Items:**
+
+- For each of the 6 entries, review their profile in the underlying system / Homebase and confirm the following key maritime/HR fields are present:
+  - Identity: full legal name, date of birth
+  - Contact: phone, email, address, emergency contact
+  - Role & Assignment: position/role, vessel or department, home port/base, start date
+  - Compliance: required licenses/certifications, medical clearance, right-to-work docs
+  - Payroll: pay type (hourly/salaried), rate, default work location/timezone
+- Flag any profile missing multiple core fields as **“Incomplete Profile (<60%)”** and update in Homebase and the tracker.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive (offboarded, contract ended, no upcoming assignments, long-term unavailability)
+
+- No employment status, offboarding dates, or assignment history is included.
+- All 5 named individuals and the “New Hire (Pending)” placeholder appear as current entries; inactivity cannot be inferred from names alone.
+
+**Count:** 0 confirmed inactive (status unknown)
+
+**Action Items:**
+
+- Cross-check each against current crew/assignment rosters and HR records:
+  - Nat Padgett – verify if still employed and assigned to any vessel/rotation.
+  - Adam Bishop – verify active status and upcoming assignments.
+  - Sebastian Abarzua – verify active status.
+  - Michael Worrell – verify active status.
+  - Stacy Pang – verify active status.
+- For any who are no longer employed or not expected to return to duty:
+  - Mark as **Inactive** in Homebase.
+  - Record offboarding/contract end date in the Employee Profiles project for audit.
+- Remove inactive crew from active scheduling groups to prevent accidental assignment.
+
+## 4. New Employees That May Need to Be Added
+
+Identified potential new hire:
+
+- **New Hire (Pending)** – appears to be a placeholder for a crew member not yet fully onboarded or not yet created in Homebase.
+
+**Count:** 1 potential new employee to add
+
+**Action Items:**
+
+- Obtain full details for “New Hire (Pending)”:
+  - Legal name
+  - Email, mobile phone
+  - Role/position and rank (if applicable)
+  - Primary vessel/department and home port
+  - Start date and expected rotation pattern
+  - Pay structure (hourly/salaried, rate, overtime rules)
+- Once details are confirmed:
+  - Create this employee in Homebase.
+  - Replace the “New Hire (Pending)” placeholder in the Employee Profiles project with their real name.
+  - Ensure all mandatory compliance and payroll fields are completed to at least your internal target (e.g., ≥90% profile completeness).
+
+## Summary of Current Sync Status
+
+- Total entries reviewed: **6**
+  - Existing named employees: **5**
+  - Placeholder / new hire: **1**
+- “Needs Homebase Review”: **0 auto-detected** (manual check required)
+- “Incomplete Profile (<60%)”: **0 auto-detected** (requires profile audit)
+- Potentially Inactive: **0 confirmed** (status unknown; verify against rosters)
+- New employee to be added: **1 candidate** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+1. **Status Review**
+   - Confirm whether any of the 6 entries are already flagged as “Needs Homebase Review” in your HR/source system and mirror that in Homebase.
+2. **Profile Completeness Audit**
+   - For each profile (including the new hire once created), verify key identity, contact, role, compliance, and payroll fields.
+   - Mark any that are significantly incomplete as **“Incomplete Profile (<60%)”** and prioritize updates.
+3. **Inactive Crew Pass**
+   - Confirm employment/assignment status of:
+     - Nat Padgett
+     - Adam Bishop
+     - Sebastian Abarzua
+     - Michael Worrell
+     - Stacy Pang
+   - For any offboarded or long-term inactive crew, update status to **Inactive** in Homebase and note end dates.
+4. **Onboard New Hire**
+   - Collect full data for “New Hire (Pending)”.
+   - Create the employee in Homebase, ensure compliance and payroll info are populated, and update the Employee Profiles list with their actual name and Homebase status.
+- [ ] Homebase Sync Report — 2026-06-30T06:00:00.000-10:00\[Pacific/Honolulu]
+
+Homebase Roster Sync Status Report
+
+Date: 2026-06-30
+
+Source: Employee Profiles list (no completion/status metadata provided)
+
+## 1. Employees Requiring Homebase Review
+
+Criteria: Status = “Needs Homebase Review”
+
+- No explicit status information is provided in the data, so no employees can be definitively tagged as “Needs Homebase Review” from this list alone.
+
+**Action Item:**
+
+- Manager to review each profile in the source system (or spreadsheet/HRIS) and:
+  - Identify any with status “Needs Homebase Review”
+  - Mark them accordingly in Homebase and in the Employee Profiles tracker.
+
+## 2. Incomplete Profiles (Below 60%)
+
+Criteria: Profile completion < 60%
+
+- No completion percentages or field-level completeness data are included, so no profiles can be programmatically flagged as below 60%.
+
+**Action Items:**
+
+- For each listed employee, verify in the underlying system:
+  - Required fields: full legal name, date of birth, contact info, emergency contact, position/role, vessel/assignment, start date, certifications, right-to-work documents, payroll details.
+  - Flag any profile with missing core fields as **“Incomplete Profile (<60%)”** and update them.
+
+## 3. Employees Potentially Inactive
+
+Criteria: Should be marked inactive in Homebase (e.g., offboarded, contract ended, long-term leave, no upcoming assignments)
+
+- The list does not indicate employment status, end dates, or assignment history; we cannot infer inactivity solely from names.
+- All listed individuals appear as active profile items.
+
+**Action Items:**
+
+- Cross-check each name against crew/HR records and current voyage/assignment rosters:
+  - Nat Padgett – confirm if currently active and assigned.
+  - Adam Bishop – confirm if currently active and assigned.
+  - Sebastian Abarzua – confirm if currently active and assigned.
+  - Michael Worrell – confirm if currently active and assigned.
+  - Stacy Pang – confirm if currently active and assigned.
+- For anyone no longer employed or not expected to sail again:
+  - Mark as **Inactive** in Homebase.
+  - Archive or note offboarding date in the Employee Profiles project.
+
+## 4. New Employees to be Added
+
+Identified from list:
+
+- **New Hire (Pending)**
+  - Status in list implies a new employee not yet fully onboarded or not yet created in Homebase.
+  - No name or details are provided.
+
+**Action Items:**
+
+- Confirm details for “New Hire (Pending)”:
+  - Full name, email, phone, position, vessel/department, start date, pay type, work location (port/office/vessel).
+- Once confirmed:
+  - Create a new employee profile in Homebase.
+  - Ensure onboarding steps are tracked until profile completion reaches at least the internal target (e.g., 90–100%).
+  - Replace “New Hire (Pending)” placeholder in the Employee Profiles project with the actual name and mark as “Added to Homebase” once complete.
+
+## Summary of Current Sync Status
+
+- Total entries in Employee Profiles list: **6**
+  - Existing named employees: 5
+  - Placeholder: 1 (“New Hire (Pending)”)
+- Identified as “Needs Homebase Review”: **0 from provided data** (manual status check required)
+- Flagged as “Incomplete Profile (<60%)”: **0 auto-detected** (requires data review)
+- Potentially Inactive: **Unknown** (requires status verification against HR/assignment records)
+- New employees needing Homebase creation: **1 candidate** (“New Hire (Pending)”)
+
+## Consolidated Action Checklist
+
+1. **Review Statuses**
+   - Determine if any of the 5 named employees have “Needs Homebase Review” in your source system and update Homebase accordingly.
+2. **Profile Completeness Audit**
+   - For each listed employee, verify required fields and flag/update any incomplete profiles (<60% completeness).
+3. **Inactive Employee Pass**
+   - Confirm whether any of the 5 named employees are offboarded or inactive and, if so, mark them inactive in Homebase.
+4. **Onboard New Hire**
+   - Collect full details for “New Hire (Pending)” and create their record in Homebase.
+   - Track completion until all mandatory maritime compliance and payroll fields are filled.
+- [ ] Nat Padgett
+- [ ] Adam Bishop
+- [ ] Sebastian Abarzua
+- [ ] Michael Worrell
+- [ ] Stacy Pang
+- [ ] New Hire (Pending)

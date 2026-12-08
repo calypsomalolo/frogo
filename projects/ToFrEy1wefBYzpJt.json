@@ -1,0 +1,794 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "3a3b5d60-1e21-4f68-9a7f-1c2d3e4f5a01",
+        "text": {
+          "ops": [
+            {
+              "insert": "Frog OS Inventory — Phase 2C Completion Report"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "947cb0ba-3b95-422f-82c0-4e4c4e1be801",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 2C Completion Report — Controlled Receiving & Inventory Safeguards",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5b1e33f3-52a7-45d5-b88e-5fa437bd1601",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Verdict",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b9d0aae6-88a1-48fb-9a7c-70b60640d8c3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Phase 2C is NOT complete.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "cb1d8e04-31dc-45e9-a5e4-e5f34ef41025",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "The two-stage receiving queue, persistent approval states, dashboard and historical-import hardening are built and the app renders clean. But the acceptance-testing and trusted-authorization requirements cannot be satisfied from this environment, so nothing here is claimed as verified behavior.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f01d2156-f4bc-40d0-8a67-26cda8b4b957",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Phase 2B atomicity blocker remains OPEN: Taskade/Genesis row writes expose no CAS (If-Match), no uniqueness constraint, and no multi-write transaction. UI role gates and the client-side passcode are operational risk reduction, NOT trusted server-side authorization.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dda1e5a8-04a7-4f89-83e0-7d0ee56e11d2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Phase 3 (Square Sales, Recipe-Based Consumption and Inventory Deductions) has NOT begun and stays off.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a8d3a26d-c42d-4eb6-80f4-a8f31e644203",
+            "text": {
+              "ops": [
+                {
+                  "insert": "1. Files and data structures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f7c0e77b-e439-4acf-89bb-4c6e2b22c3f2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/lib/inventoryReceiving.ts — submitReceipt (crew submit to Awaiting approval, no stock write), approvePost (manager posts via approveAndReceive), ReceivingState/RECEIVING_STATE_OPTION, journalGapsForRecord.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2c4d3a60-54cb-4e26-8bc0-cab3c19b1e9d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/lib/inventoryApproval.ts — QueueItem, listQueue, preApprovalChecks, verifyJournal, recoverMissingJournal, markReconciliationRequired.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3a2b6c10-56c0-47cc-9229-e2e5f5a4bba1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/lib/inventoryLedgerReconcile.ts — listApprovedReceipts, ledgerKeyForLine, reconcileReceipts, importHistoricalLines (UOM no longer fabricated), unresolvedDiscrepancies.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "93b1d110-0d73-4a80-9255-0c38cfea1e0d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/components/InventoryApprovalQueue.tsx, InventoryLedgerReconcile.tsx (dashboard), InventoryDashboard.tsx (route), InvoiceExtractionReview.tsx (crew submit).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "715db3dc-8f96-487a-a29f-987553a98179",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Inventory Receiving Records (sCecPEaevz5tGwg4) carries approval-state select with six options and manager/submission metadata; schema verified against live select ids.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "84c6b13b-429a-46ee-8f7d-a2757382550c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2. Existing infrastructure reused",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "4f14a5ca-0f31-42fc-bd62-7290cc13b8d5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Reused: approveAndReceive stock posting, receiving claims (receivingClaims.ts), Perpetual Inventory Ledger (@ledtxk key), inventoryLedger.ts, OIDC identity via useAuth(), Genesis data gateway.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dd55dbbc-0b48-4df9-8742-ee0a40b13539",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "No external database was provisioned or connected (Phase 2C constraint honored).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "7a06f0e8-30f5-4464-864f-a40912243222",
+            "text": {
+              "ops": [
+                {
+                  "insert": "3. Permission enforcement implemented",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "004fa3cc-9426-4c08-a54d-d0730c5da025",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Approval queue UI is admin-gated via role and manager-identity from OIDC. This is UI-level only; Genesis role is NOT a server permission and is not role-filtered by the gateway.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a64c0742-f742-4a88-aa17-255a49a77906",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "No trusted server-side manager approval mutation was demonstrated. approveAndReceive remains exported and callable without trusted authorization; this is NOT equivalent to server enforcement.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "e7878594-6cc0-4f61-8194-3fb3c106c19b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "4. Operational safeguards implemented",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d88a129c-f94d-4faa-8ffc-b0d9033cba75",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Two-stage submit/approve; persistent six-state workflow; queue busy lock while one approval processes; one-at-a-time approvals. These reduce concurrency risk, they do not provide server-side atomicity.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "2e1a691a-2c0a-43fb-8d96-50b905e2c8e0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "5. Actual test results",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "1f013666-39d2-44a6-85a8-e8a01b3dfa26",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "BLOCKED / NOT RUN for all twelve acceptance tests (crew submit, manager approve, unauthorized reject, repeated, interrupted, missing-ledger recovery, duplicate detection, historical import, missing-cost, cert blocking, persistent states, existing behavior).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8f3f9e13-9e4c-4b3d-9703-d1b66a94cf40",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Root cause: this environment has no browser/UI execution path (no node, playwright, curl, or app_screenshot; app_logs_review cannot click or type). Source inspection is not acceptance testing per the explicit constraint.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "98542d69-281a-4e72-83f2-c51a87963ba9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Read-only evidence collected: receiving records 0 rows, ledger 0 rows, stock 39 rows unchanged (no production mutation). Approval-state select ids match the code map. App renders clean.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "e2eb8962-0eaa-4418-9b20-c25d01ca0bce",
+            "text": {
+              "ops": [
+                {
+                  "insert": "6. Remaining concurrency risks and platform limitations",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "9d0915ca-b58b-46e4-80cb-92f41f596e5b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Row API still has no CAS/If-Match, no uniqueness constraint, no multi-write transaction. Concurrent approve-and-post from two clients can still double-post stock or write conflicting quantity/journal pairs.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "66f8d042-60e2-40fa-a01e-07b973f3df67",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "The queue busy state does not serialize separate clients. submitReceipt does not prove a document is still editable before updating its latest record.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "68c19aa8-4f1e-452c-adf7-0421d1fbeafb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "7. Production readiness and Phase 3 prerequisites",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b1b0c2e4-25e0-47f0-bf6a-90afd11608cb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Not production-ready for compliance-significant inventory until trusted server-side atomicity and authorization are provided (or an external transactional writer is approved), and until the acceptance suite is actually executed.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1ef1da2f-454b-47e4-99c1-e0ddc4fea44c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Still open before Phase 3: the Phase 2B atomicity blocker, trusted manager authorization, full pre/post integrity checks, recovery provenance, and operational acceptance testing.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "⏰"
+    }
+  }
+}

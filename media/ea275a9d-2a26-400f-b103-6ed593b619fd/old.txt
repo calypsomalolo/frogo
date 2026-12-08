@@ -1,0 +1,12 @@
+  const closeEquipmentCard = () => {
+    const fromInfo = infoReturn.current;
+    infoReturn.current = null;
+    setEquipmentCard(null);
+    if (fromInfo) {
+      setInfoOpen(true);
+      setInfoDestination(fromInfo);
+    } else {
+      setShowEquipmentLibrary(Boolean(equipmentCard?.recordId));
+    }
+    void load();
+  };

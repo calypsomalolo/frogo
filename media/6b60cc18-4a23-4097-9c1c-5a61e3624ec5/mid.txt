@@ -1,0 +1,9 @@
+      // Reuse the record already held when the library list supplied it, so a reopened
+      // card never re-downloads the project before showing anything.
+      const libraryRecord = recordId
+        ? peekEquipmentRecord(recordId) ?? await loadEquipmentRecord(recordId)
+        : null;
+      if (loadingRun.current !== run) return;
+      if (libraryRecord) setRecord(libraryRecord);
+      setLoading(false);
+      setHistoryLoading(true);

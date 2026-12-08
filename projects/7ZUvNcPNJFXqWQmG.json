@@ -1,0 +1,542 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a1b2c3d4-0001-4000-8000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "Vessel Permit Documents — Live Registry"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0001-4000-8000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "About This Document",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-8000-000000000003",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "This registry is automatically synced with the Permit Documents page in the Calypso Safety Portal app. Each entry below represents a permit or certificate added by the operations team. The assistant uses this registry to answer crew and guest questions about document validity, permit numbers, expiry dates, and vessel compliance.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0001-4000-8000-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Instructions for the Assistant",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-8000-000000000005",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Each document entry includes: vessel name, document name, expiry date, permit/doc number, and an optional URL.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-8000-000000000006",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Use expiry dates to answer questions like 'Is the Quicksilver COI current?' or 'When does the Calypso mooring permit expire?'",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-8000-000000000007",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If a document is expired or expiring within 30 days, proactively mention this to crew asking about compliance.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-8000-000000000008",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "This list is live — entries are added, edited, or removed by the operations team in real time.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0001-4000-8000-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Current Permit Documents",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d4ff8bdb-904a-4626-8f51-a2940583ac4a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "3c76d46c-a52d-4230-a890-d72bdbec638f",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Certificate of Inspection — Expires 2026-09-14 | #COI-HI-2024-0421",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "c3ae7882-dd1a-476b-ac64-076677d09613",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "USCG Documentation (Certificate of Documentation) — Expires 2027-03-01 | #1289047",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "35fe344a-1266-4fe2-9c9e-d41d30072f3f",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Maui County Mooring Permit — Expires 2026-07-31 | #MCP-2026-0118",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "9a368102-d82b-4e9e-bf38-fd741756db88",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "DLNR Ocean Recreation Permit — Expires 2026-12-31 | #ORP-HI-2026-0055",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "2d737446-8d88-4334-9246-dead29c2d3ea",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "62dd27fe-e724-4878-ac0e-99e9b2e282e6",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Certificate of Inspection — Expires 2026-06-30 | #COI-HI-2024-0388",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "9ef614d7-ece9-4e0e-a8ba-7c396625c255",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "USCG Documentation (Certificate of Documentation) — Expires 2027-01-15 | #1301892",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "ac175ca8-cf8b-4536-a30f-ffb838d4c0b8",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Lahaina Harbor Commercial Vessel Permit — Expires 2026-08-15 | #LHP-2026-0042",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "6c698b01-3f2c-4c3e-9345-934d391a981e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Malolo",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "b7f17845-c2b9-4c76-866e-25693ce4f8c5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Certificate of Inspection — Expires 2027-02-28 | #COI-HI-2025-0512",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "893ec51a-3fca-46f3-8dbd-4723476f6369",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "USCG Documentation (Certificate of Documentation) — Expires 2027-06-01 | #1318774",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "⌨️"
+    }
+  }
+}

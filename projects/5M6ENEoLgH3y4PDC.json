@@ -1,0 +1,187 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c6960fc0-7f9f-4843-97f4-e0478f62ac81",
+        "text": {
+          "ops": [
+            {
+              "insert": "Calypso Captain Safety Manual"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "ca26ffbe-f1c1-4f67-b5d3-ee861130fe46",
+            "text": {
+              "ops": [
+                {
+                  "insert": "New Captains Manual",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "6b7f4ca8-02ca-4558-b557-d29367aec3c4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captain responsibilities: captains are responsible for safe vessel operation, crew actions, legal and permit compliance, and reporting violations or incidents to management.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8db7fcd8-14f6-4293-a278-4411a58d8aa5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency priorities: address safety concerns, make a medical announcement if needed, evaluate first aid, CPR, AED or oxygen needs, muster crew, notify management, and contact the USCG when a marine casualty may be reportable.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dd04ec60-2c31-4498-a21d-0a2d35153c7a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Man overboard: slow the vessel, keep one crew member watching the person, turn toward them to starboard if possible, approach from upwind, designate a rescue crew member with flotation and safety line, recover safely, notify management and the Coast Guard as needed.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "57a45a35-a9fe-4554-aeec-86eca5358d89",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Fire response: activate engine-room suppression if needed, shut down the affected engine, close ventilation, put passengers and crew in life jackets, move them upwind, call the Coast Guard and Mayday, and inspect only after conditions are safe.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ce1ec2e7-6f23-4cbb-ad51-43d7584cc7ca",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel procedures: Calypso, Malolo and QuickSilver operations, passenger boarding, snorkel and Molokini rules, rough-water safety, lookouts, crew manning, maintenance safety, oil-spill response and whale-collision procedures.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "💚"
+    }
+  }
+}

@@ -1,0 +1,3289 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a1b2c3d4-0001-4000-8000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "Inventory Stock"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b7470a72-ce4d-4ad2-9d0f-520b6bd1580c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5 — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7863634",
+              "@stkuo": "EA",
+              "@stkup": 74.61,
+              "@stkqo": 2,
+              "@stknm": "BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:36:30.945Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units, no change\",\"before\":2,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:36:30.945Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (-498)\",\"before\":500,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:35.092Z\"},{\"kind\":\"count\",\"summary\":\"Counted 500 units (+500)\",\"before\":0,\"after\":500,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:30:25.983Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units, no change"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "80aeaa1f-bcdf-46e3-8f63-b6e1473335af",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BLEACH LIQ GRMCDL CONC 8.25% — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2342105",
+              "@stkuo": "EA",
+              "@stkup": 37.72,
+              "@stkqo": 3,
+              "@stknm": "BLEACH LIQ GRMCDL CONC 8.25%",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:30:35.528Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 3 units (+3)\",\"before\":0,\"after\":3,\"entered\":3,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:30:35.528Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 3 units (+3)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f67672bf-1929-4968-af58-26e69fb2a249",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN BRIOCHE SPLIT 4.5\" — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2109272",
+              "@stkuo": "EA",
+              "@stkup": 57.51,
+              "@stkqo": 216,
+              "@stknm": "BUN BRIOCHE SPLIT 4.5\"",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:36:40.052Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 216 units (+213)\",\"before\":3,\"after\":216,\"entered\":3,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:36:40.052Z\"},{\"kind\":\"count\",\"summary\":\"Counted 3 units (-213)\",\"before\":216,\"after\":3,\"entered\":3,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:46.626Z\"},{\"kind\":\"count\",\"summary\":\"Counted 216 units (+180)\",\"before\":36,\"after\":216,\"entered\":3,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:32:10.649Z\"},{\"kind\":\"count\",\"summary\":\"Counted 36 units (-180)\",\"before\":216,\"after\":36,\"entered\":3,\"unit\":\"pack\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:31:32.308Z\"},{\"kind\":\"count\",\"summary\":\"Counted 216 units (+216)\",\"before\":0,\"after\":216,\"entered\":3,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:30:48.739Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 216 units (+213)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "25404754-fd43-4a8d-9981-f2c4b8c5a322",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN HAMBURGER CLASSIC 4\" GF IW — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "0758401",
+              "@stkuo": "EA",
+              "@stkup": 54.67,
+              "@stkqo": 48,
+              "@stknm": "BUN HAMBURGER CLASSIC 4\" GF IW",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:37:15.109Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 48 units (+46)\",\"before\":2,\"after\":48,\"entered\":48,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:37:15.109Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:31:18.246Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 48 units (+46)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4f2ec055-c8b2-47c1-8927-7252aa937c27",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN HOT DOG PLAIN 6IN 1.9 OZ — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7224429",
+              "@stkuo": "EA",
+              "@stkup": 38.89,
+              "@stkqo": 192,
+              "@stknm": "BUN HOT DOG PLAIN 6IN 1.9 OZ",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:37:21.366Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 192 units (+190)\",\"before\":2,\"after\":192,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:37:21.366Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (-286)\",\"before\":288,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:57.572Z\"},{\"kind\":\"count\",\"summary\":\"Counted 288 units (+288)\",\"before\":0,\"after\":288,\"entered\":3,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:32:05.049Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 192 units (+190)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ae43fc2e-dc96-41c7-a246-75e1841b93d2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BURGER PATTY BEYOND VEGAN — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4826164",
+              "@stkuo": "EA",
+              "@stkup": 96.4,
+              "@stkqo": 60,
+              "@stknm": "BURGER PATTY BEYOND VEGAN",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:37:39.668Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 60 units (+58)\",\"before\":2,\"after\":60,\"entered\":60,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:37:39.668Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:32:29.261Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 60 units (+58)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0f31b053-8df2-4ecd-aaf4-861ba514a932",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CLEANER PINE SOL CITRIC ACID FORMULA — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7303665",
+              "@stkuo": "EA",
+              "@stkup": 78.86,
+              "@stkqo": 4,
+              "@stknm": "CLEANER PINE SOL CITRIC ACID FORMULA",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:32:43.799Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 4 units (+4)\",\"before\":0,\"after\":4,\"entered\":4,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:32:43.799Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 4 units (+4)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0145669b-aee8-4737-a2df-52a78e81377c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "COCOA MIX HOT CHOCOLATE S/F .53Z — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4250775",
+              "@stkuo": "EA",
+              "@stkup": 70.24,
+              "@stkqo": 3,
+              "@stknm": "COCOA MIX HOT CHOCOLATE S/F .53Z",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:33:02.839Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 3 units (+3)\",\"before\":0,\"after\":3,\"entered\":3,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:02.839Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 3 units (+3)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0480b3a7-b759-4864-aaad-70af6271dd99",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CREAMER PC FR VANILLA ASEPTIC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7895626",
+              "@stkuo": "EA",
+              "@stkup": 33.85,
+              "@stkqo": 1,
+              "@stknm": "CREAMER PC FR VANILLA ASEPTIC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:33:13.056Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1 units (+1)\",\"before\":0,\"after\":1,\"entered\":1,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:13.056Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1 units (+1)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4365ec43-8a52-4f49-b706-aadbf50d93ec",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CREAMER PC HALF & HALF REAL ASEPTIC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "0358608",
+              "@stkuo": "EA",
+              "@stkup": 33.86,
+              "@stkqo": 1,
+              "@stknm": "CREAMER PC HALF & HALF REAL ASEPTIC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:33:22.916Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1 units (+1)\",\"before\":0,\"after\":1,\"entered\":1,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:33:22.916Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1 units (+1)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9279dbf7-a1ab-4ebb-b85c-e436bd7dd22c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CUP PAPER COLD 12OZ ONE EARTH — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7340642",
+              "@stkuo": "EA",
+              "@stkup": 98.04,
+              "@stkqo": 2000,
+              "@stknm": "CUP PAPER COLD 12OZ ONE EARTH",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:37:56.500Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2000 units (+1998)\",\"before\":2,\"after\":2000,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:37:56.500Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (-1998)\",\"before\":2000,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:35:01.918Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2000 units (+1998)\",\"before\":2,\"after\":2000,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:34:38.034Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units, no change\",\"before\":2,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:34:28.375Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (-1998)\",\"before\":2000,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:34:22.511Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2000 units (+2000)\",\"before\":0,\"after\":2000,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:34:16.897Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2000 units (+1998)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "834cebe0-2103-4bcf-9651-5281632cd74a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CUP PLA CLEAR 12Z — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7305165",
+              "@stkuo": "EA",
+              "@stkup": 142.81,
+              "@stkqo": 1000,
+              "@stknm": "CUP PLA CLEAR 12Z",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:37:52.243Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1000 units (+999)\",\"before\":1,\"after\":1000,\"entered\":1,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:37:52.243Z\"},{\"kind\":\"count\",\"summary\":\"Counted 1 units (+1)\",\"before\":0,\"after\":1,\"entered\":1,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:34:56.995Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1000 units (+999)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3f4ae93-9768-4608-beb9-77f0c3f94584",
+            "text": {
+              "ops": [
+                {
+                  "insert": "DETERGENT POT/PAN ENZYMATIC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7285186",
+              "@stkuo": "EA",
+              "@stkup": 69.34,
+              "@stkqo": 2,
+              "@stknm": "DETERGENT POT/PAN ENZYMATIC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:35:17.009Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:35:17.009Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units (+2)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d8988a48-7bbc-416a-8697-9905c0d97b76",
+            "text": {
+              "ops": [
+                {
+                  "insert": "EGGS WHOLE W/CITRIC ACID EASY CHILL — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2366607",
+              "@stkuo": "EA",
+              "@stkup": 98.23,
+              "@stkqo": 25,
+              "@stknm": "EGGS WHOLE W/CITRIC ACID EASY CHILL",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:38:14.301Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 25 units (+23)\",\"before\":2,\"after\":25,\"entered\":25,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:38:14.301Z\"},{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:35:43.924Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 25 units (+23)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "33f8ed21-fa9a-45f4-bbe2-9713e9435cd0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FOIL ALUMINUM SHEET 12X10.75 POP — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "5658939",
+              "@stkuo": "EA",
+              "@stkup": 275.59,
+              "@stkqo": 9,
+              "@stknm": "FOIL ALUMINUM SHEET 12X10.75 POP",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:36:05.389Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 9 units (+9)\",\"before\":0,\"after\":9,\"entered\":9,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:36:05.389Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 9 units (+9)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "752401f6-ef2b-4ecf-a41c-7b0b4b054fd1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FORK COMPOSTABLE PLA 6.5\" NATURAL HW — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7060383",
+              "@stkuo": "EA",
+              "@stkup": 56.52,
+              "@stkqo": 2000,
+              "@stknm": "FORK COMPOSTABLE PLA 6.5\" NATURAL HW",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:36:21.573Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2000 units (+2000)\",\"before\":0,\"after\":2000,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:36:21.573Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2000 units (+2000)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2db292af-2796-4154-bb19-0707cc77143c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FRANK ALL-BEEF 6\" 8:1 — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "1137728",
+              "@stkuo": "EA",
+              "@stkup": 69.74,
+              "@stkqo": 280,
+              "@stknm": "FRANK ALL-BEEF 6\" 8:1",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:39:38.665Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 280 units (+280)\",\"before\":0,\"after\":280,\"entered\":280,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:39:38.665Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 280 units (+280)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "16b6cc72-8c44-4358-b80d-91282c52ae2b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE NITRILE BLACK PF MEDIUM FS — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4685594",
+              "@stkuo": "EA",
+              "@stkup": 142.33,
+              "@stkqo": 10,
+              "@stknm": "GLOVE NITRILE BLACK PF MEDIUM FS",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:39:53.988Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 10 units (+10)\",\"before\":0,\"after\":10,\"entered\":10,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:39:53.988Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 10 units (+10)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9b15f0d4-3104-4c25-b4a9-7d54bc61f5eb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE NITRILE BLACK PF XLARGE FS — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4685621",
+              "@stkuo": "EA",
+              "@stkup": 142.5,
+              "@stkqo": 1,
+              "@stknm": "GLOVE NITRILE BLACK PF XLARGE FS",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:40:05.502Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1 units (+1)\",\"before\":0,\"after\":1,\"entered\":1,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:40:05.502Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1 units (+1)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f8fac6e5-a4e4-4f09-90fd-0b81a93da615",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE POLY HYBD STRCH CLR LRG — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "5081611",
+              "@stkuo": "EA",
+              "@stkup": 57.17,
+              "@stkqo": 13,
+              "@stknm": "GLOVE POLY HYBD STRCH CLR LRG",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:40:20.087Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 13 units (-12987)\",\"before\":13000,\"after\":13,\"entered\":13,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:40:20.087Z\"},{\"kind\":\"count\",\"summary\":\"Counted 13000 units (+13000)\",\"before\":0,\"after\":13000,\"entered\":13,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:40:13.723Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 13 units (-12987)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "97ec41f0-8e5a-4799-91e0-1518e96ffa57",
+            "text": {
+              "ops": [
+                {
+                  "insert": "KETCHUP PC PACKET FANCY FOIL — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "8747859",
+              "@stkuo": "EA",
+              "@stkup": 49.83,
+              "@stkqo": 2000,
+              "@stknm": "KETCHUP PC PACKET FANCY FOIL",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:40:44.857Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2000 units (+2000)\",\"before\":0,\"after\":2000,\"entered\":2000,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:40:44.857Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2000 units (+2000)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a63cf10-2e15-4159-932b-af9f431db12d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "LINER CAN 33G 33X39 CLEAR 1.1ML — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "5174727",
+              "@stkuo": "EA",
+              "@stkup": 124.94,
+              "@stkqo": 250,
+              "@stknm": "LINER CAN 33G 33X39 CLEAR 1.1ML",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:40:54.295Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 250 units (+250)\",\"before\":0,\"after\":250,\"entered\":1,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:40:54.295Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 250 units (+250)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "110fff0b-29b1-4cc7-ba4b-fe16bb7e8b6a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MAYONNAISE PC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2673855",
+              "@stkuo": "EA",
+              "@stkup": 43.7,
+              "@stkqo": 2,
+              "@stknm": "MAYONNAISE PC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:41:08.155Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:41:08.155Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units (+2)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a115651b-57aa-4323-b8f5-621a3cd4c882",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MUSTARD PC YELLOW SS PACKET HEINZ — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4006649",
+              "@stkuo": "EA",
+              "@stkup": 35.44,
+              "@stkqo": 1,
+              "@stknm": "MUSTARD PC YELLOW SS PACKET HEINZ",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:41:15.014Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1 units (+1)\",\"before\":0,\"after\":1,\"entered\":1,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:41:15.014Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1 units (+1)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "162f5e22-93b1-483f-b586-3592fa905b6b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "NAPKIN DINNER 14.5X14.5 FINESSE WHT — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "1975063",
+              "@stkuo": "EA",
+              "@stkup": 132.99,
+              "@stkqo": 1000,
+              "@stknm": "NAPKIN DINNER 14.5X14.5 FINESSE WHT",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:41:27.484Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1000 units (+1000)\",\"before\":0,\"after\":1000,\"entered\":1,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:41:27.484Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1000 units (+1000)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eea644ef-e59f-452e-92fd-8cb5a4c7e7f7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "PAN COATING VEGALENE PREMIUM AEROSOL NTF — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7374738",
+              "@stkuo": "EA",
+              "@stkup": 46.03,
+              "@stkqo": 2,
+              "@stknm": "PAN COATING VEGALENE PREMIUM AEROSOL NTF",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:41:42.319Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:41:42.319Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units (+2)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6dafff6e-144d-4e1a-8740-ec3ecaee0c25",
+            "text": {
+              "ops": [
+                {
+                  "insert": "PORK SHOULDER KALUA STYLE — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7080229",
+              "@stkuo": "EA",
+              "@stkup": 4.91,
+              "@stkqo": 20,
+              "@stknm": "PORK SHOULDER KALUA STYLE",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:42:20.143Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 20 units (+20)\",\"before\":0,\"after\":20,\"entered\":20,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:42:20.143Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 20 units (+20)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "26a2f0db-270f-4e1c-89bd-a1b567138d9d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "RELISH PC SWEET PICKLE — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4541280",
+              "@stkuo": "EA",
+              "@stkup": 34.2,
+              "@stkqo": 3,
+              "@stknm": "RELISH PC SWEET PICKLE",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:42:29.104Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 3 units (+3)\",\"before\":0,\"after\":3,\"entered\":3,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:42:29.104Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 3 units (+3)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d24b2292-eeba-4442-84c6-bca17ed066ed",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SALAD POTATO BEST FOODS — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7301022",
+              "@stkuo": "EA",
+              "@stkup": 147.66,
+              "@stkqo": 24,
+              "@stknm": "SALAD POTATO BEST FOODS",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:42:50.470Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 24 units (+24)\",\"before\":0,\"after\":24,\"entered\":24,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:42:50.470Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 24 units (+24)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7679fda2-b5bd-4bf9-8be8-167a3d272b11",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SALAD THREE BEAN MARINATED FANCY — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4000782",
+              "@stkuo": "EA",
+              "@stkup": 88.12,
+              "@stkqo": 10,
+              "@stknm": "SALAD THREE BEAN MARINATED FANCY",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:00.748Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 10 units (+10)\",\"before\":0,\"after\":10,\"entered\":10,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:00.748Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 10 units (+10)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b47414e4-5763-409b-b6e0-e44743a86296",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUCE BBQ ORIGINAL — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "3712668",
+              "@stkuo": "EA",
+              "@stkup": 129,
+              "@stkqo": 4,
+              "@stknm": "SAUCE BBQ ORIGINAL",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:10.862Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 4 units (+4)\",\"before\":0,\"after\":4,\"entered\":4,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:10.862Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 4 units (+4)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e74164ae-0b77-402f-b6f8-725b95f2efa9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUCE HOT CHOLULA (GLASS) — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7198375",
+              "@stkuo": "EA",
+              "@stkup": 95.4,
+              "@stkqo": 10,
+              "@stknm": "SAUCE HOT CHOLULA (GLASS)",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:23.897Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 10 units (+10)\",\"before\":0,\"after\":10,\"entered\":10,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:23.897Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 10 units (+10)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9bdf4d85-73bb-42a9-8aea-48093e85b49d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUSAGE PORK LINK 0.8Z CKD SKNLS — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2035004",
+              "@stkuo": "EA",
+              "@stkup": 61.83,
+              "@stkqo": 3,
+              "@stknm": "SAUSAGE PORK LINK 0.8Z CKD SKNLS",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:36.294Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 3 units (+3)\",\"before\":0,\"after\":3,\"entered\":3,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:36.294Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 3 units (+3)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7d27072-e196-4488-8d8a-4c36555e2c5d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SHOYU PC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7338681",
+              "@stkuo": "EA",
+              "@stkup": 24.69,
+              "@stkqo": 1000,
+              "@stknm": "SHOYU PC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:40.742Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 1000 units (+1000)\",\"before\":0,\"after\":1000,\"entered\":2,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:40.742Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 1000 units (+1000)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5b85bf40-2e0e-4f73-8cc3-1a7a186dd702",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SOAP HAND ADVANCED AB CLN/SMTH — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "5026234",
+              "@stkuo": "EA",
+              "@stkup": 238.37,
+              "@stkqo": 2,
+              "@stknm": "SOAP HAND ADVANCED AB CLN/SMTH",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:50.180Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:50.180Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units (+2)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a422dade-6dac-4450-bc63-ffe58ae4b453",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STIRRER WOOD COFFEE 7.5\" — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "2104998",
+              "@stkuo": "EA",
+              "@stkup": 61.14,
+              "@stkqo": 5,
+              "@stknm": "STIRRER WOOD COFFEE 7.5\"",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:43:59.395Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 5 units (+5)\",\"before\":0,\"after\":5,\"entered\":5,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:43:59.395Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 5 units (+5)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "92e78437-acca-4d48-a280-d521a759e827",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SUGAR PC — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4000899",
+              "@stkuo": "EA",
+              "@stkup": 20.63,
+              "@stkqo": 2,
+              "@stknm": "SUGAR PC",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:44:14.466Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 2 units (+2)\",\"before\":0,\"after\":2,\"entered\":2,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:44:14.466Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 2 units (+2)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d5eff1d6-52ce-4725-ba06-bfe14ddc5da3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "4046330",
+              "@stkuo": "EA",
+              "@stkup": 0,
+              "@stkqo": 10,
+              "@stknm": "TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:44:24.347Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 10 units (+10)\",\"before\":0,\"after\":10,\"entered\":10,\"unit\":\"each\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:44:24.347Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 10 units (+10)"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e914725c-12bc-4a60-9ae8-b4e9c4ac12a0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "TISSUE TOILET 2P 3.75 WRPD WHT — Shared Storage"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@stklc": {
+                "type": "Select",
+                "optionId": "opt-warehouse"
+              },
+              "@stksk": "7267473",
+              "@stkuo": "EA",
+              "@stkup": 171.33,
+              "@stkqo": 44000,
+              "@stknm": "TISSUE TOILET 2P 3.75 WRPD WHT",
+              "@stkcb": "Crew member",
+              "@stkcc": "2026-11-13T19:44:36.757Z",
+              "@stkcf": "[{\"kind\":\"count\",\"summary\":\"Counted 44000 units (+44000)\",\"before\":0,\"after\":44000,\"entered\":1,\"unit\":\"case\",\"by\":\"Crew member\",\"at\":\"2026-11-13T19:44:36.757Z\"}]",
+              "@stkcs": {
+                "type": "Select",
+                "optionId": "opt-nothr"
+              },
+              "@stkct": "Counted 44000 units (+44000)"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z"
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV"
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk"
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs"
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw"
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy"
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz"
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV"
+          },
+          "3410d28f-89c4-4bd4-af0f-a9b219a6f500": {
+            "id": "3410d28f-89c4-4bd4-af0f-a9b219a6f500",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "697e4c28-4f4e-45d2-92ca-c094b94fcac8": {
+            "id": "697e4c28-4f4e-45d2-92ca-c094b94fcac8",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "c9b9b6f7-9b26-4fcc-a6b4-bc851f5caa59": {
+            "id": "c9b9b6f7-9b26-4fcc-a6b4-bc851f5caa59",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "48da891b-2a9a-4620-b091-803d55ef6f46": {
+            "id": "48da891b-2a9a-4620-b091-803d55ef6f46",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "37ed2099-ceeb-4300-b7b8-e881d71eb42c": {
+            "id": "37ed2099-ceeb-4300-b7b8-e881d71eb42c",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "c2e316b5-712d-44b0-8bcf-1d3b4bb77d42": {
+            "id": "c2e316b5-712d-44b0-8bcf-1d3b4bb77d42",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "4ebeb810-663e-44b4-ba65-951e9b91bb47": {
+            "id": "4ebeb810-663e-44b4-ba65-951e9b91bb47",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "01d34394-c830-4243-b794-0afce3998d3a": {
+            "id": "01d34394-c830-4243-b794-0afce3998d3a",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "56b8b8c4-0789-4d9b-9e2d-2740cb1878ba": {
+            "id": "56b8b8c4-0789-4d9b-9e2d-2740cb1878ba",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "9773515d-af24-47f7-902f-226276f2d415": {
+            "id": "9773515d-af24-47f7-902f-226276f2d415",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "28d118c2-3f53-4312-bd8f-1ed9a2534793": {
+            "id": "28d118c2-3f53-4312-bd8f-1ed9a2534793",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "cb4b1378-0b40-4b5f-bc89-7eaae3081e5e": {
+            "id": "cb4b1378-0b40-4b5f-bc89-7eaae3081e5e",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "19420b0d-5966-487a-a405-80b45289b56c": {
+            "id": "19420b0d-5966-487a-a405-80b45289b56c",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "a042c60d-c9d1-42cb-9382-b7e8721a6424": {
+            "id": "a042c60d-c9d1-42cb-9382-b7e8721a6424",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "2185ed89-44f8-4ec6-9b58-4046aec3fa65": {
+            "id": "2185ed89-44f8-4ec6-9b58-4046aec3fa65",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "fdc2231e-098d-4c39-aac5-a2b63c644f0d": {
+            "id": "fdc2231e-098d-4c39-aac5-a2b63c644f0d",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "dff0cccd-c8c0-4c18-b824-0605e66dc9ff": {
+            "id": "dff0cccd-c8c0-4c18-b824-0605e66dc9ff",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "70949de4-3ff2-47d2-94fe-1cd3946e87ec": {
+            "id": "70949de4-3ff2-47d2-94fe-1cd3946e87ec",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z"
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV"
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk"
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs"
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw"
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy"
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz"
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV"
+          },
+          "5ceb1826-9dfd-4fb6-9dc3-2f28ca512d5a": {
+            "id": "5ceb1826-9dfd-4fb6-9dc3-2f28ca512d5a",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "59789c50-d0af-411f-9227-babe67b3d561": {
+            "id": "59789c50-d0af-411f-9227-babe67b3d561",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "8f088956-b365-46ce-b3a4-a5c397ca09d9": {
+            "id": "8f088956-b365-46ce-b3a4-a5c397ca09d9",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "699c91ed-352b-41ea-bbed-561638a1e031": {
+            "id": "699c91ed-352b-41ea-bbed-561638a1e031",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "d75ed968-f83b-4a9b-9643-cf2d32f605f8": {
+            "id": "d75ed968-f83b-4a9b-9643-cf2d32f605f8",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "cf62c32e-c4fa-4fb6-8112-47ecd5773256": {
+            "id": "cf62c32e-c4fa-4fb6-8112-47ecd5773256",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "c5b342b8-e4f6-487f-b292-da143209885a": {
+            "id": "c5b342b8-e4f6-487f-b292-da143209885a",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "52961463-6ebd-4d47-ac60-ea445b034436": {
+            "id": "52961463-6ebd-4d47-ac60-ea445b034436",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "d626eccf-3ace-47c1-b8e4-9f25564f9e54": {
+            "id": "d626eccf-3ace-47c1-b8e4-9f25564f9e54",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "5c3e236f-7e16-46b8-b774-75ee628f2ba6": {
+            "id": "5c3e236f-7e16-46b8-b774-75ee628f2ba6",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "058ac65c-8dd1-477d-b97a-595ee1b84c56": {
+            "id": "058ac65c-8dd1-477d-b97a-595ee1b84c56",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "0d2438e1-c168-4250-b7e7-af16cc24d886": {
+            "id": "0d2438e1-c168-4250-b7e7-af16cc24d886",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "5ef15df5-a1bc-4abe-a725-3cfbc488de68": {
+            "id": "5ef15df5-a1bc-4abe-a725-3cfbc488de68",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "e8947487-d02a-4d8f-98f3-87b59f189d12": {
+            "id": "e8947487-d02a-4d8f-98f3-87b59f189d12",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "62515af6-e234-4681-9f22-7836cdc6e1bd": {
+            "id": "62515af6-e234-4681-9f22-7836cdc6e1bd",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "2f5dd5c2-e2ee-4f00-9dbb-ef3de4a41ab1": {
+            "id": "2f5dd5c2-e2ee-4f00-9dbb-ef3de4a41ab1",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "f96324cc-bdc1-4060-81c0-a930a5bd7ad9": {
+            "id": "f96324cc-bdc1-4060-81c0-a930a5bd7ad9",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "7a475706-9fd4-4d25-8a67-63e5174c26d6": {
+            "id": "7a475706-9fd4-4d25-8a67-63e5174c26d6",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z"
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV"
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk"
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs"
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw"
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy"
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz"
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV"
+          },
+          "5aaa6f2a-70de-4b13-bc64-1147af55d2c2": {
+            "id": "5aaa6f2a-70de-4b13-bc64-1147af55d2c2",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "42a96fc7-ad46-4b88-9a96-aaab114fad64": {
+            "id": "42a96fc7-ad46-4b88-9a96-aaab114fad64",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "1824b519-3aaa-4b9e-85c4-f89fc51f441a": {
+            "id": "1824b519-3aaa-4b9e-85c4-f89fc51f441a",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "057e7e4e-4db5-4b1b-81e5-169de38ceb1f": {
+            "id": "057e7e4e-4db5-4b1b-81e5-169de38ceb1f",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "a108386b-4adf-411b-9c59-725a64340019": {
+            "id": "a108386b-4adf-411b-9c59-725a64340019",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "67a11f2a-a432-4c5a-85fe-812295e5efbf": {
+            "id": "67a11f2a-a432-4c5a-85fe-812295e5efbf",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "77d4b5cc-1e3d-4705-a63d-164447512a40": {
+            "id": "77d4b5cc-1e3d-4705-a63d-164447512a40",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "b1c42f02-7284-4cf9-bd64-d806b1dd49ad": {
+            "id": "b1c42f02-7284-4cf9-bd64-d806b1dd49ad",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "4aab8c1c-5c11-4d19-ab3f-3bb1d22214cf": {
+            "id": "4aab8c1c-5c11-4d19-ab3f-3bb1d22214cf",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "4bce55bc-49d2-42ad-a35d-8f88ab31cb3a": {
+            "id": "4bce55bc-49d2-42ad-a35d-8f88ab31cb3a",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "d97b9b26-5ded-48d6-9f4e-f533546f59b2": {
+            "id": "d97b9b26-5ded-48d6-9f4e-f533546f59b2",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "5e8cf824-830f-4ca1-914c-ce8fc818b051": {
+            "id": "5e8cf824-830f-4ca1-914c-ce8fc818b051",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "88b6a4f8-6621-44f2-b5b2-f1e199b802ca": {
+            "id": "88b6a4f8-6621-44f2-b5b2-f1e199b802ca",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "1391cf68-9299-40c6-b334-21ccc8ac8223": {
+            "id": "1391cf68-9299-40c6-b334-21ccc8ac8223",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "2cc44eb1-8ece-45c7-8ca7-dbb5a78e0aff": {
+            "id": "2cc44eb1-8ece-45c7-8ca7-dbb5a78e0aff",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "e578e5ad-31e6-4f99-b603-526abd3d6e02": {
+            "id": "e578e5ad-31e6-4f99-b603-526abd3d6e02",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "18bf9ff8-81d6-426c-95fc-a70b4d0ee3d0": {
+            "id": "18bf9ff8-81d6-426c-95fc-a70b4d0ee3d0",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "1c6ad9cf-d1ef-4ed3-bb44-1d49d5766e5a": {
+            "id": "1c6ad9cf-d1ef-4ed3-bb44-1d49d5766e5a",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z"
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV"
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk"
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs"
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw"
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy"
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz"
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV"
+          },
+          "53b6437a-65ee-4e90-840f-2272e85b09f7": {
+            "id": "53b6437a-65ee-4e90-840f-2272e85b09f7",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "b2f5a456-5275-44f9-a629-4aa8da1b99d8": {
+            "id": "b2f5a456-5275-44f9-a629-4aa8da1b99d8",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "5920b25e-ac66-4f95-bc08-9301d01d76ff": {
+            "id": "5920b25e-ac66-4f95-bc08-9301d01d76ff",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "61d1e909-2301-4428-bb4c-e8a4ac491f0d": {
+            "id": "61d1e909-2301-4428-bb4c-e8a4ac491f0d",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "22f8a8a3-e1f6-41ce-a2d1-4b991de1caa4": {
+            "id": "22f8a8a3-e1f6-41ce-a2d1-4b991de1caa4",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "a00cf00b-8a52-459e-b878-cecc814edbe8": {
+            "id": "a00cf00b-8a52-459e-b878-cecc814edbe8",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "cf22162f-f750-4ed6-809c-e2881802c91a": {
+            "id": "cf22162f-f750-4ed6-809c-e2881802c91a",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "58fe0227-c669-4b25-ad0c-ea7ad5f466e6": {
+            "id": "58fe0227-c669-4b25-ad0c-ea7ad5f466e6",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "8e02abb6-06b1-4414-adf7-751ff44be8a3": {
+            "id": "8e02abb6-06b1-4414-adf7-751ff44be8a3",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "40ec2894-fe79-4ede-a5ac-74fb90a3ff61": {
+            "id": "40ec2894-fe79-4ede-a5ac-74fb90a3ff61",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "fb4c2491-5e16-4977-acf6-ee2a9b7c1af0": {
+            "id": "fb4c2491-5e16-4977-acf6-ee2a9b7c1af0",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "7705cbe8-7c82-4d7b-a9b2-24687820307e": {
+            "id": "7705cbe8-7c82-4d7b-a9b2-24687820307e",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "e6c9a890-ac63-454b-9088-d0dec266b770": {
+            "id": "e6c9a890-ac63-454b-9088-d0dec266b770",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "783c698a-229b-4564-860f-e7c042f02609": {
+            "id": "783c698a-229b-4564-860f-e7c042f02609",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "158c3198-d8ba-4218-a9d5-fc340f8720e0": {
+            "id": "158c3198-d8ba-4218-a9d5-fc340f8720e0",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "19437e30-f9b7-4585-b346-ec41fceda5fa": {
+            "id": "19437e30-f9b7-4585-b346-ec41fceda5fa",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "c2c43589-51b9-4b14-9e50-4e35fd61ef2d": {
+            "id": "c2c43589-51b9-4b14-9e50-4e35fd61ef2d",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "88008421-50a4-4b70-93ad-9093ff4fbb2e": {
+            "id": "88008421-50a4-4b70-93ad-9093ff4fbb2e",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "ad7ecc95-6f46-4b44-b4d2-0c3d656a4ff3": {
+            "id": "ad7ecc95-6f46-4b44-b4d2-0c3d656a4ff3",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "9f999c74-22f1-420f-a4e9-24d24264360e": {
+            "id": "9f999c74-22f1-420f-a4e9-24d24264360e",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "992d525e-29f1-49d5-aa60-1088eaebe2bd": {
+            "id": "992d525e-29f1-49d5-aa60-1088eaebe2bd",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "db1ef803-9291-47d0-8f3d-8e4217bb8fb7": {
+            "id": "db1ef803-9291-47d0-8f3d-8e4217bb8fb7",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "57abe62a-796f-4d6e-8c6b-b07e8d66e2f7": {
+            "id": "57abe62a-796f-4d6e-8c6b-b07e8d66e2f7",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "92827739-ed26-4f21-a636-d6c5a42fc1ea": {
+            "id": "92827739-ed26-4f21-a636-d6c5a42fc1ea",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "a9d8544f-3b20-4355-912d-b8dd1e0d0af3": {
+            "id": "a9d8544f-3b20-4355-912d-b8dd1e0d0af3",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "8fa5b2b1-de17-4b43-a2e3-c26de27cb3a4": {
+            "id": "8fa5b2b1-de17-4b43-a2e3-c26de27cb3a4",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "47cde42a-0498-4ece-97b0-b43ab94c90a8": {
+            "id": "47cde42a-0498-4ece-97b0-b43ab94c90a8",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "8dce342f-e402-41ee-83e4-87c6b4c0dbf2": {
+            "id": "8dce342f-e402-41ee-83e4-87c6b4c0dbf2",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "5b640829-b337-453d-9f58-5f4293a4d5db": {
+            "id": "5b640829-b337-453d-9f58-5f4293a4d5db",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "5fe5cc3e-ebe0-454b-be4d-19dce74e0746": {
+            "id": "5fe5cc3e-ebe0-454b-be4d-19dce74e0746",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "ff57d287-3d83-4a20-b9e5-d8f3d22c5e00": {
+            "id": "ff57d287-3d83-4a20-b9e5-d8f3d22c5e00",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "64df5e70-e78f-49e7-93cf-48814b3994fa": {
+            "id": "64df5e70-e78f-49e7-93cf-48814b3994fa",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "4cb17e72-6f34-43fa-b9bc-c439064d4ee1": {
+            "id": "4cb17e72-6f34-43fa-b9bc-c439064d4ee1",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "f760eac9-0a67-43ab-850e-039443a95a50": {
+            "id": "f760eac9-0a67-43ab-850e-039443a95a50",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "21acff94-cb95-4d7d-af9c-ea682072206a": {
+            "id": "21acff94-cb95-4d7d-af9c-ea682072206a",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "156caa01-ee37-4a53-ab9f-7fc2831341f4": {
+            "id": "156caa01-ee37-4a53-ab9f-7fc2831341f4",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@stknm": {
+            "id": "/attributes/@stknm",
+            "fieldPath": "/attributes/@stknm",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@stksk": {
+            "id": "/attributes/@stksk",
+            "fieldPath": "/attributes/@stksk",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@stkuo": {
+            "id": "/attributes/@stkuo",
+            "fieldPath": "/attributes/@stkuo",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@stkqo": {
+            "id": "/attributes/@stkqo",
+            "fieldPath": "/attributes/@stkqo",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@stkup": {
+            "id": "/attributes/@stkup",
+            "fieldPath": "/attributes/@stkup",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@stkve": {
+            "id": "/attributes/@stkve",
+            "fieldPath": "/attributes/@stkve",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@stkdt": {
+            "id": "/attributes/@stkdt",
+            "fieldPath": "/attributes/@stkdt",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@stkdi": {
+            "id": "/attributes/@stkdi",
+            "fieldPath": "/attributes/@stkdi",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "8d5a23ef-6f1a-4d5a-88ab-62b789d689a1": {
+            "id": "8d5a23ef-6f1a-4d5a-88ab-62b789d689a1",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "zzk"
+          },
+          "a90880be-3897-4e23-b6f4-740ed0dbc420": {
+            "id": "a90880be-3897-4e23-b6f4-740ed0dbc420",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zzs"
+          },
+          "2a307ec6-a7de-42f9-b370-d48ef0087d2b": {
+            "id": "2a307ec6-a7de-42f9-b370-d48ef0087d2b",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zzw"
+          },
+          "49c8c448-5a43-4afd-9c18-a9a9a495a582": {
+            "id": "49c8c448-5a43-4afd-9c18-a9a9a495a582",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zzy"
+          },
+          "a9fbd3b8-51be-4c97-b72e-0f14d59a10d3": {
+            "id": "a9fbd3b8-51be-4c97-b72e-0f14d59a10d3",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zzz"
+          },
+          "71edbda8-37ce-4951-a4fd-e656cf740358": {
+            "id": "71edbda8-37ce-4951-a4fd-e656cf740358",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zzzV"
+          },
+          "f3341f19-6ebe-4733-bba6-7c1ee7e7f7de": {
+            "id": "f3341f19-6ebe-4733-bba6-7c1ee7e7f7de",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zzzk"
+          },
+          "77bdd276-ad60-461c-bb1d-fb06ffa23050": {
+            "id": "77bdd276-ad60-461c-bb1d-fb06ffa23050",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzzs"
+          },
+          "f882e571-49d9-476e-b2b5-376d67437c4a": {
+            "id": "f882e571-49d9-476e-b2b5-376d67437c4a",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzzw"
+          },
+          "abcb4cdb-35e4-4a91-9576-ae880495334e": {
+            "id": "abcb4cdb-35e4-4a91-9576-ae880495334e",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzzy"
+          },
+          "f46c3939-1638-484b-8194-80e967a52003": {
+            "id": "f46c3939-1638-484b-8194-80e967a52003",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzzz"
+          },
+          "62de077c-5342-4ca2-8f89-781e0a119ea4": {
+            "id": "62de077c-5342-4ca2-8f89-781e0a119ea4",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzzzV"
+          },
+          "8a470dc4-a770-4a37-b7b6-df28cdb2239b": {
+            "id": "8a470dc4-a770-4a37-b7b6-df28cdb2239b",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzzzk"
+          },
+          "693a1160-5de2-4b2b-8eb1-9a6b4da76325": {
+            "id": "693a1160-5de2-4b2b-8eb1-9a6b4da76325",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzzs"
+          },
+          "e9c5b6f9-7138-4b41-b419-679f1de65418": {
+            "id": "e9c5b6f9-7138-4b41-b419-679f1de65418",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzzw"
+          },
+          "b8a0e412-48db-491c-bfb9-f1df010979a7": {
+            "id": "b8a0e412-48db-491c-bfb9-f1df010979a7",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzzy"
+          },
+          "ca6e2126-ede8-4f55-a4db-02a6e4ea9387": {
+            "id": "ca6e2126-ede8-4f55-a4db-02a6e4ea9387",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzzz"
+          },
+          "2529d68c-391b-45ae-b516-d7ad8d645ce8": {
+            "id": "2529d68c-391b-45ae-b516-d7ad8d645ce8",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzzzV"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "6af6471d-e3c0-42ec-b4bd-852502574d53": {
+            "id": "6af6471d-e3c0-42ec-b4bd-852502574d53",
+            "fieldPath": "/attributes/@stkrc",
+            "rank": "z"
+          },
+          "c57a1d59-cc94-4ec2-b7fb-a2ae3bd63101": {
+            "id": "c57a1d59-cc94-4ec2-b7fb-a2ae3bd63101",
+            "fieldPath": "/attributes/@stklc",
+            "rank": "zV"
+          },
+          "d7b01311-e1eb-47b5-a96b-08e18604c098": {
+            "id": "d7b01311-e1eb-47b5-a96b-08e18604c098",
+            "fieldPath": "/attributes/@stkcc",
+            "rank": "zk"
+          },
+          "38af6404-021c-4631-85a2-80465cb351ef": {
+            "id": "38af6404-021c-4631-85a2-80465cb351ef",
+            "fieldPath": "/attributes/@stkcb",
+            "rank": "zs"
+          },
+          "b2f6c539-383f-4868-b690-17bab56da53a": {
+            "id": "b2f6c539-383f-4868-b690-17bab56da53a",
+            "fieldPath": "/attributes/@stkct",
+            "rank": "zw"
+          },
+          "fa0afbf8-7bbd-441a-8271-a54b9a15a410": {
+            "id": "fa0afbf8-7bbd-441a-8271-a54b9a15a410",
+            "fieldPath": "/attributes/@stkcf",
+            "rank": "zy"
+          },
+          "7d4d79b5-00c3-488a-a321-73111280fbb7": {
+            "id": "7d4d79b5-00c3-488a-a321-73111280fbb7",
+            "fieldPath": "/attributes/@stkuh",
+            "rank": "zz"
+          },
+          "43d66504-21f1-4566-b374-f331105099f1": {
+            "id": "43d66504-21f1-4566-b374-f331105099f1",
+            "fieldPath": "/attributes/@stkuc",
+            "rank": "zzV"
+          },
+          "8e25e553-1526-4323-a90f-439916beaf5f": {
+            "id": "8e25e553-1526-4323-a90f-439916beaf5f",
+            "fieldPath": "/attributes/@stkut",
+            "rank": "zzk"
+          },
+          "7d055b8e-de6c-4326-9742-706f4f23ffbb": {
+            "id": "7d055b8e-de6c-4326-9742-706f4f23ffbb",
+            "fieldPath": "/attributes/@stkro",
+            "rank": "zzs"
+          },
+          "9ccdbd1d-d4de-46ba-a349-8159032b7553": {
+            "id": "9ccdbd1d-d4de-46ba-a349-8159032b7553",
+            "fieldPath": "/attributes/@stkrd",
+            "rank": "zzw"
+          },
+          "084be3cb-58a9-469b-b1e2-ede342ab7fe3": {
+            "id": "084be3cb-58a9-469b-b1e2-ede342ab7fe3",
+            "fieldPath": "/attributes/@stkex",
+            "rank": "zzy"
+          },
+          "2d9ba30a-5ca9-4bc9-873e-a9b045362542": {
+            "id": "2d9ba30a-5ca9-4bc9-873e-a9b045362542",
+            "fieldPath": "/attributes/@stkcs",
+            "rank": "zzz"
+          },
+          "87c2fde3-5522-4049-8f99-586e4c87bba8": {
+            "id": "87c2fde3-5522-4049-8f99-586e4c87bba8",
+            "fieldPath": "/attributes/@stkmn",
+            "rank": "zzzV"
+          },
+          "32d931d9-ffca-4179-b9e9-2d6eedd0f266": {
+            "id": "32d931d9-ffca-4179-b9e9-2d6eedd0f266",
+            "fieldPath": "/attributes/@stklt",
+            "rank": "zzzk"
+          },
+          "59a48567-468c-4d52-8af9-b1bb5f0e8b9a": {
+            "id": "59a48567-468c-4d52-8af9-b1bb5f0e8b9a",
+            "fieldPath": "/attributes/@stkmo",
+            "rank": "zzzs"
+          },
+          "cb80d765-51c6-4c17-ab73-2e510dd8ab1a": {
+            "id": "cb80d765-51c6-4c17-ab73-2e510dd8ab1a",
+            "fieldPath": "/attributes/@stkdr",
+            "rank": "zzzw"
+          },
+          "10876869-638b-4a52-baab-1e908de53e77": {
+            "id": "10876869-638b-4a52-baab-1e908de53e77",
+            "fieldPath": "/attributes/@stksc",
+            "rank": "zzzy"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@stklc": {
+        "type": "Select",
+        "displayName": "Location",
+        "options": {
+          "opt-calypso": {
+            "id": "opt-calypso",
+            "name": "Calypso",
+            "color": "#00a8c6",
+            "rank": "0"
+          },
+          "opt-malolo": {
+            "id": "opt-malolo",
+            "name": "Malolo",
+            "color": "#2563eb",
+            "rank": "1"
+          },
+          "opt-quicksilver": {
+            "id": "opt-quicksilver",
+            "name": "QuickSilver",
+            "color": "#7c3aed",
+            "rank": "2"
+          },
+          "opt-warehouse": {
+            "id": "opt-warehouse",
+            "name": "Shared Storage",
+            "color": "#d97706",
+            "rank": "3"
+          },
+          "opt-unassigned": {
+            "id": "opt-unassigned",
+            "name": "Stock Pool (Unassigned)",
+            "color": "#6b7280",
+            "rank": "4"
+          }
+        }
+      },
+      "@stksk": {
+        "type": "string",
+        "displayName": "SKU"
+      },
+      "@stkuo": {
+        "type": "string",
+        "displayName": "Unit of Measure"
+      },
+      "@stkup": {
+        "type": "number",
+        "displayName": "Last Unit Cost",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@stkro": {
+        "type": "number",
+        "displayName": "Reorder Point",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkqo": {
+        "type": "number",
+        "displayName": "Quantity On Hand",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stknm": {
+        "type": "string",
+        "displayName": "Item Name"
+      },
+      "@stkut": {
+        "type": "string",
+        "displayName": "Usage History (JSON)"
+      },
+      "@stkcb": {
+        "type": "string",
+        "displayName": "Counted By"
+      },
+      "@stkcc": {
+        "type": "string",
+        "displayName": "Last Counted At (HST)"
+      },
+      "@stkmn": {
+        "type": "number",
+        "displayName": "Minimum Stock",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkmo": {
+        "type": "number",
+        "displayName": "Order Multiple",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkcf": {
+        "type": "string",
+        "displayName": "Count History (JSON)"
+      },
+      "@stkdi": {
+        "type": "string",
+        "displayName": "Last Document ID"
+      },
+      "@stklt": {
+        "type": "number",
+        "displayName": "Lead Time Days",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkuc": {
+        "type": "string",
+        "displayName": "Last Used For"
+      },
+      "@stkdr": {
+        "type": "number",
+        "displayName": "Days of Cover",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkve": {
+        "type": "string",
+        "displayName": "Last Vendor"
+      },
+      "@stksc": {
+        "type": "number",
+        "displayName": "Last Suggested Order",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@stkcs": {
+        "type": "Select",
+        "displayName": "Stock Status",
+        "options": {
+          "opt-ok": {
+            "id": "opt-ok",
+            "name": "In Stock",
+            "color": "#16a34a",
+            "rank": "0"
+          },
+          "opt-low": {
+            "id": "opt-low",
+            "name": "Low",
+            "color": "#d97706",
+            "rank": "1"
+          },
+          "opt-out": {
+            "id": "opt-out",
+            "name": "Out of Stock",
+            "color": "#dc2626",
+            "rank": "2"
+          },
+          "opt-nothr": {
+            "id": "opt-nothr",
+            "name": "No Threshold Set",
+            "color": "#6b7280",
+            "rank": "3"
+          }
+        }
+      },
+      "@stkdt": {
+        "type": "string",
+        "displayName": "Last Received At (HST)"
+      },
+      "@stkrc": {
+        "type": "string",
+        "displayName": "Last Receiving Record ID"
+      },
+      "@stkct": {
+        "type": "string",
+        "displayName": "Last Count Summary"
+      },
+      "@stkrd": {
+        "type": "string",
+        "displayName": "Reorder Note"
+      },
+      "@stkex": {
+        "type": "number",
+        "displayName": "Extended Value",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@stkuh": {
+        "type": "string",
+        "displayName": "Last Used At (HST)"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔌"
+    }
+  }
+}

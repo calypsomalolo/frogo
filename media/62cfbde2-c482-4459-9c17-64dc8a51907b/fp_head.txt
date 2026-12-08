@@ -1,0 +1,5 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { AlertTriangle, ArrowLeft, Battery, Calendar, ChevronRight, ClipboardList, Clock3, Droplets, FileText, Fuel, Gauge, LifeBuoy, ShipWheel, Thermometer, Users, Wrench, Zap } from 'lucide-react';
+import { useIsMobile } from '@/hooks/use-mobile';
+import { MobileCollapsibleSection } from '@/components/MobileCollapsibleSection';
+import

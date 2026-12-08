@@ -1,0 +1,47 @@
+{
+  "version": "2",
+  "flowTitle": "Monthly Logbook - New Month Created",
+  "trigger": {
+    "valid": true,
+    "displayName": "1st of Every Month",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.monthly",
+      "input": {
+        "timezone": "Pacific/Honolulu",
+        "timeOfDay": "9:00 AM",
+        "dayOfMonth": "1"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "valid": false,
+      "displayName": "Create Monthly Log Entry",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "content": "{{ trigger[\"triggerTime\"] }} - Monthly Logbook",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "2e5UoXGq1epAiPJp"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "2e5UoXGq1epAiPJp": {
+      "id": "2e5UoXGq1epAiPJp",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

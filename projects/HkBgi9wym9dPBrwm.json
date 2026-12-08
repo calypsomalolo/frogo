@@ -1,0 +1,423 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "e8b2aff5-391b-4374-ac53-a0ed04338df2",
+        "text": {
+          "ops": [
+            {
+              "insert": "Frogo OS — Mobile vs Desktop Design Rules"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0001-4000-b001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Scope Rule",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-b001-000000000010",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All changes default to MOBILE only (MobileDashboard.tsx + mobile components)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0001-4000-b001-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Never touch desktop/admin dashboard (App.tsx main desktop views) unless user says 'desktop/admin version'",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0002-4000-b001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mobile App — Crew & Captain Operations",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0002-4000-b001-000000000010",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Purpose: Daily crew ops, captain tools, safety checks, crew schedule, fleet status, trip readiness, guest support, Ask Frogo",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0002-4000-b001-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "NO: revenue tab, analytics charts, financial KPIs, admin-heavy tools",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0002-4000-b001-000000000012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Design: simple, large touch-friendly buttons, fast crew/captain access, dark maritime Frogo OS theme",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0002-4000-b001-000000000013",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Homebase calendar & roster sync: visible only where needed",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0003-4000-b001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Desktop/Admin Dashboard — Off Limits by Default",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0003-4000-b001-000000000010",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Purpose: Full business dashboard, analytics, revenue, reports, admin controls, agent mgmt, knowledge base, automations, company settings",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0003-4000-b001-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "DO NOT modify unless user explicitly says 'desktop/admin version'",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-0004-4000-b001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Key Mobile Files",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0004-4000-b001-000000000010",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/components/MobileDashboard.tsx — main mobile experience",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0004-4000-b001-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "src/components/CrewCalendar.tsx — crew calendar",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-0004-4000-b001-000000000012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Other mobile components in src/components/",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔌"
+    }
+  }
+}

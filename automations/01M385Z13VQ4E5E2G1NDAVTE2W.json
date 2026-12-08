@@ -1,0 +1,161 @@
+{
+  "version": "2",
+  "flowTitle": "Manifest Check-In: Read Passenger Manifest",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "description": "Input for filename"
+          },
+          "documentUrl": {
+            "type": "string",
+            "description": "Input for documentUrl"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-1111-4a11-8a11-000000000001",
+      "valid": true,
+      "displayName": "Read Manifest File",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "pdf.convertToText",
+        "input": {
+          "pdfUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+        }
+      }
+    },
+    {
+      "name": "a1b2c3d4-2222-4a11-8a11-000000000002",
+      "valid": true,
+      "displayName": "Extract Passenger Parties",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Manifest text:\n{{ a1b2c3d4-1111-4a11-8a11-000000000001[\"content\"] }}",
+          "output": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "required": [
+              "vesselOnManifest",
+              "tripLabelOnManifest",
+              "charterDate",
+              "totalPassengers",
+              "totalParties",
+              "partiesJson",
+              "unreadable"
+            ],
+            "properties": {
+              "unreadable": {
+                "type": "string"
+              },
+              "charterDate": {
+                "type": "string"
+              },
+              "partiesJson": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "partyNumber",
+                    "partyName",
+                    "passengerCount",
+                    "transferredToCalypso"
+                  ],
+                  "properties": {
+                    "partyName": {
+                      "type": "string"
+                    },
+                    "partyNumber": {
+                      "type": "integer"
+                    },
+                    "passengerCount": {
+                      "type": "number"
+                    },
+                    "transferredToCalypso": {
+                      "type": "boolean"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "totalParties": {
+                "type": "number"
+              },
+              "totalPassengers": {
+                "type": "number"
+              },
+              "vesselOnManifest": {
+                "type": "string"
+              },
+              "tripLabelOnManifest": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "prompt": "You are reading a FareHarbor guest manifest for a Hawaii boat snorkel/tour trip. The manifest text below was extracted from a PDF or photo and may contain OCR noise. Extract every distinct party (booking) listed:\n- partyNumber: the manifest's own party/booking number if printed, otherwise the 1-based order the party appears in on the manifest.\n- partyName: the lead guest or booking name for that party, exactly as printed.\n- passengerCount: the total headcount for that party (adults + children + infants combined), exactly as printed or countable from the manifest.\n- transferredToCalypso: true only when that booking's own TRANSFER to Calypso column/cell says Yes, ignoring capitalization and surrounding or internal whitespace; false when it says No or is blank. Use the value beside the individual booking, never a summary total, title note, or document-level transfer note.\nAlso report the vessel/trip name and trip date if printed on the manifest, and the totals (sum across all parties, or the manifest's own printed total if given). Do not invent guests that are not listed. If the manifest cannot be read at all, leave parties empty and explain why in the unreadable field.",
+          "outputType": "structuredoutput"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "fileUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+            },
+            {
+              "fileName": "{{ trigger[\"body\"][\"filename\"] }}"
+            },
+            {
+              "rawText": "{{ a1b2c3d4-1111-4a11-8a11-000000000001[\"content\"] }}"
+            },
+            {
+              "vesselOnManifest": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"vesselOnManifest\"] }}"
+            },
+            {
+              "tripLabelOnManifest": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"tripLabelOnManifest\"] }}"
+            },
+            {
+              "charterDate": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"charterDate\"] }}"
+            },
+            {
+              "totalPassengers": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"totalPassengers\"] }}"
+            },
+            {
+              "totalParties": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"totalParties\"] }}"
+            },
+            {
+              "partiesJson": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"partiesJson\"] }}"
+            },
+            {
+              "unreadable": "{{ a1b2c3d4-2222-4a11-8a11-000000000002[\"unreadable\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

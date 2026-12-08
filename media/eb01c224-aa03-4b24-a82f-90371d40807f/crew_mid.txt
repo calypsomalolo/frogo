@@ -1,0 +1,30 @@
+      {/* Recipe Card and Cocktail Menu use the shared crew frame, so each has one Back control. */}
+      {recipeCardOpen && (
+        <CrewImageViewer
+          title="Crew Recipe Card"
+          subtitle="Malolo Sunset Cruise kitchen card"
+          imageUrl="https://files.taskade.com/space-files/91c32efa-a22f-43c0-9934-4aeadca6d533/original/F883F52D-A950-4926-B5F2-29672369547B.png"
+          imageAlt="Malolo Sunset Crew Recipe Card"
+          onClose={() => setRecipeCardOpen(false)}
+        />
+      )}
+
+      {/* Menu QR modal */}
+      {menuQr && (
+        <MenuQrModal
+          label={menuQr.label}
+          url={menuQr.url}
+          onClose={() => setMenuQr(null)}
+        />
+      )}
+
+      {cocktailMenuOpen && (
+        <CrewImageViewer
+          title="Cocktail Menu"
+          subtitle="Malolo Sunset drinks list"
+          imageUrl="https://files.taskade.com/space-files/f859a2c3-b5cb-47b7-bf41-0d3d80bb4859/original/37E9C565-FD34-43EF-AC76-F1DB0539F378.png"
+          imageAlt="Malolo Sunset Cocktail Menu"
+          onClose={() => setCocktailMenuOpen(false)}
+        />
+      )}
+

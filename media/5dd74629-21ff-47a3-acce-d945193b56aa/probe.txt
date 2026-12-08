@@ -1,0 +1,6 @@
+A_BEGIN
+  X
+A_END
+B_BEGIN
+  Y
+B_END

@@ -1,0 +1,2938 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "fc364580-f9ee-4fe6-be48-674ccec7dd79",
+        "text": {
+          "ops": [
+            {
+              "insert": "Sysco / HFM Product Catalog"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CREAMER PC HALF & HALF REAL ASEPTIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CREAMER PC HALF & HALF REAL ASEPTIC",
+              "@catbr": "INT'L DELIGHT",
+              "@catsku": "0358608",
+              "@catse": "50",
+              "@catld": "2026-11-04 (serial 46330)",
+              "@catoh": "0 (not received)",
+              "@catpk": "384",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 33.86,
+              "@catlo": 30.61,
+              "@catlq": 33.86,
+              "@catsz": "3/8Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN HAMBURGER CLASSIC 4\" GF IW",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BUN HAMBURGER CLASSIC 4\" GF IW",
+              "@catbr": "UDI'S",
+              "@catsku": "0758401",
+              "@catse": "71",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "24",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 54.67,
+              "@catlo": 53.31,
+              "@catlq": 54.67,
+              "@catsz": "3.2Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FRANK ALL-BEEF 6\" 8:1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "FRANK ALL-BEEF 6\" 8:1",
+              "@catbr": "BLOCK & BAR IMP",
+              "@catsku": "1137728",
+              "@catse": "92",
+              "@catld": "2026-11-07 (serial 46333)",
+              "@catoh": "0 (not received)",
+              "@catpk": "2",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 72.99,
+              "@catlo": 63.85,
+              "@catlq": 69.74,
+              "@catsz": "5#"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "NAPKIN DINNER 14.5X14.5 FINESSE WHT",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "NAPKIN DINNER 14.5X14.5 FINESSE WHT",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "1975063",
+              "@catse": "27",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "1",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 132.99,
+              "@catlo": 123.27,
+              "@catlq": 132.99,
+              "@catsz": "1000 CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUSAGE PORK LINK 0.8Z CKD SKNLS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SAUSAGE PORK LINK 0.8Z CKD SKNLS",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "2035004",
+              "@catse": "103",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "200",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 65.43,
+              "@catlo": 58.77,
+              "@catlq": 61.83,
+              "@catsz": "0.8Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STIRRER WOOD COFFEE 7.5\"",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "STIRRER WOOD COFFEE 7.5\"",
+              "@catbr": "HANDGARDS",
+              "@catsku": "2104998",
+              "@catse": "17",
+              "@catld": "2026-10-14 (serial 46309)",
+              "@catoh": "0 (not received)",
+              "@catpk": "5",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 62.85,
+              "@catlo": 61.14,
+              "@catlq": 61.14,
+              "@catsz": "1000CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN BRIOCHE SPLIT 4.5\"",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BUN BRIOCHE SPLIT 4.5\"",
+              "@catbr": "OVEN FRESH",
+              "@catsku": "2109272",
+              "@catse": "104",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "6",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 57.51,
+              "@catlo": 54.7,
+              "@catlq": 57.51,
+              "@catsz": "12CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000008",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BLEACH LIQ GRMCDL CONC 8.25%",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BLEACH LIQ GRMCDL CONC 8.25%",
+              "@catbr": "CLOROX",
+              "@catsku": "2342105",
+              "@catse": "2",
+              "@catld": "2026-10-24 (serial 46319)",
+              "@catoh": "0 (not received)",
+              "@catpk": "3",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 37.72,
+              "@catlo": 37.72,
+              "@catlq": 37.72,
+              "@catsz": "121FLZ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "EGGS WHOLE W/CITRIC ACID EASY CHILL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "EGGS WHOLE W/CITRIC ACID EASY CHILL",
+              "@catbr": "WHOLESOME FRM C",
+              "@catsku": "2366607",
+              "@catse": "101",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "15",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 102.61,
+              "@catlo": 95.93,
+              "@catlq": 98.23,
+              "@catsz": "2#"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MAYONNAISE PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "MAYONNAISE PC",
+              "@catbr": "BEST FOODS",
+              "@catsku": "2673855",
+              "@catse": "71",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "210",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 44.88,
+              "@catlo": 40.78,
+              "@catlq": 43.7,
+              "@catsz": ".38Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUCE BBQ ORIGINAL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SAUCE BBQ ORIGINAL",
+              "@catbr": "BULL'S EYE",
+              "@catsku": "3712668",
+              "@catse": "88",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "4",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 132.44,
+              "@catlo": 125.6,
+              "@catlq": 129,
+              "@catsz": "1GAL"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SALAD THREE BEAN MARINATED FANCY",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SALAD THREE BEAN MARINATED FANCY",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "4000782",
+              "@catse": "96",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "6",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 90.12,
+              "@catlo": 87.47,
+              "@catlq": 88.12,
+              "@catsz": "10"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SUGAR PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SUGAR PC",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "4000899",
+              "@catse": "8",
+              "@catld": "2026-10-24 (serial 46319)",
+              "@catoh": "0 (not received)",
+              "@catpk": "2000",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 22.16,
+              "@catlo": 20.63,
+              "@catlq": 20.63,
+              "@catsz": ".1Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MUSTARD YELLOW PACKETS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "MUSTARD YELLOW PACKETS",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "4005385",
+              "@catse": "45",
+              "@catld": "2026-11-07 (serial 46333)",
+              "@catoh": "0 (not received)",
+              "@catpk": "500",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 30.02,
+              "@catlo": 29.36,
+              "@catlq": 30.02,
+              "@catsz": "5.5GM"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000000f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "MUSTARD PC YELLOW SS PACKET HEINZ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "MUSTARD PC YELLOW SS PACKET HEINZ",
+              "@catbr": "HEINZ",
+              "@catsku": "4006649",
+              "@catse": "6",
+              "@catld": "2026-07-08 (serial 46211)",
+              "@catoh": "0 (not received)",
+              "@catpk": "500",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 35.44,
+              "@catlo": 31.05,
+              "@catlq": 35.44,
+              "@catsz": "1/5Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "TEA HOT INDIVIDUAL BAG ENVELOPE LIPTON",
+              "@catbr": "LIPTON",
+              "@catsku": "4046330",
+              "@catse": "1",
+              "@catld": "2026-10-24 (serial 46319)",
+              "@catoh": "0 (not received)",
+              "@catpk": "10",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 0,
+              "@catlo": 0,
+              "@catlq": 0,
+              "@catsz": "100CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "COCOA MIX HOT CHOCOLATE S/F.53Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "COCOA MIX HOT CHOCOLATE S/F .53Z",
+              "@catbr": "SWISS MISS",
+              "@catsku": "4250775",
+              "@catse": "24",
+              "@catld": "2026-10-21 (serial 46316)",
+              "@catoh": "0 (not received)",
+              "@catpk": "6",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 70.24,
+              "@catlo": 69.8,
+              "@catlq": 70.24,
+              "@catsz": "24/.55Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "RELISH PC SWEET PICKLE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "RELISH PC SWEET PICKLE",
+              "@catbr": "HEINZ",
+              "@catsku": "4541280",
+              "@catse": "34",
+              "@catld": "2026-11-07 (serial 46333)",
+              "@catoh": "0 (not received)",
+              "@catpk": "200",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 37.83,
+              "@catlo": 33.41,
+              "@catlq": 34.2,
+              "@catsz": "9GM"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000013",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE NITRILE BLACK PF MEDIUM FS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "GLOVE NITRILE BLACK PF MEDIUM FS",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "4685594",
+              "@catse": "9",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "10",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 142.33,
+              "@catlo": 134.25,
+              "@catlq": 142.33,
+              "@catsz": "100CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000014",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE NITRILE BLACK PF XLARGE FS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "GLOVE NITRILE BLACK PF XLARGE FS",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "4685621",
+              "@catse": "35",
+              "@catld": "2026-10-31 (serial 46326)",
+              "@catoh": "0 (not received)",
+              "@catpk": "10",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 142.5,
+              "@catlo": 134.53,
+              "@catlq": 142.5,
+              "@catsz": "100CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000015",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BURGER PATTY BEYOND VEGAN",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BURGER PATTY BEYOND VEGAN",
+              "@catbr": "BEYOND MEAT",
+              "@catsku": "4826164",
+              "@catse": "53",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "40",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 98.39,
+              "@catlo": 96.13,
+              "@catlq": 96.4,
+              "@catsz": "4Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000016",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SOAP HAND ADVANCED AB CLN/SMTH",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SOAP HAND ADVANCED AB CLN/SMTH",
+              "@catbr": "ECOLAB",
+              "@catsku": "5026234",
+              "@catse": "11",
+              "@catld": "2026-10-24 (serial 46319)",
+              "@catoh": "0 (not received)",
+              "@catpk": "4",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 238.37,
+              "@catlo": 238.37,
+              "@catlq": 238.37,
+              "@catsz": "1 GAL"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000017",
+            "text": {
+              "ops": [
+                {
+                  "insert": "GLOVE POLY HYBD STRCH CLR LRG",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "GLOVE POLY HYBD STRCH CLR LRG",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "5081611",
+              "@catse": "5",
+              "@catld": "2026-10-17 (serial 46312)",
+              "@catoh": "0 (not received)",
+              "@catpk": "10",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 57.17,
+              "@catlo": 57.17,
+              "@catlq": 57.17,
+              "@catsz": "100CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000018",
+            "text": {
+              "ops": [
+                {
+                  "insert": "LINER CAN 33G 33X39 CLEAR 1.1ML",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "LINER CAN 33G 33X39 CLEAR 1.1ML",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "5174727",
+              "@catse": "3",
+              "@catld": "2026-08-26 (serial 46260)",
+              "@catoh": "0 (not received)",
+              "@catpk": "1",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 124.94,
+              "@catlo": 108.72,
+              "@catlq": 124.94,
+              "@catsz": "250CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000019",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FOIL ALUMINUM SHEET 12X10.75 POP",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "FOIL ALUMINUM SHEET 12X10.75 POP",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "5658939",
+              "@catse": "8",
+              "@catld": "2026-10-31 (serial 46326)",
+              "@catoh": "0 (not received)",
+              "@catpk": "6",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 275.59,
+              "@catlo": 40.49,
+              "@catlq": 275.59,
+              "@catsz": "500CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "FORK COMPOSTABLE PLA 6.5\" NATURAL HW",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "FORK COMPOSTABLE PLA 6.5\" NATURAL HW",
+              "@catbr": "KARAT",
+              "@catsku": "7060383",
+              "@catse": "88",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "10",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 56.52,
+              "@catlo": 56.52,
+              "@catlq": 56.52,
+              "@catsz": "100CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "PORK SHOULDER KALUA STYLE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "PORK SHOULDER KALUA STYLE",
+              "@catbr": "DOUBLE L",
+              "@catsku": "7080229",
+              "@catse": "105",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "2",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 5.27,
+              "@catlo": 4.46,
+              "@catlq": 4.91,
+              "@catsz": "8-10#"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SAUCE HOT CHOLULA (GLASS)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SAUCE HOT CHOLULA (GLASS)",
+              "@catbr": "CHOLULA",
+              "@catsku": "7198375",
+              "@catse": "12",
+              "@catld": "2026-10-28 (serial 46323)",
+              "@catoh": "0 (not received)",
+              "@catpk": "24",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 95.4,
+              "@catlo": 85.3,
+              "@catlq": 95.4,
+              "@catsz": "5FLZ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BUN HOT DOG PLAIN 6IN 1.9 OZ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BUN HOT DOG PLAIN 6IN 1.9 OZ",
+              "@catbr": "BAKERSOURCE CLS",
+              "@catsku": "7224429",
+              "@catse": "96",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "8",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 38.89,
+              "@catlo": 34.98,
+              "@catlq": 38.89,
+              "@catsz": "12CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "TISSUE TOILET 2P 3.75 WRPD WHT",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "TISSUE TOILET 2P 3.75 WRPD WHT",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "7267473",
+              "@catse": "30",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "80",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 171.33,
+              "@catlo": 154.74,
+              "@catlq": 171.33,
+              "@catsz": "550CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000001f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CUP PLA COLD CLEAR 12Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CUP PLA COLD CLEAR 12Z",
+              "@catbr": "KARAT",
+              "@catsku": "7280119",
+              "@catse": "7",
+              "@catld": "2026-09-02 (serial 46267)",
+              "@catoh": "0 (not received)",
+              "@catpk": "20",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 129.98,
+              "@catlo": 129.98,
+              "@catlq": 129.98,
+              "@catsz": "50CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "DETERGENT POT/PAN ENZYMATIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "DETERGENT POT/PAN ENZYMATIC",
+              "@catbr": "KEYSTONE PRODUC",
+              "@catsku": "7285186",
+              "@catse": "1",
+              "@catld": "2026-01-03 (serial 46025)",
+              "@catoh": "0 (not received)",
+              "@catpk": "2",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 69.34,
+              "@catlo": 69.34,
+              "@catlq": 69.34,
+              "@catsz": "1GAL"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000021",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SALAD POTATO BEST FOODS",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SALAD POTATO BEST FOODS",
+              "@catbr": "HAWN EATERIES",
+              "@catsku": "7301022",
+              "@catse": "97",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "3",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 147.66,
+              "@catlo": 125.73,
+              "@catlq": 147.66,
+              "@catsz": "8#"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000022",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CLEANER PINE SOL CITRIC ACID FORMULA",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CLEANER PINE SOL CITRIC ACID FORMULA",
+              "@catbr": "PINE SOL",
+              "@catsku": "7303665",
+              "@catse": "11",
+              "@catld": "2026-10-17 (serial 46312)",
+              "@catoh": "0 (not received)",
+              "@catpk": "8",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 78.86,
+              "@catlo": 78.23,
+              "@catlq": 78.86,
+              "@catsz": "40FLZ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000023",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CUP PLA CLEAR 12Z",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CUP PLA CLEAR 12Z",
+              "@catbr": "PACKER",
+              "@catsku": "7305165",
+              "@catse": "29",
+              "@catld": "2026-11-07 (serial 46333)",
+              "@catoh": "0 (not received)",
+              "@catpk": "20",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 142.81,
+              "@catlo": 140.81,
+              "@catlq": 142.81,
+              "@catsz": "50CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000024",
+            "text": {
+              "ops": [
+                {
+                  "insert": "SHOYU PC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "SHOYU PC",
+              "@catbr": "YAMASA",
+              "@catsku": "7338681",
+              "@catse": "2",
+              "@catld": "2026-06-22 (serial 46190)",
+              "@catoh": "0 (not received)",
+              "@catpk": "1",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 24.69,
+              "@catlo": 24.69,
+              "@catlq": 24.69,
+              "@catsz": "500CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000025",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CUP PAPER COLD 12OZ ONE EARTH",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CUP PAPER COLD 12OZ ONE EARTH",
+              "@catbr": "KARAT",
+              "@catsku": "7340642",
+              "@catse": "99",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "20",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 98.04,
+              "@catlo": 95.23,
+              "@catlq": 98.04,
+              "@catsz": "50CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000026",
+            "text": {
+              "ops": [
+                {
+                  "insert": "PAN COATING VEGALENE PREMIUM AEROSOL NTF",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "PAN COATING VEGALENE PREMIUM AEROSOL NTF",
+              "@catbr": "PAR-WAY TRYSON",
+              "@catsku": "7374738",
+              "@catse": "2",
+              "@catld": "2026-06-20 (serial 46193)",
+              "@catoh": "0 (not received)",
+              "@catpk": "6",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 46.03,
+              "@catlo": 46.03,
+              "@catlq": 46.03,
+              "@catsz": "17Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000027",
+            "text": {
+              "ops": [
+                {
+                  "insert": "DETERGENT POT/PAN LIQ BLUE",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "DETERGENT POT/PAN LIQ BLUE",
+              "@catbr": "KEYSTONE PRODUC",
+              "@catsku": "7681341",
+              "@catse": "3",
+              "@catld": "2026-08-05 (serial 46239)",
+              "@catoh": "0 (not received)",
+              "@catpk": "2",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 55.92,
+              "@catlo": 54.97,
+              "@catlq": 55.92,
+              "@catsz": "1GAL"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000028",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "BAG 1 GAL ZG128 ZIPTOP LD 10.5X10.5",
+              "@catbr": "SYSCO CLASSIC",
+              "@catsku": "7863634",
+              "@catse": "32",
+              "@catld": "2026-10-17 (serial 46312)",
+              "@catoh": "0 (not received)",
+              "@catpk": "1",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 74.61,
+              "@catlo": 69.4,
+              "@catlq": 74.61,
+              "@catsz": "250CT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-000000000029",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CREAMER PC FR VANILLA ASEPTIC",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "CREAMER PC FR VANILLA ASEPTIC",
+              "@catbr": "INT'L DELIGHT",
+              "@catsku": "7895626",
+              "@catse": "62",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "288",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 33.86,
+              "@catlo": 30.66,
+              "@catlq": 33.85,
+              "@catsz": ".5Z"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1a0f000-0000-4000-8000-00000000002a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "KETCHUP PC PACKET FANCY FOIL",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@catvb": "Sysco/HFM",
+              "@catds": "KETCHUP PC PACKET FANCY FOIL",
+              "@catbr": "HOUSE RECIPE IM",
+              "@catsku": "8747859",
+              "@catse": "31",
+              "@catld": "2026-11-11 (serial 46337)",
+              "@catoh": "0 (not received)",
+              "@catpk": "1000",
+              "@catsr": "Sysco inventory purchase history.pdf",
+              "@catst": {
+                "type": "Select",
+                "optionId": "opt-imported"
+              },
+              "@cathi": 49.83,
+              "@catlo": 48.76,
+              "@catlq": 49.83,
+              "@catsz": "9GM"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z"
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV"
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk"
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs"
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw"
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy"
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz"
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV"
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk"
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs"
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw"
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy"
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz"
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z"
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV"
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk"
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs"
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw"
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy"
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz"
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV"
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk"
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs"
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw"
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy"
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz"
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z"
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV"
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk"
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs"
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw"
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy"
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz"
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV"
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk"
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs"
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw"
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy"
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz"
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z"
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV"
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk"
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs"
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw"
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy"
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz"
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV"
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk"
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs"
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw"
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy"
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz"
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@catsku": {
+            "id": "/attributes/@catsku",
+            "fieldPath": "/attributes/@catsku",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@catds": {
+            "id": "/attributes/@catds",
+            "fieldPath": "/attributes/@catds",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@catbr": {
+            "id": "/attributes/@catbr",
+            "fieldPath": "/attributes/@catbr",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@catpk": {
+            "id": "/attributes/@catpk",
+            "fieldPath": "/attributes/@catpk",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@catsz": {
+            "id": "/attributes/@catsz",
+            "fieldPath": "/attributes/@catsz",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@catlq": {
+            "id": "/attributes/@catlq",
+            "fieldPath": "/attributes/@catlq",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@catlo": {
+            "id": "/attributes/@catlo",
+            "fieldPath": "/attributes/@catlo",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@cathi": {
+            "id": "/attributes/@cathi",
+            "fieldPath": "/attributes/@cathi",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@catse": {
+            "id": "/attributes/@catse",
+            "fieldPath": "/attributes/@catse",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@catld": {
+            "id": "/attributes/@catld",
+            "fieldPath": "/attributes/@catld",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@catvb": {
+            "id": "/attributes/@catvb",
+            "fieldPath": "/attributes/@catvb",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@catst": {
+            "id": "/attributes/@catst",
+            "fieldPath": "/attributes/@catst",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@catoh": {
+            "id": "/attributes/@catoh",
+            "fieldPath": "/attributes/@catoh",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@catsr": {
+            "id": "/attributes/@catsr",
+            "fieldPath": "/attributes/@catsr",
+            "rank": "zzzV",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@catvb": {
+        "type": "string",
+        "displayName": "Vendor"
+      },
+      "@catds": {
+        "type": "string",
+        "displayName": "Description"
+      },
+      "@catbr": {
+        "type": "string",
+        "displayName": "Brand"
+      },
+      "@catsku": {
+        "type": "string",
+        "displayName": "Sysco SKU"
+      },
+      "@catse": {
+        "type": "string",
+        "displayName": "Times Seen"
+      },
+      "@catld": {
+        "type": "string",
+        "displayName": "Last Seen Date"
+      },
+      "@catoh": {
+        "type": "string",
+        "displayName": "On Hand At Import"
+      },
+      "@catpk": {
+        "type": "string",
+        "displayName": "Pack"
+      },
+      "@catsr": {
+        "type": "string",
+        "displayName": "Source"
+      },
+      "@catst": {
+        "type": "Select",
+        "displayName": "Import Status",
+        "options": {
+          "opt-imported": {
+            "id": "opt-imported",
+            "name": "Imported",
+            "color": "#4A90D9",
+            "rank": "0"
+          },
+          "opt-matched": {
+            "id": "opt-matched",
+            "name": "Matched Existing",
+            "color": "#7ED321",
+            "rank": "1"
+          },
+          "opt-skipped": {
+            "id": "opt-skipped",
+            "name": "Skipped",
+            "color": "#F5A623",
+            "rank": "2"
+          },
+          "opt-failed": {
+            "id": "opt-failed",
+            "name": "Failed",
+            "color": "#D0021B",
+            "rank": "3"
+          }
+        }
+      },
+      "@cathi": {
+        "type": "number",
+        "displayName": "High Quoted Cost",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@catlo": {
+        "type": "number",
+        "displayName": "Low Quoted Cost",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@catlq": {
+        "type": "number",
+        "displayName": "Latest Quoted Cost",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@catsz": {
+        "type": "string",
+        "displayName": "Size"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔬"
+    }
+  }
+}

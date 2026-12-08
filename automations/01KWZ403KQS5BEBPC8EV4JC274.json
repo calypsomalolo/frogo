@@ -1,0 +1,83 @@
+{
+  "version": "2",
+  "flowTitle": "Upload Captain's Log PDF to Google Drive",
+  "trigger": {
+    "valid": true,
+    "displayName": "Upload Captain's Log PDF to Drive",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "logDate": {
+            "type": "string",
+            "description": "Input for logDate"
+          },
+          "pdfHtml": {
+            "type": "string",
+            "description": "Input for pdfHtml"
+          },
+          "boatName": {
+            "type": "string",
+            "description": "Input for boatName"
+          },
+          "rootFolderId": {
+            "type": "string",
+            "description": "Input for rootFolderId"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "ed3c54cc-bf68-45fa-9937-5efc2576936d",
+      "valid": false,
+      "displayName": "Search for boat folder",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "pieceVersion": "1.0.0",
+        "actionName": "googledrive.searchFolderOrFile.v2",
+        "input": {
+          "type": "folder",
+          "query": "{{ trigger[\"boatName\"] }}",
+          "operator": "contains",
+          "queryTerm": "name"
+        }
+      }
+    },
+    {
+      "name": "b91e2a7d-4f12-43a8-9c6e-831a5d0f7c21",
+      "valid": true,
+      "displayName": "Upload HTML to Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "text.addToMedia",
+        "input": {
+          "text": "{{ trigger[\"pdfHtml\"] }}",
+          "title": "{{ trigger[\"boatName\"] }}_{{ trigger[\"logDate\"] }}.html"
+        }
+      }
+    },
+    {
+      "name": "a45f8c1e-6d23-49b7-8e0d-c7192b3f5a98",
+      "valid": false,
+      "displayName": "Upload to Google Drive",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "pieceVersion": "1.0.0",
+        "actionName": "googledrive.uploadFile",
+        "input": {
+          "file": "{{ b91e2a7d-4f12-43a8-9c6e-831a5d0f7c21[\"mediaUrl\"] }}",
+          "fileName": "{{ trigger[\"boatName\"] }}_{{ trigger[\"logDate\"] }}.pdf"
+        }
+      }
+    }
+  ]
+}

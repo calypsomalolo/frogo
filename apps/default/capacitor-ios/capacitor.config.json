@@ -1,0 +1,35 @@
+{
+  "appId": "com.bossfrogoperations.frogos",
+  "appName": "Frog OS",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "loggingBehavior": "production",
+  "ios": {
+    "targettedDeviceFamilies": [1, 2],
+    "scrollEnabled": true,
+    "contentInset": "always",
+    "statusBarStyle": "default",
+    "backgroundColor": "#0b0b0c",
+    "allowNavigation": ["https://calypso-safety-portal-4145.taskade.app"],
+    "webViewSuspensionEnabled": true
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": {
+      "launchShowDuration": 2500,
+      "launchAutoHide": true,
+      "backgroundColor": "#0b0b0c",
+      "showSpinner": true,
+      "spinnerColor": "#ffffff",
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    },
+    "StatusBar": {
+      "style": "dark",
+      "backgroundColor": "#0b0b0c"
+    }
+  }
+}

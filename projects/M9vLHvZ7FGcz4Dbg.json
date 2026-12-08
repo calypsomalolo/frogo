@@ -1,0 +1,5171 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "990308e9-2c8b-452d-a650-565f68240288",
+        "text": {
+          "ops": [
+            {
+              "insert": "Calypso_2026_July.html"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "440e88d7-c350-4858-9d39-56623d971222",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "98ab7a19-7521-47cc-adc8-0337c8cc490d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"engines\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "dbd484b3-9ea9-43ff-bc12-c4d6dfc98674",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"engine-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "55c03c56-cd7d-4b3a-976d-16c681395dcb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Port Engine</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0f7462f6-886f-4a48-845d-bf6f76715d84",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Fuel:</span><span></span><span>Fuel Added:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "09a29448-385a-4bdf-afc6-cb04a9e2f66c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil Level:</span><span></span><span>Oil PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c0f30189-17bf-446b-939e-151154f2c1ce",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Gear Oil Temp/PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "298fdf77-54a8-4714-b3ee-87d8b8d71066",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Temp:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "45d80f76-7066-4cfc-8565-d74b19645ec1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Rudder:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "88c1cd7f-96a0-4518-873e-3cf9e56fe3e0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>RPM:</span><span></span><span>VDC:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4cc4f5a8-8bd7-4075-bb93-9e88f677888d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Dripless LipSeal:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4f73e713-53ae-4451-a450-27c1596fd67e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Mounts:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b8731516-3ce5-4880-9910-9c7ec784016c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Hours:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e7102327-1526-4d9f-8eec-9528e53fe782",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f0d34a2-e924-4142-a37e-b4e685f1442a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"engine-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ceb25297-7e22-4566-a4b5-62861e31ed0c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">STBD Engine</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b589dac1-8a6c-46a7-8de8-96edf24e1118",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Fuel:</span><span></span><span>Fuel Added:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4d10b4d1-3cb5-42c1-acf5-4af61e7028fe",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil Level:</span><span></span><span>Oil PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ad053c09-e83e-4b70-b1be-7254d34fc5c4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Gear Oil Temp/PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "05bd46eb-18cb-449e-8d50-0b81b06ec594",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Temp:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "50b633dc-4e73-4a9b-a875-2e9d16c1b547",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Rudder:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fba06651-3c9a-4506-a084-1003a478005a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>RPM:</span><span></span><span>VDC:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "34212c6f-ad60-48f2-afc1-023182c8cf71",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Dripless LipSeal:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0fd45e72-18ea-4935-a4cf-e709b5068257",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Mounts:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "213e5f2f-cba7-4680-bfb3-8508923bc94c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Hours:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "07090c14-bb6c-42b9-b95f-5b3b98b80b01",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "65395c7a-8ec9-4fdb-a89b-8ccbfcd66c5b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cd2627d1-a567-4377-aa27-ebb38e8af727",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cf38b57c-a853-4770-9856-40f3678f3f9d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a88d449a-7504-4104-8c1d-0c909fcc98d0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d56bb22f-1aa4-40cf-aa3b-53c79089bbd7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"gens\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2a993706-3c75-4734-be0a-d6f4f125048e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"gen-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "08159a15-553b-4289-bfa1-7dc2b7ff69fb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Generator 1</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f89fae19-52ff-4097-bde5-f862692b6c54",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil:</span><span></span><span>PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5601098-fc6a-494d-b981-26df5df6c4bc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Output:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d22f1ae5-15bc-4b78-830a-abb1ab0cf55d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5302b7e2-b809-45ea-9180-14b808f43120",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"gen-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b9ee76be-5b86-42ad-81f0-aee17cad8f3d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Generator 2</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7596cdf-a6f7-4143-8d26-c43783e291c8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil:</span><span></span><span>PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "60d99a3b-042a-4efa-9c0e-06bab9d82b60",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Output:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a0f50de1-f246-46cd-a326-f3a4583d3168",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0df9e6de-3df7-48e8-8268-aeb9104fe57f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8270e967-1e68-4fa8-ae80-266cfeaabf4c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0e0ebbe7-dea4-446a-bc47-a7b44a0d2157",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bf112762-40f0-4371-b583-f5dac3ece4f7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "15b0715b-9d78-441c-a57f-1b8a86f8b146",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"checks\"><div class=\"chk-item\"><span class=\"lbl\">Bilge Pumps:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">High H2O Alarms:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Sea Fire:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Radar:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">GPS:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">AIS:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Fire Extinguisher Brackets:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Loud Hailer:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Horn:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Compass Light:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Nav Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">N.U.C. Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Monitor VHF 16:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Tight Hatches:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Windlass:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Fire Pump:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">AED:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">O2:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Wipers:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Boat Hook:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Dive Flag:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Permit Flag:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Inverter:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Anchor Shackle:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Stern Ladder Winch:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Spectra Line:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Glass Bottom Seals:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Safety Briefings:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Crew Briefing:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">PAX Briefing:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Escape Hatches:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Emergency Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Clear Path to Life Preservers:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Pump Out Lazarettes:</span><span class=\"val\"></span></div></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e177577c-ee65-4750-9368-de6c4889ba98",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "30c0a223-54a5-44e7-ba49-54462b067e48",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "98ccac76-6c9a-411b-ac35-14a653071a80",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a101f4ef-1127-4c64-a48c-a67253ad35d0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\"><span class=\"lbl\">Crew Safety Briefing:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a12a313-b942-4d0e-a305-982cfa6d6616",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\"><span class=\"lbl\">Topic Discussed:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "651e7057-b798-4d15-b502-f4969d40cb7f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a5f232eb-b0d4-4e09-a7dd-28d024be4501",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a713c7d5-79cb-40f0-98de-844c2fa6c727",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5b5fad05-1506-406b-b910-220031a4daa8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"checks\"><div class=\"chk-item\"><span class=\"lbl\">Trash:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">CBM:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Black Water Pump Out:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Overboard:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Dock Station:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Filled:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Amount:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Shop Inventory/Restock:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Bar:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Tables/Windows:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Deck Sweep/Hose Down:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">DBR/Paperwork:</span><span class=\"val\"></span></div></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b08ca32e-49c0-4398-9c3e-99775bbe9e26",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "61b519b5-6125-4d99-bf05-0e0c82c6d15f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "832b4b5c-db95-4306-9a2f-31cb5ede021e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "03e27787-54bc-4d09-b8dd-940adebbe59c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"trips\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "af035a56-c1b6-4c91-8f00-20b6546e803c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 1 Depart Harbor:</span><span></span><span>Trip 1 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6b8592b7-f088-44e8-988e-42e3ebbfce8d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 2 Depart Harbor:</span><span></span><span>Trip 2 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f9f613ce-b149-4d96-9b35-7034c3d2211d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 3 Depart Harbor:</span><span></span><span>Trip 3 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bcc9be50-8868-49d4-b49b-b5cc3ffe468e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "10c73ac5-4ca1-44ef-a870-350e07c6c8c7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5cae5e49-3884-4bd5-a937-6f094667fcc5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "538773a8-53f5-4dd3-883d-64342b011a07",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"snorkel\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "51bba8c9-7afd-4061-b6aa-5cf9601ddeca",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Snorkel Destination 1</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "80491717-7a93-4d95-9b47-9312bdfd50ee",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Destination:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b065df65-fda5-4cca-acf0-b8cf5dc275cc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Time In:</span><span></span><span>Time Out:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "be09b69e-30d4-4162-af9e-cb9b60b6f462",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Wind:</span><span></span><span>Visibility:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f25c1797-45a1-4c45-a175-a45eedd8223f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Current:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "de69f2a8-9c80-4b10-8f72-c130b3c85de2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Mooring Used:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "514d026d-ff86-48f7-90ed-4a35e16da3c1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "af6cc57d-d2cc-4379-8866-705211317975",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"snorkel\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d7c3fb2-4512-4cd7-aca6-b87ef533685a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Snorkel Destination 2</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4f945565-c53e-476c-abc8-4100bc7a553e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Destination:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2804f082-3e70-4a8f-a4e9-b61eb2a09c6b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Time In:</span><span></span><span>Time Out:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8087500a-8d9b-434d-8aee-ae874ca2e7a8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Wind:</span><span></span><span>Visibility:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5928c84b-9d95-4f77-9466-80f8266af15d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Current:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d9c12cb6-6d99-4fe3-b888-9f4fd4ca284b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Mooring Used:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "586d5cc8-ed54-4a49-b290-2545ee177a25",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8cfe3c83-f837-4a7f-ba6d-3f571fe5ba66",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4a0c01f0-f0ea-4efe-aa70-ded249946176",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d8b3cd24-3284-476c-be01-28df99831117",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "85be62b8-6ddb-4637-acf9-88dbf5a729e9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Dinner Cruise</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fc717fd6-d77e-47f2-b9f0-ef8ec640ca13",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>PAX:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1fe58d2b-849f-4dbb-9dab-8dfe3e6a2ac0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Captain:</span><span></span><span>Crew:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "53e9df00-cea6-47cf-a3cd-5d4ed525b92d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Musician:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "78a64620-6462-478f-ab0d-5b1cce8f2b4c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2455dcd6-2153-4636-8453-63035fa204dc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f693e701-6b1c-4769-a92c-c245616fe0ac",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1b3e4547-a94f-444b-a7fb-87af2bffd53b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">VHF Radio Check Out</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "575b5f9d-dd1b-4664-9340-349f356b5c7a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 1:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e7d6d50b-67c3-4538-ade6-0f594f1d1779",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 2:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5134310-1691-490c-a57a-6e85e6eada30",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 3:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "96b74b30-4f42-4355-aa61-3af4fead826f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 4:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d3e5c561-0310-42f1-91e2-f0c9014a991e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">AM Aloha Bucks:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "16d11d6b-625f-4f6b-8e08-603da409819b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">DC Aloha Bucks:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6115a87c-dfb2-435b-9e9a-1997fb285cac",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Notes:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bbd081b9-fd09-48fc-874e-d77a9719b766",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\" style=\"margin-top:3px\"><span>EPIRB Test:</span><span></span><span>Date:</span><span></span><span>Init:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bea9e582-ffe4-4763-abbc-33b09ad41c73",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\" style=\"margin-top:3px\"><span class=\"lbl\">Side Projects:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc9ddc57-2c13-484c-b6e4-b31e1b2fc0db",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4eb9673a-23d7-427a-a6b1-039976d0ce48",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "881fdaaf-d4ec-4bce-845c-702c90fe3456",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"maint-note\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "566f6a64-0659-4d6b-b8cc-7a3e4a8056cc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  Main engine oil, fuel filters, Racor, and generator oil change every 250 hrs.<br/>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c121dd10-d6ad-415d-8212-d8e29abaf33d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  Impellers and pencil zincs changed every 750 hrs. Transmission oil change every 1000 hrs.<br/>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "48db9e68-f45a-4907-a665-7423bef523a6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  EPIRB tested and checked every month. LOG ALL ITEMS IN MAINTENANCE LOG IN SHEETS.  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0700ccf-7ed8-4311-b392-0fdab6cdcf92",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bbb708c2-2ce4-4279-8f5a-e411dc5f85b8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "32397653-93e0-4e8e-9fd2-47479fe5170c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"engines\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "294a278d-c6b0-4970-986b-a060887bb83c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"engine-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ef4ff075-a0fc-482b-9a1e-ab31061b04f0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Port Engine</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "40cd6c26-d2cf-436a-a651-e0208a696c2d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Fuel:</span><span></span><span>Fuel Added:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "19e0d43f-561d-4234-8029-a75e42bb2f82",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil Level:</span><span>✓ Pass</span><span>Oil PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "99f2976d-2485-4f88-ab31-17960566b4c0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Gear Oil Temp/PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ee7ecf5e-e73d-4720-9881-4e7471d071e7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span>✓ Pass</span><span>Temp:</span><span>165</span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9d03ad21-4b7a-42e4-ab1a-55882674c8ab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Rudder:</span><span>✓ Pass</span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2195efa3-fd1d-4832-bdf9-e2f4365a590b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>RPM:</span><span>1650</span><span>VDC:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c2a94806-f037-4d55-9289-6f7389dc28f0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Dripless LipSeal:</span><span>✓ Pass</span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3158d66c-3455-461b-a42c-ad3d4b96e8ee",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Mounts:</span><span>✓ Pass</span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f5964a96-0783-497e-a31b-9fc816592793",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Hours:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c2c2488-1ef9-4332-a56b-066b1e361239",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "92ba650a-af5f-470c-968c-a7bc7a364bdf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"engine-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fcfdb8fb-cae4-4b9d-bc71-af2463734b52",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">STBD Engine</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9f6063af-3787-4723-8a95-9a57a41fc6c9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Fuel:</span><span></span><span>Fuel Added:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "14ace4a5-752c-4c50-893a-ece29dee118c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil Level:</span><span>✓ Pass</span><span>Oil PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b535036f-6e34-4627-badb-3021cf4a4a77",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Gear Oil Temp/PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0dcb877-f024-45b8-abaa-bcd35928f9ed",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Temp:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "467e1b3d-09de-46de-b448-e16057a6063d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Rudder:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "aad8899c-21db-4fa0-801d-11b1b14640ed",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>RPM:</span><span></span><span>VDC:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6618f4ee-7590-4ea8-aaff-b3eecde6f08f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Dripless LipSeal:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3e0333e9-9ef3-40ae-a1e4-0931bb224d54",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Mounts:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0c245837-796e-44d4-97af-4666a58cfd99",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Engine Hours:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0c50e8b-4c41-47d4-a62a-2691e3e793b1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2311f4fd-6ee1-4475-aa28-3fb840b9f2d1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2438632b-1aa5-4f2a-b308-ca9d11bc0a39",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "63e30a30-d8b0-4525-a064-c6eda70e94ac",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "950b2f17-780d-4be4-87a7-311cc7fc4c61",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b86bf1e3-08bb-4088-be9b-9e1fcc684a03",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"gens\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8a6ec543-9f52-446b-a1fb-e0ad6eaceb26",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"gen-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9c15538c-9e44-40b2-92f2-d9017b974a1d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Generator 1</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "10a6920d-067d-4499-b845-6aa3328ac847",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil:</span><span></span><span>PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "04957d08-ad1e-4966-9c17-25f904eb3a46",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Output:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a5624b7-cce5-42e9-b59f-797a1dcdb8ca",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b78bc8d9-93e2-4ea7-a20f-2bea2d4814b3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"gen-block\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9e5627fb-8281-46ce-8f71-7a1e0a58a2cd",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Generator 2</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6c22a1d1-b20c-4689-bd14-8f9266bb1ed6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Oil:</span><span></span><span>PSI:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a2933122-7f64-4ebb-9b04-07a7a1eb0e84",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Coolant:</span><span></span><span>Output:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6d6b1f7b-e6aa-48f3-bc69-136845b19548",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "05ed6402-9983-4808-8fe5-50175480bafd",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7fc38b52-c082-4d21-94b1-ef275360478a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d433af06-0a42-4bcf-87c8-ae18bc17398c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4fe40184-17a1-4e5a-96bf-7a6411bfed03",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "86f91139-7725-474b-95dc-ead28794008f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"checks\"><div class=\"chk-item\"><span class=\"lbl\">Bilge Pumps:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">High H2O Alarms:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Sea Fire:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Radar:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">GPS:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">AIS:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Fire Extinguisher Brackets:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Loud Hailer:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Horn:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Compass Light:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Nav Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">N.U.C. Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Monitor VHF 16:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Tight Hatches:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Windlass:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Fire Pump:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">AED:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">O2:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Wipers:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Boat Hook:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Dive Flag:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Permit Flag:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Inverter:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Anchor Shackle:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Stern Ladder Winch:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Spectra Line:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Glass Bottom Seals:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Safety Briefings:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Crew Briefing:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">PAX Briefing:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Escape Hatches:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Emergency Lights:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Clear Path to Life Preservers:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Pump Out Lazarettes:</span><span class=\"val\"></span></div></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b54fad1d-0104-41ad-8feb-291ecd219be6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "799c791f-2f60-4918-8b0c-e9e6cc39cfd0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e7c17fbb-207f-4539-9f53-6422fd3712d8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "643f28b6-452b-4612-8061-a2309bd50855",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\"><span class=\"lbl\">Crew Safety Briefing:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "653e939d-5002-44b9-bb24-37af29b5ca15",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\"><span class=\"lbl\">Topic Discussed:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "63fc0ed1-1884-4ac5-9908-f26e4cd7056c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "748f4a59-8c64-4984-8129-121ad4b4cb7b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1ed0a56-c638-427f-9115-3bb2de6c9879",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fc15b0e4-72ca-449c-933b-ba26fb45bc53",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"checks\"><div class=\"chk-item\"><span class=\"lbl\">Trash:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">CBM:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Black Water Pump Out:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Overboard:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Dock Station:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Filled:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Water Amount:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Shop Inventory/Restock:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Bar:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Tables/Windows:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">Deck Sweep/Hose Down:</span><span class=\"val\"></span></div><div class=\"chk-item\"><span class=\"lbl\">DBR/Paperwork:</span><span class=\"val\"></span></div></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "79f24e4b-8be4-441c-861a-6855b9dfc573",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d9997d3c-5551-4bad-ac5c-014c9fd796e9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "18b6d967-3df9-4f8b-b4c6-f01fe2ff6c05",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f7358b2e-f9da-409e-9ca2-52bdfb5d074c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"trips\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "81e5bba4-011d-4838-ae6d-6ec4c7b871d2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 1 Depart Harbor:</span><span></span><span>Trip 1 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ac865c99-639a-4999-8075-747496980f16",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 2 Depart Harbor:</span><span></span><span>Trip 2 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5a48e7fc-f629-4ea4-a9d1-1c9f89aaa217",
+            "text": {
+              "ops": [
+                {
+                  "insert": "    <div class=\"trip-row\"><span>Trip 3 Depart Harbor:</span><span></span><span>Trip 3 Return Harbor:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4b545f6d-e492-4c99-a752-fe74ac39cecb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  </div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "544ae824-2e69-43e9-a59a-0e7001590707",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ac6cb7e2-2c3f-4e85-9c45-2b23932607d0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "63dc8949-a9cc-48c4-abec-5477aeed120e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"snorkel\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "293c8678-6aa4-4dd2-87fb-d8f2e60c3521",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Snorkel Destination 1</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "64a86fad-763c-443b-b517-67e46df8d7cf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Destination:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6f295f1f-129e-49b3-9568-af5e159561c8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Time In:</span><span></span><span>Time Out:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "da8bd43e-0754-42d0-b9a1-ba9004dd59f0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Wind:</span><span></span><span>Visibility:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d64816b8-bbdb-4c67-9e26-f991bc8dc363",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Current:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "269246a4-a25a-4b9c-adbe-a77f11531205",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Mooring Used:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ccd23bcb-8ef4-4a90-aeda-59008686a3a3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ea9bbcd7-e14d-43e7-9b6c-09abcb37294b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"snorkel\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "214ae17e-453e-4304-bfd0-662f6361296c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Snorkel Destination 2</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8b8b6587-0781-48f8-a49e-32a26add2944",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Destination:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cdcc8c31-a106-40ff-86f0-ec2f746564dd",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Time In:</span><span></span><span>Time Out:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "615a6a01-24fb-4051-b7bd-42f758224185",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Wind:</span><span></span><span>Visibility:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "da0b9897-7300-4fa2-9333-16f4a3aefc6b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Current:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "96347714-d6d3-4524-ae89-a23ba967c400",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Mooring Used:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "97534e6f-fbcd-40ce-acb9-16712e175585",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2cea212d-7464-4778-b1a3-a985b3b1e7fa",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "21de5dca-46bb-41f5-9755-5d9c63c437e8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4e4df017-35a5-4a08-980b-76c1be1bd319",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "551619fc-3482-4d8f-b25a-24bb2ed8742c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">Dinner Cruise</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f988b421-20a1-474b-aedb-0b3e32ea8d74",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>PAX:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0dc48cb4-c8b5-4d71-8c04-52076a324aab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Captain:</span><span>Joe Silva</span><span>Crew:</span><span>Myron Purdy, Stacy Pang, Dede Adsit, Devin Rivera Rodrigues, Meredith Rider</span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "392ebded-a300-40f5-9893-4968fcb9e885",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\"><span>Musician:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1374a1b7-f3a0-43da-b6f3-0238cb01f3c9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2ce32b6e-bc6c-471f-a186-ce501b96ca70",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1f68c326-1a1d-45fb-8893-7fea6fcdbbc6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"section\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b67e7d5f-293a-4a7a-946a-db8b2766a145",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-title\">VHF Radio Check Out</div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d7cd5264-37d1-4de8-9e2b-3a59656555e6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 1:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc10f96a-b54e-4084-b38e-3b2f084f2cd0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 2:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cc637f12-8a3c-4aaf-a753-1d1b87fb434f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 3:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3c1e0a0c-7c41-4670-a70f-7eb66834efb9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Radio 4:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "79f447da-c5a0-4fca-8ae6-03dec9452a40",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">AM Aloha Bucks:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "93a8b7d7-7915-4bcd-97da-e66138591f8c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">DC Aloha Bucks:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "84c852d5-ac6c-443f-8aa0-ad9d4cf71738",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"row\"><span class=\"lbl\">Notes:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fffd610a-743e-45ed-ad10-c43f4a2f5194",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"eng-row\" style=\"margin-top:3px\"><span>EPIRB Test:</span><span></span><span>Date:</span><span></span><span>Init:</span><span></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "025014f1-b0bf-4601-a61e-288e0b948702",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  <div class=\"full-row\" style=\"margin-top:3px\"><span class=\"lbl\">Side Projects:</span><span class=\"val\"></span></div>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3c5cab90-48a2-4674-8a61-004bbb6bfa1c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4ecfe24b-02dd-4273-a836-59bc5965aea8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6184a26f-c91f-4373-8716-cd11925a20ae",
+            "text": {
+              "ops": [
+                {
+                  "insert": "<div class=\"maint-note\">  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d23c1be9-4c91-405d-b897-e95eab84c802",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  Main engine oil, fuel filters, Racor, and generator oil change every 250 hrs.<br/>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "094fe914-e56a-47c6-a9b8-35c426a41636",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  Impellers and pencil zincs changed every 750 hrs. Transmission oil change every 1000 hrs.<br/>  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a50a969b-9fb3-48aa-87ce-3585a32acea3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "  EPIRB tested and checked every month. LOG ALL ITEMS IN MAINTENANCE LOG IN SHEETS.  "
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "91208e98-b509-4167-b521-9a5a7a4a296e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "</div>"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "avatar": {
+      "type": "emoji",
+      "value": "🔋"
+    }
+  }
+}

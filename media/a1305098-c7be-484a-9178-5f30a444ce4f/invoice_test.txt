@@ -1,0 +1,19 @@
+PACIFIC PRODUCE & BEVERAGE CO.
+1234 Kalaeloa Blvd, Kapolei, HI 96707
+INVOICE
+
+Invoice No: PPB-448201
+Invoice Date: 11/03/2026
+Vendor: Pacific Produce & Beverage Co.
+
+Ship To: FROGOS VENTURES - CALYPSO
+
+QTY  UOM  ITEM       DESCRIPTION                     UNIT PRICE   AMOUNT
+4    CS   FS-2041    CHICKEN THIGH BNLS 40LB         $2.89/LB     $462.40
+2    CS   BEV-1180   COCA COLA 12OZ CANS 24CT         $28.50       $57.00
+6    BTL  WINE-0922  KENDALL JACKSON CHARD 750ML      $16.75       $100.50
+12   EA   AMZ-B00XQ  PAPER TOWELS 12 ROLL PACK         $21.99       $263.88
+
+SALES TAX                                                          $41.01
+
+TOTAL DUE                                                        $924.79

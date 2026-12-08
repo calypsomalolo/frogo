@@ -1,0 +1,133 @@
+{
+  "version": "2",
+  "flowTitle": "Auto-Create Daily Logs at 12:01 AM",
+  "trigger": {
+    "valid": true,
+    "displayName": "Every day at 12:00 AM",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.daily",
+      "input": {
+        "timezone": "Pacific/Honolulu",
+        "timeOfDay": "12:00 AM"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "ef88229d-c26f-475f-bd34-001cf0986654",
+      "valid": false,
+      "displayName": "Create Calypso daily log",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@lgsts": {
+              "data": {
+                "value": "missing"
+              },
+              "rank": "1",
+              "fieldId": "@lgsts"
+            },
+            "@vessl": {
+              "data": {
+                "value": "calypso"
+              },
+              "rank": "0",
+              "fieldId": "@vessl"
+            }
+          },
+          "content": "Daily Log — Calypso",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "THbbBmrPZ1bufEFu"
+          }
+        }
+      }
+    },
+    {
+      "name": "c22ddb2c-8fb5-44cc-aabd-ebeda93431d5",
+      "valid": false,
+      "displayName": "Create Malolo daily log",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@lgsts": {
+              "data": {
+                "value": "missing"
+              },
+              "rank": "1",
+              "fieldId": "@lgsts"
+            },
+            "@vessl": {
+              "data": {
+                "value": "malolo"
+              },
+              "rank": "0",
+              "fieldId": "@vessl"
+            }
+          },
+          "content": "Daily Log — Malolo",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "THbbBmrPZ1bufEFu"
+          }
+        }
+      }
+    },
+    {
+      "name": "f62812e3-7c55-47c6-90f0-8a557c40136c",
+      "valid": false,
+      "displayName": "Create Quicksilver daily log",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@lgsts": {
+              "data": {
+                "value": "missing"
+              },
+              "rank": "1",
+              "fieldId": "@lgsts"
+            },
+            "@vessl": {
+              "data": {
+                "value": "quicksilver"
+              },
+              "rank": "0",
+              "fieldId": "@vessl"
+            }
+          },
+          "content": "Daily Log — Quicksilver",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "THbbBmrPZ1bufEFu"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "THbbBmrPZ1bufEFu": {
+      "id": "THbbBmrPZ1bufEFu",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

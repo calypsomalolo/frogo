@@ -1,0 +1,1 @@
+sed: refused: the script repeats a wildcard or a class (`.{0,N}`, `.*`, `[^x]*`), which scans every byte of 2.8 MB of input in this sandbox and would hold it for about 11 s. Read in two steps instead: `grep -n 'phrase one\|phrase two' FILE | head` finds the lines, then `sed -n 'START,ENDp' FILE` prints the text around a hit. Line ranges and literal patterns are fast at any size.

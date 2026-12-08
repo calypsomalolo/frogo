@@ -1,0 +1,1942 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "bdc6a045-505f-498c-a578-7b551b0dab81",
+        "text": {
+          "ops": [
+            {
+              "insert": "Calypso Station Bills — Emergency Duties by Role"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "dde9a8cd-6629-4035-a0d5-9c81d800c0e3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Source document: https://files.taskade.com/space-files/0202b213-00d1-44da-b7f5-7853b91a026a/original/Calypso%20Job%20set%20list%20station%20bills.pdf",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a34c073f-3cae-4f6a-bf54-ab23175391b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "IMPORTANT: Items marked [EMERGENCY] are station bill duties — each crew member's required actions during emergencies (Man Overboard, Fire, Abandon Ship). These are highlighted yellow on the original document.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "abf8c5ca-eb87-49b8-995f-cdb1141f0cbe",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2nd Mate — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ff19b6c3-2ab1-4c6c-8754-ef1a6945d6a6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1f01c8d-83f5-4b63-b81b-2e65d40716b2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd Deck (Lifejacket/ Gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5e5262a5-b343-4b9a-bdbf-646ed5f37ecf",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Float",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "93ab72e4-af97-4a48-854c-697e76f5c41a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd Mate Lookout",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a6e15689-374d-4b14-9374-843e5cdeeaf3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Dive Step/ Slide Life Guard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "553fca19-f023-45f1-9e7e-6c30cc6f2ce7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lunch Set up/ Serve Lunch",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7c6ab797-fe07-494d-aa34-4e0d2c22e897",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ice Cream/ Comment Cards",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "49facf5e-4ac1-40eb-8fbe-eb6c8fe3ab73",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Clear Comment Cards into cash box",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d2820774-b768-42d7-bdb6-f25c340330ee",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "984ed5d0-6268-459f-a12c-fd0839b88b14",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Life Ring/ Clear swim step/ Crowd Control",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c84f2cf2-3dbb-4bb8-b3a1-c1fad7ce4ae8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Primary fire hose/ extinguisher handler",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1532eb31-fc65-43fc-b8a3-eefc19fd09c8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] PFD's/ Assist Pax water entry",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "19d8f603-bf49-40cf-b897-169887666efc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Naturalist — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ca24a274-6c3a-4fa7-a50d-57e313f8acc8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fbbf141c-f23f-4bef-b49b-20b0b720ced8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd deck setup",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fe3b37a4-0099-4a7a-b5cb-38022ece8058",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hot Breakfast Service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "95b7bd0b-863c-4de8-a6ef-b24ab84ac2ad",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st and 2nd site swim Shadow",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "bad695c8-87f2-4196-b40f-0a99083e9898",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Naturalist",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "10fc3ad1-1976-47bb-ab2e-eae4f42f4a5c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Bar Float/ Clean Glass Bottom",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4886fbda-7ca9-4ae0-97e0-92fb2b6a9b13",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lunch Bartender/ Lunch Clean up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dc986666-c0f2-404f-bf24-da504bbb09bc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pursing",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "31d7cf73-7d8e-4403-9535-da56343c8d3b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7d684755-0f5b-4727-b085-63a8142b65bc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Prep O2/ AED/ First aid",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c5a15925-7084-44e0-aa9a-244b94e47a4d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Crowd Control",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "443c57f8-09af-4bf5-8b16-717f70e5ab9b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] Launch Life Rafts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "21f04734-7a66-4308-942b-dc5b5d3b1870",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lead Swim — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "959ba3c4-9409-4302-966b-01511dd77e03",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8efc633e-7173-46d7-92dd-9425fddc370e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Set up Hot Breakfast station/ Cook Eggs/ Sausage",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a75dbf4c-6832-445a-a0ea-bf480e552efd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Waiver table/ 1st deck/ Glass Bottom/ Greet",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3341f0cb-f0df-47b4-abbc-732b8128cdc6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Wetsuit/ RG sales 3rd Deck Down",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "6f41782a-524d-4988-9f25-38ba7879406b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Tie up boat/ Dive mooring/ Far Life Guard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "29c24683-b985-488f-90ab-5375fa0f3c2a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Cocktails/ water - table service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2495e358-36ec-4e34-af97-ee00b6e61cb9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ice Cream/ Comment Cards",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "90a34bd4-4672-4d7c-bfd7-44554b64561c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c31554ac-2b20-4de7-8c33-85bfb6736ffb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Don Rescue vest, Rescue swimmer",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7bb2f40d-0a94-4bf5-b5b6-a861044889ce",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Secondary Hose Handler",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "6a3ea8d3-a1ae-4851-9217-cd86686fdf9c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] Assist with Life Rafts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "52631da3-767f-4a31-bd39-a4ab988c5219",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Galley — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "9132c962-88fa-443f-9605-26813c83b8ac",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f7a6247b-c459-4b10-aeab-b47e5103c99f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Galley Set up/ Supply check",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "bdff431a-8853-4e5e-9db1-73847094c9ef",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Cold Breakfast Service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7e219f3a-d5e2-49ca-a4d0-dc0ab42d5e73",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Wetsuits/ RG Sales",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e0fcc887-f270-401f-b16b-ff54cd1e3941",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Snorkel Site Squeegee/ Heads/ Trash",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "69b25a36-6224-42c7-9bf4-69abcc60d892",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Veggie trays/ Lunch Set up & Serve",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9f1d64d4-1f69-4a95-825a-3dd555acae86",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Galley Clean up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f7482e76-33fe-4243-9a07-974e3113941a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "02b1b0c9-c836-4bb4-8b04-9ddb1f0953d6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Crowd Control",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "6697118d-c577-4f8e-b44c-03970cd867e4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Direct Passengers upwind of Fire",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "965b44da-d7bd-444a-b761-fa139f351cb2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] Crowd control/ assist",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c33accb4-b5ea-4ea3-bb3e-aae2609cdb58",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bow Help — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "6bab8c53-18fa-4851-ad1f-66cefdf4e671",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "de490212-a287-455d-a311-3f144e52007b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "3rd Deck (Life Jacket/ Gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d8855871-cd01-4509-a6e1-45c658df32e7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Greet/ Hot breakfast service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d6d5eaaa-e5d9-4c20-b247-4d08e4b319df",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Bow Help/ Dive Flag",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "777d53b2-95a8-44a4-8960-048c0864909d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Close Lifeguard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7aea8bbc-5c36-4696-b64b-7718889d052c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Water/ Drink table service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "09fcb58e-e190-4340-965b-c1651a81f559",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gear clean/ Booze sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "33650e31-f921-4c60-a1ca-ee432d3a2e39",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "899c6510-47dd-4626-9c6a-f99137917550",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Keep lookout",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1e027119-4fce-40c4-8d38-a2cac3829cdd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Standby to drop dampeners",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "50d90f6c-a64b-4627-bade-88bb2f813527",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] Gather communication devices",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "647bf926-54c8-4a0d-996d-87113a9b7ecc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mid Lifeguard — Daily Duties & Station Bill",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "8732ff62-e423-441e-b976-09b3d9aeb5ea",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Daily Duties",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3548c42f-5f59-41f4-ac33-7a9db586808a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st deck (Lifejacket/ gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7d0c84ff-6eea-446d-9d44-ca2cd6f32050",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gangplank/ Breakwall",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "653e39c4-5909-47e7-b738-4b2d397f9499",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Mid Lifeguard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3a9464b3-283a-42c4-b210-9f4b34d4ffc2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Underway Heads/ Trash",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "bdb93558-8bf3-4f8c-bd79-f98cda8e333a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Water/ Table service/ gear sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "073aebc1-aabc-4684-a023-aac5bae23263",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Fin stock/ Booze sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "663006bc-04e8-4a7c-b1fa-8114a3bb6be0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Emergency Duties (Station Bill)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1c9bb4c0-878c-4e0c-bf7d-d6d2c2721d93",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — M.O.B.] Crowd Control",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8d967ced-fcd2-42e0-ae99-f3f4d3ba0d0c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Fire] Don PFD's/ Launch life rafts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e449bb46-1d32-4487-a9bb-2028ff6407c5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "[EMERGENCY — Abandon Ship] Gather first aid/ medical kit",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔌"
+    }
+  }
+}

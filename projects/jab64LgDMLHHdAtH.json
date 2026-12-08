@@ -1,0 +1,161 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c10",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-5-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c11",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Recoverable checkpoint taken before any Phase 5 file change.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c12",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Files to be changed: src/components/FleetMaintenanceProgram.tsx, src/components/maintenance/ReportProblemForm.tsx, src/lib/reportAttempt.ts, plus new Phase 5 screens and one completion helper.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c13",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Existing projects reused, never duplicated: Fleet Maintenance 474wkz2BmbpiHfbW, Equipment Library ABUK46gfQzedgAEd, Service Settings 8MAtJ98ZXrcXRfUT, Maintenance Calendar QWeedX4hzWEZvuaT, Work Order Photo Upload flow 01M1FP27EK0B33R550TFRCH21K.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c14",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Existing completion logic reused: completeScheduledService (src/lib/maintenance/completeScheduled.ts), submitCompletionWrites (FixDetail), saveStatusUpdate, completeLinkedOccurrence, uploadPhoto/linkPhotosToWorkOrder.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3b0c1f52-9f0e-4b6a-8c71-2d5e6a9b4c15",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 4 was rendering clean before this change (preview 2026-12-02T06:18:29Z).",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "✒️"
+    }
+  }
+}

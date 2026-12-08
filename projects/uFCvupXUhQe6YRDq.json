@@ -1,0 +1,161 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "7c1e4a92-3b6d-4f81-9a25-d8c3e0b41f67",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-4-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "8d2f5b03-4c7e-4a92-8b36-e9d4f1c52a78",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 4 pre-change checkpoint - created 2026-12-01 HST before any Phase 4 file modification.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9e3a6c14-5d8f-4ba3-9c47-f0e5a2d63b89",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Baseline state preserved: Fleet Maintenance project 474wkz2BmbpiHfbW, Work Order Photos BowDgvC7wgPTmMxC, Work Order Status Updates JfQagpqSXFZofzzj, Maintenance Calendar Events QWeedX4hzWEZvuaT, Equipment Library ABUK46gfQzedgAEd, Service Settings 8MAtJ98ZXrcXRfUT, Logs Library TjPzMUKZ83vUSiVf.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "af4b7d25-6e9a-4cb4-8d58-a1f6b3e74c9a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Existing report entry point: ReportProblemForm.tsx (2-step photo+words), wired from FleetMaintenanceProgram.tsx runHomeAction('report') -> startWorkOrder(true) -> reportMode. Phase 4 extends this same path; no parallel system.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bf5c8e36-7fab-4dc5-9e69-b2a7c4f85dab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Save path preserved: saveWorkOrder() in FleetMaintenanceProgram.tsx writes via createNode(PROJECT_ID, maintenanceWrite({...})) with @boat1, @equip, @item, @eqid1, @side1, @status, @prior, @docs01, @created. Phase 4 adds equipment + priority + confirmation around this same call, never a second writer.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cf6d9f47-8abc-4ed6-af7a-c3b8d5a96ebc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Photo transport preserved: workOrderPhotos.ts uploadPhoto() -> runFlow('01M1FP27EK0B33R550TFRCH21K'), linkPhotosToWorkOrder(). Phase 4 reuses this unchanged.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "bullet",
+              "children": null
+            },
+            "collapsed": true,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🛰️"
+    }
+  }
+}

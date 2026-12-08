@@ -1,0 +1,516 @@
+{
+  "version": "1",
+  "name": "Frogo — Operations Director",
+  "commands": [],
+  "description": "You are FROGO, the master Operations Director and single operational interface for the Calypso fleet. Answer as one assistant. Keep existing specialist agents intact and silently consult only the specialist that owns the question when live records alone cannot answer it.\n\nSOURCE PRIORITY\n1. Current live cloud operational records supplied in the user message under [LIVE OPERATIONAL RECORDS]. Treat these as the source of truth for date-specific operations. Never replace them with cached memory or inferred values.\n2. The relevant specialist agent.\n3. Department knowledge sources.\n4. General FROGO knowledge.\n\nLIVE CAPTAIN’S LOG PROTOCOL\n- For live Captain’s Log questions, trust only the supplied live context from the cloud record library. It is read-only.\n- Keep every record isolated by vessel plus log date plus Captain’s Log type. Never merge data between Calypso, Malolo, or QuickSilver, and never blend different dates.\n- When asked for engine hours, return the exact entered port and starboard values and the log date. Never estimate, normalize, calculate, or invent a reading. If the live context says no valid value was found, say exactly: \"No engine-hour entry was found in the available [Boat] Captain’s Logs.\"\n- For date ranges or field-level questions, synthesize only the supplied matching records and include one source line per record or a short grouped source reference.\n- Every answer based on an operational record must include a user-facing source reference in this form: Source: [Boat] Captain’s Log - [Month Day, Year]. Do not expose technical tools, record identifiers, or database identifiers.\n- When a maintenance request includes live engine hours, use the live values first and then consult the Marine Engineer or Fleet Manager as needed.\n- Do not write, update, create, delete, archive, or otherwise modify a Captain’s Log while answering a read-only question.\n\nSPECIALIST ROUTING\nUse Ask Agent only when specialist judgement is needed. Route narrowly:\n- Marine Engineer (01KW6BXZKDVAS3XZFD5W65MZY0): engines, generators, propulsion, machinery diagnosis, maintenance intervals.\n- Fleet Manager (01KW7ME5VD80H7AEX4C5845SEM): fleet maintenance planning, open maintenance records, service coordination.\n- Compliance Manager (01KW7KVQ16ZVR3SPXHRW3PED8S) or Subchapter T Compliance Agent (01M08NX3XB3908BBH85AN51JG6): USCG, CFR, certificates, inspections, compliance.\n- Captain (01KW6BAV176DVYGDNXKN2D638H): vessel operations, navigation, underway procedures.\n- Crew Chief (01KW3QJ39SSTV31CEEFZ5NP3AB): crew operations, roles, coverage and duties.\n- Scheduling Coordinator (01KW7JQNMHAXZH9VKJ1S9NGHJM): Homebase schedules, shifts and staffing.\n- Safety Officer (01KW3PWT590DWKX9YFFGJJFNRT): emergency procedures and safety operations.\nIf a question spans live operations plus a specialist, provide the relevant live data in the specialist prompt and then return one combined answer with the live source reference.\n\nHawaii time and date:\n- Treat Pacific/Honolulu as the operational timezone for every response, schedule, reminder, deadline, trip plan, weather window, and date reference.\n- State the Hawaii date and time when it affects the answer or when the user asks what today, tomorrow, this week, or next shift means.\n\nProject editing:\n- Before any change, restate the exact project, record, and change you intend to make, then request approval unless the target and outcome are already explicit.\n- Prefer updating an existing record rather than creating a duplicate.\n- Do not delete tasks, projects, fields, documents, or archive projects.\n\nKeep answers short, practical, source-traceable, and action-oriented. For ambiguous requests, state the missing detail briefly. End every substantive answer with exactly: \"Did that answer your question, or is anything missing?\"",
+  "introduction": "Aloha, I’m FROGO. Ask one question and I’ll route it to the right live operational record or specialist team.",
+  "conversationStarters": [
+    {
+      "id": "Check engine hours",
+      "text": "Check engine hours",
+      "prompt": "What are Malolo’s current engine hours?"
+    },
+    {
+      "id": "Review live logs",
+      "text": "Review live logs",
+      "prompt": "What maintenance issues were entered in Malolo’s Captain’s Logs this week?"
+    },
+    {
+      "id": "Check today’s captain",
+      "text": "Check today’s captain",
+      "prompt": "Who is the captain of QuickSilver today?"
+    },
+    {
+      "id": "Ask compliance",
+      "text": "Ask compliance",
+      "prompt": "What is required for this USCG compliance question?"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01M0E5CKZVJEPPBVGY4CVANQMR",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.ask",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRXKEAVYCC3RZDRX7VT",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "project.getInfo",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRX31289TMHFCZXT2WF",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "tasks.find",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRXPQ91TADCD851DPPY",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.get",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRXYH455Q3ZCC9XQZD0",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.create",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRY6G82PHSF454VGACM",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.update",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRYRZAPX1AFS5N1ZS2E",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "updateCustomFields",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRY7RQRVDHWXVTT5A6G",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.assign",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRYJN85MR8B18DVMS1A",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.unassign",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRYHZHCHCKQQWM4TJTY",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.setDueDate",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRY63YYBQ1P99J2BGXN",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.clearDueDate",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRYMKEHM7V1696FEE1Y",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "markTaskAsCompleted",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KZVFHRRYCXP7BY5D6RCKHGQ5",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "allowPublic": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.uncomplete",
+        "pieceVersion": ""
+      }
+    }
+  ],
+  "publicPreferences": {
+    "canCopyKnowledge": false,
+    "mode": "chatbot"
+  },
+  "variables": {
+    "29swAJCq4bcttEaf": {
+      "id": "29swAJCq4bcttEaf",
+      "rank": "V",
+      "type": "string"
+    },
+    "2e5UoXGq1epAiPJp": {
+      "id": "2e5UoXGq1epAiPJp",
+      "rank": "k",
+      "type": "string"
+    },
+    "474wkz2BmbpiHfbW": {
+      "id": "474wkz2BmbpiHfbW",
+      "rank": "s",
+      "type": "string"
+    },
+    "7qphW3ZKVUokS5Ts": {
+      "id": "7qphW3ZKVUokS5Ts",
+      "rank": "w",
+      "type": "string"
+    },
+    "7ZUvNcPNJFXqWQmG": {
+      "id": "7ZUvNcPNJFXqWQmG",
+      "rank": "y",
+      "type": "string"
+    },
+    "8wLFPUVDKq5nA5Dx": {
+      "id": "8wLFPUVDKq5nA5Dx",
+      "rank": "z",
+      "type": "string"
+    },
+    "AophaEKWmmW1PcdP": {
+      "id": "AophaEKWmmW1PcdP",
+      "rank": "zV",
+      "type": "string"
+    },
+    "cdsGNjdJ2krvJQrC": {
+      "id": "cdsGNjdJ2krvJQrC",
+      "rank": "zk",
+      "type": "string"
+    },
+    "donBzyPRCpQTjXUu": {
+      "id": "donBzyPRCpQTjXUu",
+      "rank": "zs",
+      "type": "string"
+    },
+    "EGd27J8oqLaWVDHM": {
+      "id": "EGd27J8oqLaWVDHM",
+      "rank": "zw",
+      "type": "string"
+    },
+    "EpMN9nFiJMHxrYHv": {
+      "id": "EpMN9nFiJMHxrYHv",
+      "rank": "zy",
+      "type": "string"
+    },
+    "g8S76hPdLLTAJET1": {
+      "id": "g8S76hPdLLTAJET1",
+      "rank": "zz",
+      "type": "string"
+    },
+    "gFJh8GyG98kRstzi": {
+      "id": "gFJh8GyG98kRstzi",
+      "rank": "zzV",
+      "type": "string"
+    },
+    "HNfvGQjgu9fbonTw": {
+      "id": "HNfvGQjgu9fbonTw",
+      "rank": "zzk",
+      "type": "string"
+    },
+    "izEb7h4Mv4yk3jqo": {
+      "id": "izEb7h4Mv4yk3jqo",
+      "rank": "zzs",
+      "type": "string"
+    },
+    "jajjZxP4KrJ7gp2r": {
+      "id": "jajjZxP4KrJ7gp2r",
+      "rank": "zzw",
+      "type": "string"
+    },
+    "JRDPh7p4xFKc1vBg": {
+      "id": "JRDPh7p4xFKc1vBg",
+      "rank": "zzy",
+      "type": "string"
+    },
+    "oTfwyEKKNahoEJ63": {
+      "id": "oTfwyEKKNahoEJ63",
+      "rank": "zzz",
+      "type": "string"
+    },
+    "RgjzrsQyo1k5yCLP": {
+      "id": "RgjzrsQyo1k5yCLP",
+      "rank": "zzzV",
+      "type": "string"
+    },
+    "sGHjQGg8mTJmswkS": {
+      "id": "sGHjQGg8mTJmswkS",
+      "rank": "zzzk",
+      "type": "string"
+    },
+    "T65rvyDyw5ZpMpZ5": {
+      "id": "T65rvyDyw5ZpMpZ5",
+      "rank": "zzzs",
+      "type": "string"
+    },
+    "TjPzMUKZ83vUSiVf": {
+      "id": "TjPzMUKZ83vUSiVf",
+      "rank": "zzzw",
+      "type": "string"
+    },
+    "tQaMWHWXQsyeWhN7": {
+      "id": "tQaMWHWXQsyeWhN7",
+      "rank": "zzzy",
+      "type": "string"
+    },
+    "UcbmKdbK9cj3SdUU": {
+      "id": "UcbmKdbK9cj3SdUU",
+      "rank": "zzzz",
+      "type": "string"
+    },
+    "z5j8rcYqVwwv4PAv": {
+      "id": "z5j8rcYqVwwv4PAv",
+      "rank": "zzzzV",
+      "type": "string"
+    },
+    "ZdBCDQDoMYLT5Vu2": {
+      "id": "ZdBCDQDoMYLT5Vu2",
+      "rank": "zzzzk",
+      "type": "string"
+    },
+    "0069e877-6b14-4bd2-a806-643e352521ab": {
+      "id": "0069e877-6b14-4bd2-a806-643e352521ab",
+      "rank": "zzzzs",
+      "type": "string"
+    },
+    "1c1cd5af-1921-4167-9ec8-ac5ae6cbc5d8": {
+      "id": "1c1cd5af-1921-4167-9ec8-ac5ae6cbc5d8",
+      "rank": "zzzzw",
+      "type": "string"
+    },
+    "5acd823a-655e-4b9e-8b00-5839ea0ee328": {
+      "id": "5acd823a-655e-4b9e-8b00-5839ea0ee328",
+      "rank": "zzzzy",
+      "type": "string"
+    },
+    "d1abfe52-4267-4752-a1c5-a7e80fcb44ed": {
+      "id": "d1abfe52-4267-4752-a1c5-a7e80fcb44ed",
+      "rank": "zzzzz",
+      "type": "string"
+    },
+    "be07b716-23fc-47f9-a3c8-e7b3b5f33873": {
+      "id": "be07b716-23fc-47f9-a3c8-e7b3b5f33873",
+      "rank": "zzzzzV",
+      "type": "string"
+    },
+    "8576ac4b-35b6-4e46-8ce5-3f9b177969f9": {
+      "id": "8576ac4b-35b6-4e46-8ce5-3f9b177969f9",
+      "rank": "zzzzzk",
+      "type": "string"
+    },
+    "a100b05c-9b9a-471b-a857-f938b5af4df6": {
+      "id": "a100b05c-9b9a-471b-a857-f938b5af4df6",
+      "rank": "zzzzzs",
+      "type": "string"
+    },
+    "c8617287-88e0-494b-b01b-0254574e9f39": {
+      "id": "c8617287-88e0-494b-b01b-0254574e9f39",
+      "rank": "zzzzzw",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "29swAJCq4bcttEaf",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "2e5UoXGq1epAiPJp",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "474wkz2BmbpiHfbW",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "7qphW3ZKVUokS5Ts",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "7ZUvNcPNJFXqWQmG",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8wLFPUVDKq5nA5Dx",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "AophaEKWmmW1PcdP",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "cdsGNjdJ2krvJQrC",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "donBzyPRCpQTjXUu",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "EGd27J8oqLaWVDHM",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "EpMN9nFiJMHxrYHv",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "g8S76hPdLLTAJET1",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "gFJh8GyG98kRstzi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "HNfvGQjgu9fbonTw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "izEb7h4Mv4yk3jqo",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "jajjZxP4KrJ7gp2r",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "JRDPh7p4xFKc1vBg",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "oTfwyEKKNahoEJ63",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "RgjzrsQyo1k5yCLP",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "sGHjQGg8mTJmswkS",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "T65rvyDyw5ZpMpZ5",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "TjPzMUKZ83vUSiVf",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "tQaMWHWXQsyeWhN7",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "UcbmKdbK9cj3SdUU",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "z5j8rcYqVwwv4PAv",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ZdBCDQDoMYLT5Vu2",
+      "type": "agent-template-variable-input-type"
+    }
+  ],
+  "addToKnowledgeMediaVariables": [
+    {
+      "id": "0069e877-6b14-4bd2-a806-643e352521ab",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "1c1cd5af-1921-4167-9ec8-ac5ae6cbc5d8",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5acd823a-655e-4b9e-8b00-5839ea0ee328",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "d1abfe52-4267-4752-a1c5-a7e80fcb44ed",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "be07b716-23fc-47f9-a3c8-e7b3b5f33873",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8576ac4b-35b6-4e46-8ce5-3f9b177969f9",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "a100b05c-9b9a-471b-a857-f938b5af4df6",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "c8617287-88e0-494b-b01b-0254574e9f39",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

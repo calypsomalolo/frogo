@@ -1,0 +1,77 @@
+{
+  "version": "2",
+  "flowTitle": "Homebase Roster Sync",
+  "trigger": {
+    "valid": true,
+    "displayName": "Daily Homebase Roster Sync",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.daily",
+      "input": {
+        "timezone": "Pacific/Honolulu",
+        "timeOfDay": "6:00 AM"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "f4263206-c397-4f69-9209-c45d8d4a78c8",
+      "valid": true,
+      "displayName": "Check Employee Profiles for sync",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "project.export",
+        "input": {
+          "format": "markdown",
+          "projectId": "UcbmKdbK9cj3SdUU"
+        }
+      }
+    },
+    {
+      "name": "52105571-8c14-49bb-9489-09fb42643442",
+      "valid": true,
+      "displayName": "Analyze roster changes & generate sync report",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "{{ f4263206-c397-4f69-9209-c45d8d4a78c8[\"content\"] }}",
+          "prompt": "You are a Homebase roster sync agent for a maritime crew management system. Analyze the current Employee Profiles project data below and generate a sync status report.\n\nCheck for:\n1. Employees whose status is 'Needs Homebase Review' — these need manager attention\n2. Profiles with completion below 60% — flag as 'Incomplete Profile'\n3. Any employees who should be marked inactive\n4. New employees that may need to be added\n\nProvide a brief summary with counts and action items. Format as a clear report."
+        }
+      }
+    },
+    {
+      "name": "5648c186-3089-46ef-bbde-4e97e7439eba",
+      "valid": false,
+      "displayName": "Create sync report task",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "content": "Homebase Sync Report — {{ trigger[\"triggerTime\"] }}\n\n{{ 52105571-8c14-49bb-9489-09fb42643442[\"result\"] }}",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "UcbmKdbK9cj3SdUU"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "UcbmKdbK9cj3SdUU": {
+      "id": "UcbmKdbK9cj3SdUU",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

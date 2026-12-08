@@ -1,0 +1,63 @@
+name: Frog OS iOS Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          cache-dependency-path: app/capacitor-ios/package-lock.json
+
+      - name: Install Capacitor dependencies
+        working-directory: app/capacitor-ios
+        run: npm ci
+
+      - name: Copy exported web assets
+        run: |
+          # Replace this step with your actual artifact download if the web
+          # build is produced in a separate workflow.
+          mkdir -p app/capacitor-ios/dist
+          cp -R path/to/exported/dist/* app/capacitor-ios/dist/
+
+      - name: Setup iOS project
+        working-directory: app/capacitor-ios
+        run: npm run setup
+
+      - name: Build and archive
+        working-directory: app/capacitor-ios
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          PROVISIONING_PROFILE_SPECIFIER: ${{ secrets.PROVISIONING_PROFILE_SPECIFIER }}
+        run: npm run build:ios
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrogOS.ipa
+          path: app/capacitor-ios/build/FrogOS-ipa/*.ipa
+
+      - name: Upload to TestFlight
+        working-directory: app/capacitor-ios
+        env:
+          APP_STORE_CONNECT_API_KEY_KEY_ID: ${{ secrets.APPLE_KEY_ID }}
+          APP_STORE_CONNECT_API_KEY_ISSUER_ID: ${{ secrets.APPLE_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_KEY: ${{ secrets.APPLE_P8_BASE64 }}
+        run: |
+          xcrun altool --upload-app \
+            --type ios \
+            --file build/FrogOS-ipa/Frog\ OS.ipa \
+            --apiKey ${{ secrets.APPLE_KEY_ID }} \
+            --apiIssuer ${{ secrets.APPLE_ISSUER_ID }}

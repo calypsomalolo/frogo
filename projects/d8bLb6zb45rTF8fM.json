@@ -1,0 +1,1041 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "9807afd0-a957-4694-9886-530e6b2fdda5",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO Document Scanner Requirements"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "cdcaa623-f4a2-4669-98a2-0d668111d6ab",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Requested - the clauses this build owes",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "42015ab1-b7a1-42d1-ab47-d8ff76568524",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Create a pre-scanner checkpoint named FROGO — BEFORE DOCUMENT SCANNER: BUILT - checkpoint WkFve8XAvyJvnwaT.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3851c05c-5047-4fdf-ae1f-5d157fe1465f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Add an isolated mobile scanner beside Choose PDF with camera capture, preview, page controls, readable processing, temporary-memory-only data, and final file size: "
+                    },
+                    {
+                      "insert": "BUI",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "L"
+                    },
+                    {
+                      "insert": "T",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " - "
+                    },
+                    {
+                      "insert": "ma",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "n"
+                    },
+                    {
+                      "insert": "ual",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "f",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "ur-c",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "rn",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "adju",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "s"
+                    },
+                    {
+                      "insert": "tm",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "nt",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " is s"
+                    },
+                    {
+                      "insert": "uppl",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ie"
+                    },
+                    {
+                      "insert": "d as",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " the re"
+                    },
+                    {
+                      "insert": "liabl",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e f"
+                    },
+                    {
+                      "insert": "al",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "l"
+                    },
+                    {
+                      "insert": "b",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ac"
+                    },
+                    {
+                      "insert": "k",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1bda5397-3f50-471f-8bd5-6c693e18d198",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Create one multipage application/pdf File without base64, persistent browser storage, individual-page uploads, or external scanning service: "
+                    },
+                    {
+                      "insert": "BUI",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "L"
+                    },
+                    {
+                      "insert": "T",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " - t"
+                    },
+                    {
+                      "insert": "h",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e b"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "w",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "se"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " co"
+                    },
+                    {
+                      "insert": "nst",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ru"
+                    },
+                    {
+                      "insert": "c",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ts o"
+                    },
+                    {
+                      "insert": "ne",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "com",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "pr"
+                    },
+                    {
+                      "insert": "ess",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ed "
+                    },
+                    {
+                      "insert": "File ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "f"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "m",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " te"
+                    },
+                    {
+                      "insert": "m",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "p"
+                    },
+                    {
+                      "insert": "o",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ra"
+                    },
+                    {
+                      "insert": "ry pag",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e "
+                    },
+                    {
+                      "insert": "B",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "l"
+                    },
+                    {
+                      "insert": "ob",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "s."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8fa071a8-6396-4ebe-8fab-b9bf2034da2e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hand the generated File into the established compliance form without changing PDF upload, Taskade Media, compliance record, preview, or refresh paths: "
+                    },
+                    {
+                      "insert": "BUI",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "L"
+                    },
+                    {
+                      "insert": "T",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " - "
+                    },
+                    {
+                      "insert": "au",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "tho"
+                    },
+                    {
+                      "insert": "riz",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ed "
+                    },
+                    {
+                      "insert": "ch",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "oose"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "s",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ea"
+                    },
+                    {
+                      "insert": "m",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "acc",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ept"
+                    },
+                    {
+                      "insert": "s",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " one "
+                    },
+                    {
+                      "insert": "ap",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "pli"
+                    },
+                    {
+                      "insert": "ca",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "t"
+                    },
+                    {
+                      "insert": "i",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "on"
+                    },
+                    {
+                      "insert": "/p",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "d"
+                    },
+                    {
+                      "insert": "f",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " File, "
+                    },
+                    {
+                      "insert": "t",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "h"
+                    },
+                    {
+                      "insert": "en",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " the e"
+                    },
+                    {
+                      "insert": "xi",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "st"
+                    },
+                    {
+                      "insert": "ing",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " sa"
+                    },
+                    {
+                      "insert": "ve",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "ac",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "t"
+                    },
+                    {
+                      "insert": "i",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "n",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "remain",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "s the "
+                    },
+                    {
+                      "insert": "o",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "n"
+                    },
+                    {
+                      "insert": "ly",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "l"
+                    },
+                    {
+                      "insert": "oad",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "er."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "508e1e94-a2d1-41bf-a204-6d0acad920c4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Verify build safety, camera capability, one-page and multipage scan controls, generated MIME type and size, protected handoff, normal PDF regression, and report device-only checks honestly: "
+                    },
+                    {
+                      "insert": "P",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "AR"
+                    },
+                    {
+                      "insert": "TIAL",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " - a"
+                    },
+                    {
+                      "insert": "pp re",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "n"
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "er "
+                    },
+                    {
+                      "insert": "is ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "c"
+                    },
+                    {
+                      "insert": "l",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "an;",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "bro",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ws"
+                    },
+                    {
+                      "insert": "er",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " a"
+                    },
+                    {
+                      "insert": "n",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "d "
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "vi",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ce "
+                    },
+                    {
+                      "insert": "in",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ter"
+                    },
+                    {
+                      "insert": "a",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ct"
+                    },
+                    {
+                      "insert": "io",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ns sti"
+                    },
+                    {
+                      "insert": "ll",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " n"
+                    },
+                    {
+                      "insert": "e",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "op",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "a"
+                    },
+                    {
+                      "insert": "t",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "or "
+                    },
+                    {
+                      "insert": "te",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "sti"
+                    },
+                    {
+                      "insert": "ng",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "527d5221-9861-484d-a470-70ebeab0a1e6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Rollback immediately to FROGO — BEFORE DOCUMENT SCANNER if existing PDF upload breaks: OPEN safety condition.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0bf9bf13-9400-44f0-ab12-9441e758b024",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "A",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "uthorize"
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " an"
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "im",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "p"
+                    },
+                    {
+                      "insert": "l",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "me",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "nt"
+                    },
+                    {
+                      "insert": "ed:",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " the protected PdfUploadSheet accept"
+                    },
+                    {
+                      "insert": "s",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " one completed application/pdf File from "
+                    },
+                    {
+                      "insert": "the",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " isolated scanner. "
+                    },
+                    {
+                      "insert": "N",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o "
+                    },
+                    {
+                      "insert": "up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "l"
+                    },
+                    {
+                      "insert": "oad,",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "M",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "di",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "a, "
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "cord,",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "p",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "re"
+                    },
+                    {
+                      "insert": "vi",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "w,",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " o"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "re",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "f"
+                    },
+                    {
+                      "insert": "r",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "sh",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "oper",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "a"
+                    },
+                    {
+                      "insert": "ti",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "o"
+                    },
+                    {
+                      "insert": "n",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " c"
+                    },
+                    {
+                      "insert": "h",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "an"
+                    },
+                    {
+                      "insert": "g",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "d",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "☑️"
+    }
+  }
+}

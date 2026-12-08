@@ -1,0 +1,219 @@
+{
+  "version": "2",
+  "flowTitle": "FROGos Inventory Invoice Read",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "pageCount": {
+            "type": "number"
+          },
+          "vendorHint": {
+            "type": "string",
+            "description": "Input for vendorHint"
+          },
+          "documentUrl": {
+            "type": "string",
+            "description": "Input for documentUrl"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b1a7c2d3-4e5f-4a6b-8c9d-0e1f2a3b4c5d",
+      "valid": true,
+      "displayName": "Read Invoice File",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "pdf.convertToText",
+        "input": {
+          "pdfUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+        }
+      }
+    },
+    {
+      "name": "c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e",
+      "valid": true,
+      "displayName": "Extract Invoice Data",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Pages in this invoice document: {{ trigger[\"body\"][\"pageCount\"] }}\nSupplier named by the crew (may be blank): {{ trigger[\"body\"][\"vendorHint\"] }}\n\nInvoice text:\n{{ b1a7c2d3-4e5f-4a6b-8c9d-0e1f2a3b4c5d[\"content\"] }}",
+          "output": {
+            "type": "object",
+            "required": [
+              "vendor",
+              "invoiceNumber",
+              "invoiceDate",
+              "currency",
+              "lineItems",
+              "subtotal",
+              "tax",
+              "otherCharges",
+              "total",
+              "unreadable",
+              "notes"
+            ],
+            "properties": {
+              "tax": {
+                "type": "string",
+                "description": "Total tax as printed, digits and decimal point only. Empty string when not printed."
+              },
+              "notes": {
+                "type": "string",
+                "description": "Short note about anything a reviewer must check, for example a page with no line items or a total that did not print. Empty string when nothing needs checking."
+              },
+              "total": {
+                "type": "string",
+                "description": "Invoice total as printed, digits and decimal point only. Empty string when not printed."
+              },
+              "vendor": {
+                "type": "string",
+                "description": "Supplier or vendor name as printed at the top of the invoice. Empty string when not printed."
+              },
+              "currency": {
+                "type": "string",
+                "description": "Currency code printed on the invoice, e.g. USD. Empty string when not printed."
+              },
+              "subtotal": {
+                "type": "string",
+                "description": "Invoice subtotal as printed, digits and decimal point only, no currency symbol. Empty string when not printed."
+              },
+              "lineItems": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "description",
+                    "sku",
+                    "quantity",
+                    "uom",
+                    "unitPrice",
+                    "extendedTotal",
+                    "page",
+                    "uncertain"
+                  ],
+                  "properties": {
+                    "sku": {
+                      "type": "string",
+                      "description": "Item number, SKU, UPC or product code when printed; empty string otherwise."
+                    },
+                    "uom": {
+                      "type": "string",
+                      "description": "Unit of measure as printed, e.g. CS, EA, LB, GAL, BTL."
+                    },
+                    "page": {
+                      "type": "number",
+                      "description": "Page number of this invoice document where the line appears, starting at 1."
+                    },
+                    "quantity": {
+                      "type": "string",
+                      "description": "Quantity shipped or received as printed, digits and decimals only, e.g. 2 or 12.5. Empty string when not printed."
+                    },
+                    "uncertain": {
+                      "type": "string",
+                      "description": "Name the value you could not read confidently (for example: quantity). Empty string when every value of this line was clearly printed."
+                    },
+                    "unitPrice": {
+                      "type": "string",
+                      "description": "Unit price as printed, digits and decimal point only, no currency symbol or thousands separators. Empty string when not printed."
+                    },
+                    "description": {
+                      "type": "string",
+                      "description": "Product description exactly as printed."
+                    },
+                    "extendedTotal": {
+                      "type": "string",
+                      "description": "Extended line total as printed, digits and decimal point only. Empty string when not printed."
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "description": "Every product line printed on the invoice, in printed order. One entry per printed line. Never merge two printed lines into one and never drop a line. Do not repeat a line that appears twice only because the continuation header of a new page repeats it."
+              },
+              "unreadable": {
+                "type": "string",
+                "description": "If the invoice text was empty or unreadable, say so plainly here, otherwise return an empty string."
+              },
+              "invoiceDate": {
+                "type": "string",
+                "description": "Invoice date in YYYY-MM-DD when a date is printed, otherwise empty string."
+              },
+              "otherCharges": {
+                "type": "string",
+                "description": "Other charges, fees, deposits or freight totalled as printed, digits and decimal point only. Empty string when not printed."
+              },
+              "invoiceNumber": {
+                "type": "string",
+                "description": "Invoice number exactly as printed. Empty string when not printed."
+              }
+            },
+            "additionalProperties": false
+          },
+          "prompt": "You are reading a supplier invoice for a Hawaii boat tour company. Extract the invoice particulars exactly as printed. Copy values verbatim: do not calculate, infer, normalise, round or invent anything. If a value is not printed on this invoice, return an empty string for it. Do not guess a quantity, price or total from the product name or from another line. Read every page: the document may contain several pages of line items, and a line's quantity or price can sit on the line below its description. Deduplicate only exact repeats of the same printed line (the same invoice number and the same description, quantity and extended total); never merge two different products and never drop a line you are unsure about - list it and put the unclear value's name in its uncertain field. The suppliers vary (broadline food distributors, beverage distributors, liquor and wine wholesalers, online retailers and local vendors), so use the printed column headers rather than any expected layout. Return every key in the schema."
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "documentUrl": "{{ trigger[\"body\"][\"documentUrl\"] }}"
+            },
+            {
+              "vendor": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"vendor\"] }}"
+            },
+            {
+              "invoiceNumber": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"invoiceNumber\"] }}"
+            },
+            {
+              "invoiceDate": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"invoiceDate\"] }}"
+            },
+            {
+              "currency": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"currency\"] }}"
+            },
+            {
+              "lineItems": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"lineItems\"] }}"
+            },
+            {
+              "subtotal": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"subtotal\"] }}"
+            },
+            {
+              "tax": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"tax\"] }}"
+            },
+            {
+              "otherCharges": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"otherCharges\"] }}"
+            },
+            {
+              "total": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"total\"] }}"
+            },
+            {
+              "unreadable": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"unreadable\"] }}"
+            },
+            {
+              "notes": "{{ c2b8d3e4-5f6a-4b7c-9d0e-1f2a3b4c5d6e[\"notes\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

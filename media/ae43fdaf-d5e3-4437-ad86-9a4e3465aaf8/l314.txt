@@ -1,0 +1,1 @@
+    {showWorkOrder && <WorkOrder form={form} setForm={setForm} saving={saving} error={error} photos={photos} addPhotos={(files) => void addPhotos(files)} removePhoto={removePhoto} retryPhoto={(key) => void retryPhoto(key)} captureMode={captureMode} close={() => { setShowWorkOrder(false); setCaptureMode(false); setError(''); }} save={() => void saveWorkOrder()} />}

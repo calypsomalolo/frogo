@@ -1,0 +1,1167 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "ccf7ea61-e5b7-47f1-9b97-983e22ad5c8e",
+        "text": {
+          "ops": [
+            {
+              "insert": "Calypso Daily Job Set List"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "df66f868-7b68-43b6-9e5f-5a4a8e7247c6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Source document: https://files.taskade.com/space-files/b1430f51-cc67-439a-b977-f5d9fce9c3ee/original/Calypso%20Job%20set%20list.pdf",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d2481507-9f49-4a48-b262-6880accb37ad",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2nd Mate",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a44c3e7f-3ec3-4100-babb-b0170c347d0f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd Deck (Lifejacket/ Gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e36038cd-a9e8-4d89-ae00-29dbb3171755",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Float",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fc2c27e7-117d-4a01-a86f-4bd872bc53f7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd Mate Lookout",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8dfac9cb-e8ae-48bf-a01d-23dd0dc5c1cc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Dive Step/ Slide Life Guard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0ad7026f-f797-49d6-85b3-0388859a39e9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lunch Set up/ Serve Lunch",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8421217a-6627-4fef-bb93-cd3e4208070d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ice Cream/ Comment Cards",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2e4a2e6c-b33e-4172-a9af-72d75a4fbddd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Clear Comment Cards into cash box",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "560b18f2-277d-4166-9931-3a4cf149b6ed",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Naturalist",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "cbe8e5d6-ee37-4b48-afa3-a59a4d1c0ad3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2nd deck setup",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ebcbf63e-5b2d-4dad-ac97-ec25faa4a7a0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hot Breakfast Service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "34be3fa1-be83-4fe3-b2ec-d82490994698",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st and 2nd site swim Shadow",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9094c18c-d4fc-417b-953b-d963eae3311d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Naturalist",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d2c37182-7ec7-44e3-9660-b759f8783271",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Bar Float/ Clean Glass Bottom",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e363633f-f3cc-4aa5-bd85-d46019dc6997",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lunch Bartender/ Lunch Clean up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "04ed916c-a80f-42f5-a151-078053a2cca4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pursing",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "44f15e64-0067-4afc-936a-d5053139ac18",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lead Swim",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ff343662-18b4-4825-9663-d549702a722b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Set up Hot Breakfast station/ Cook Eggs/ Sausage",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3e2db34e-2901-44a6-83fd-33b7b023fdf9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Waiver table/ 1st deck/ Glass Bottom/ Greet",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7e55634c-898e-452e-9b50-ec5691a6eb8b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Wetsuit/ RG sales 3rd Deck Down",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "31e4a0bb-a9e9-4396-b325-8681e53c3970",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Tie up boat/ Dive mooring/ Far Life Guard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "826062cc-17c1-4d56-a9b9-2629c64cbabb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Cocktails/ water - table service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3dc6098-3206-4e0c-bde6-fdc5cc1d808b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ice Cream/ Comment Cards",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a128cf9c-8765-4ab5-818a-234cdf33ae11",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Galley",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ab43807a-2593-4469-b82a-f19c443ea48a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Galley Set up/ Supply check",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "81ef6e6e-0501-4800-9f2e-3baaaba1d1ad",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Cold Breakfast Service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9715a069-e323-486c-b1d6-d7db5a955a0f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Wetsuits/ RG Sales",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ec321038-91e8-4487-bdd0-c38d795587f5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Snorkel Site Squeegee/ Heads/ Trash",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b064a8c3-691a-4145-b8e5-d68d5391cc5b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Veggie trays/ Lunch Set up & Serve",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ce630f99-4995-4dec-9811-6676b2bb8841",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Galley Clean up",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f149fb66-65b7-4a1c-9b0a-bb0fb4424756",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bow Help",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "7bb0485a-c1f4-439e-a0b2-a88f0927a4d4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "3rd Deck (Life Jacket/ Gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "174942e2-304e-41d6-8c9c-b806b24c6338",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Greet/ Hot breakfast service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "acc42c6a-2aff-42c1-9aec-ecdc7422fab1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Bow Help/ Dive Flag",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9a30d743-2366-466b-ad20-b9d1dce452e0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Close Lifeguard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0a5ecfe1-4b0b-44e5-8afd-4155f828daca",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Water/ Drink table service",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9f1cb7d-2e48-41af-828c-54544a36f3ae",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gear clean/ Booze sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "aafde8b6-2fa3-48b1-a082-a1478c6f894c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mid Lifeguard",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c4953670-41d4-4d10-8540-8808bc783e57",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st deck (Lifejacket/ gear)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e15a3241-9500-4360-86c5-d3691bfc1ad8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gangplank/ Breakwall",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "259ddb85-96d9-4c4a-babb-a615000f8258",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Mid Lifeguard",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ccff3965-25ca-488e-a62a-b97accc2876a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Underway Heads/ Trash",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "731aaa7e-d11d-40b9-afc7-677c9267db40",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Water/ Table service/ gear sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "59c43998-59c8-4864-9e3c-3cfa835038fb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Fin stock/ Booze sweep",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🧪"
+    }
+  }
+}

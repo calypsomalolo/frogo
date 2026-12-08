@@ -1,0 +1,413 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c7a10001-0001-4000-8000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-INCIDENT-INDEX-BACKUP-2026-09-17"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c7a10001-0001-4000-8000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "READ-ONLY REFERENCE. Snapshot of the Frogo Logs Library incident index taken before the Close / Finalize update on 2026-09-17. Nothing here is written back to the library. Source project: Frogo Logs Library TjPzMUKZ83vUSiVf. Reports stay nested under their Incident Folder rows at Boat Log Library > Vessel > Incident Reports.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c7a10001-0001-4000-8000-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Typed Incident Report rows present before the update (Record ID, vessel, incident date, library status)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000004",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "33c1b480-f4f4-4502-8191-dfd126552bac - Quicksilver - 2026-08-12 - Draft - Adam bishop reporting, injured party Jade lang",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000005",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "3921042b - Quicksilver - Brannon Valdez (First Mate) report",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000006",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "55fa26d8-652c-4947-bdb2-ea6d031b9b8b - Calypso - 2026-08-13 - Draft - System Verification report",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000007",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "b76e587d-d0a9-40f5-a058-af13bcd55046 - Calypso - 2026-09-03 - Draft - Joseph Rodarte report",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000008",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "70e084d4-e83d-4d26-ba88-bcb1860ffb62 - Malolo - 2026-09-03 - Draft - Mn report",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-000000000009",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "58d40a22 - Unnamed report row",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c7a10001-0001-4000-8000-00000000000a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Incident Folder rows present before the update",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-00000000000b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Artie Akmakjian - 09-03-2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-00000000000c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Verification Passenger - 08-13-2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-00000000000d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Unnamed Injured Party - 08-12-2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7a10001-0001-4000-8000-00000000000e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Unnamed Injured Party - 09-03-2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c7a10001-0001-4000-8000-00000000000f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Legacy untyped rows titled \"[Vessel] Incident File - [date]\" also exist in the library from an earlier build. They carry no Record Type and are not read by the current Incident Reports screen. Leave them in place - they are not touched by this update.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c7a10001-0001-4000-8000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Library field ids used by incident records: @rctyp Record Type, @rvess Vessel, @lgdat Log Date, @rmnth Month, @ryear Year, @rstts Status (draft/completed only), @rrecid Record ID, @rshid Shared Incident ID, @rsepi Separate Report ID, @htmlf Complete HTML Form Data, @rsign Signature Data, @ipnme Injured Party Name, @iprol Person Role, @isvat Saved At, @incno Incident Number, @rvers Version.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "⚕️"
+    }
+  }
+}

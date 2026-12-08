@@ -1,0 +1,16 @@
+{
+  "args": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "br, gzip, deflate", 
+    "Accept-Language": "*", 
+    "Baggage": "sentry-environment=production,sentry-release=6.288.0,sentry-public_key=e5789c1671b341e99a15ac63f9f6f294,sentry-trace_id=f299f53bd32743b9a0f6f7c4ab8e017e,sentry-org_id=4505191584890880,sentry-sample_rand=0.09657183897426735", 
+    "Host": "httpbin.org", 
+    "Sec-Fetch-Mode": "cors", 
+    "Sentry-Trace": "f299f53bd32743b9a0f6f7c4ab8e017e-a14e2d306c12dc7d", 
+    "User-Agent": "undici", 
+    "X-Amzn-Trace-Id": "Root=1-6ad552b3-4cc687e2203336b717bf3ffa"
+  }, 
+  "origin": "44.222.18.130", 
+  "url": "https://httpbin.org/get"
+}

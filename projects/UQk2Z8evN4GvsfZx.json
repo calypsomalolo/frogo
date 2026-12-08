@@ -1,0 +1,136 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "3d1f0c3a-9e2a-4f0b-8a33-1f9c55aa0c01",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Maintenance-Phase-2-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "3d1f0c3a-9e2a-4f0b-8a33-1f9c55aa0c02",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Phase 2 checkpoint - Maintenance work orders",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d1f0c3a-9e2a-4f0b-8a33-1f9c55aa0c03",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Checkpoint taken 2026-12-02 (HST). Phase 2 code edits had already started before this snapshot, so this is a restore point, not a pre-change baseline.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d1f0c3a-9e2a-4f0b-8a33-1f9c55aa0c04",
+            "text": {
+              "ops": [
+                {
+                  "insert": "To restore: Version history in the app menu, or revert these files - src/components/maintenance/FixList.tsx, src/components/maintenance/FixDetail.tsx, src/components/maintenance/MaintenanceHomeScreen.tsx (vessel image block only), src/components/FleetMaintenanceProgram.tsx (route line), src/lib/workOrderTriage.ts (new).",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3d1f0c3a-9e2a-4f0b-8a33-1f9c55aa0c05",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched: Fleet Maintenance project 474wkz2BmbpiHfbW, shared status updates JfQagpqSXFZofzzj, shared work-order photos BowDgvC7wgPTmMxC. No projects, fields, statuses or flows created or removed.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🔍"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+function MaintenancePulse({ completed, people, pending, openCount, onOpenPending, onOpenCompleted, onOpenBriefing }: { completed: Row[]; people: string[]; pending: Row[]; openCount: number; onOpenPending: () => void; onOpenCompleted: () => void; onOpenBriefing: () => void }) {

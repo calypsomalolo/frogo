@@ -1,0 +1,2126 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b8f1c2d4-6a35-4e79-9d02-71c4e5a83f6b",
+        "text": {
+          "ops": [
+            {
+              "insert": "Work Order Status Updates"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "56d19e9f-ecdf-471b-9777-0b6d75297562",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - In Progress 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "0c742f22-eaac-4497-aa37-6e6d5935a12b",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-09",
+                  "time": "21:28:13",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@suby1": "Shiloh"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0c3cfb70-29bf-48cd-b545-b5743a65460e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "quicksilver - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "7a400001-4444-4a44-8a44-000000000019",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "05:37:51",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "quicksilver",
+              "@supct": 100,
+              "@suby1": "Adam"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f4b2357b-c0f7-4775-9979-f7d5bb98adbf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "quicksilver - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "b1ad3c95-df4d-4f53-a35f-76409d4a2962",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "05:38:25",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "quicksilver",
+              "@supct": 100,
+              "@suby1": "Adam"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1869624e-c206-4e03-a4de-13ca814365c9",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - In Progress 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "8155d11a-1c70-47be-abe4-6a5b96f56950",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "19:48:12",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@surem": "Install",
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "fa9329bc-ec25-40d7-9460-e1900f938b82",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - On Hold 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "8155d11a-1c70-47be-abe4-6a5b96f56950",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "onhold"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "21:53:29",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@surem": "Postponed until we can find a tech to get them in",
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1b07675-7ebe-47c3-8626-856aa4dcff60",
+            "text": {
+              "ops": [
+                {
+                  "insert": "quicksilver - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "7cc3543b-a88a-4975-9a5c-d45696c813da",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-11",
+                  "time": "21:56:47",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "quicksilver",
+              "@supct": 0,
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "92516482-ae90-49b4-a5ff-ae4caa5c3b67",
+            "text": {
+              "ops": [
+                {
+                  "insert": "malolo - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "7b495821-af24-4059-bffc-61c6f975f2e5",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-13",
+                  "time": "02:39:50",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "malolo",
+              "@supct": 0,
+              "@sudon": "All tested- no deficiencies",
+              "@suby1": "JP"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a00febc8-6315-4c6a-bbe0-b1ccaed73b10",
+            "text": {
+              "ops": [
+                {
+                  "insert": "malolo - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "a215ccb7-4696-4a74-b9d0-023ce87dbbd3",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-13",
+                  "time": "02:45:42",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "malolo",
+              "@supct": 100,
+              "@sudon": "Test complete",
+              "@suby1": "JP"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "610e0771-b3eb-4703-b63e-82f11dc5531d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "f3ca509e-8b34-42ba-a3a1-100bb7571aa8",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-15",
+                  "time": "01:24:20",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c00f9c4a-eac1-4f50-9ef1-e3bcec8c4b17",
+            "text": {
+              "ops": [
+                {
+                  "insert": "quicksilver - On Hold 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "c0b5eb42-4ddf-4770-8dcf-22aaf68508c2",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "onhold"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-15",
+                  "time": "01:25:03",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "quicksilver",
+              "@supct": 0,
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3ca2ba09-c4f5-446c-839e-be87cb15743f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "0c742f22-eaac-4497-aa37-6e6d5935a12b",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-15",
+                  "time": "01:26:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8e697821-84e7-4c8f-9f22-73627070a6ba",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - New 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@supts": "2” schedule 80 ball valve",
+              "@suurl": "https://files.taskade.com/space-files/6152542f-d99f-4e7c-a907-7cc3955e1934/original/IMG_5264.jpg",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "new"
+              },
+              "@suwo1": "8a8b7a8f-975b-42c6-b4d1-1170e60f069a",
+              "@suby1": "Michael Worrell",
+              "@surem": "Finished",
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-15",
+                  "time": "14:53:02",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e2e5077f-f434-49a3-b931-d4d520e5327f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "bc6919f7-3ebe-4113-884d-9485cc0d4633",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-15",
+                  "time": "21:01:08",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 0,
+              "@suby1": "JohnEdwards",
+              "@suurl": "https://files.taskade.com/space-files/baf80c48-7d4d-410d-9f25-29bb96ab0df8/original/IMG_6475.jpg"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ac32e085-5563-4e2d-9177-6316474c1ae6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "malolo - Completed 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "1a555746-b248-4ed5-ad27-a5a756a54152",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-21",
+                  "time": "18:47:50",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "malolo",
+              "@supct": 0,
+              "@suby1": "Cole Guenther"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1c09a7d6-58f9-42e2-b731-16c8705328e5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - In Progress 50%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "3b9bbc94-353b-4aaf-ab04-57c19d0df9b1",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-21",
+                  "time": "18:49:26",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 50,
+              "@sudon": "two out of four rackets are complete and ready to be installed",
+              "@surem": "2 more brackets need to be fabricated and installed",
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "37880ae4-580c-4e96-ba19-196fae1daf2d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - In Progress 50%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "3b9bbc94-353b-4aaf-ab04-57c19d0df9b1",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-21",
+                  "time": "20:37:55",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 50,
+              "@suby1": "Cole Guenther"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5ce6b2c3-2c75-41fe-82bd-fc734848d60f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "3b9bbc94-353b-4aaf-ab04-57c19d0df9b1",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-22",
+                  "time": "02:46:54",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 100,
+              "@sudon": "Installed all four second deck speaker mount.  Repaired exaisting speakers and wiring all work looks super nice.",
+              "@suby1": "Cole Guenther"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "643658cb-45c4-4a4f-9d4f-82f5649582c1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - In Progress 25%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "8155d11a-1c70-47be-abe4-6a5b96f56950",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "02:38:42",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 25,
+              "@sudon": "First one installed to 8 feet depth and 10,000 KIPS load locked",
+              "@surem": "Two more for Calypso and two more for Malolo",
+              "@suby1": "Michael Worrell"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f29f9777-d7f6-4687-97ba-721de0bff162",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "f4880b58-7884-4d7f-8777-053f758b6289",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "06:14:41",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Starboard side dripless packing",
+              "@suby1": "Cole"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8ad9b8f4-ff14-4e5d-b4c5-9540ea4099b2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "fde589e8-07fd-47a1-bee6-457fbe402aad",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "06:15:12",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Stbd engine room exhaust fan",
+              "@supts": "Delta y fan",
+              "@suby1": "Cole"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3b3d7a05-5235-4ba2-9fd8-a03475412153",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "a95130b7-1714-4958-afc5-b8afabdeb887",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "06:15:39",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Starboard side dripless packing",
+              "@suby1": "Crew not recorded"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "dbbd0e03-49c7-4f1f-9b04-c660637694c2",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - In Progress 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "e560cd91-a527-4cd6-aa4f-e30aec0bb898",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "20:35:19",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Quicksilver",
+              "@supct": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7ad817fb-8b83-4696-bbb4-2b0666aecfba",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "a99919f9-0a17-4d2c-837c-f5059f63bc0d",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "23:14:32",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Quicksilver",
+              "@supct": 100,
+              "@sudon": "Replace bracket with aluminium bracket and get rust stain off of the paint",
+              "@suby1": "Crew not recorded"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "77873056-5b31-4334-b53d-74deb3a2ff14",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - In Progress 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "281dfe61-41ac-41eb-945c-46adc1fba72e",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "19:54:23",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Malolo",
+              "@supct": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0c0770b0-3f1f-4ba9-b7b9-c8d89ef90db0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - In Progress 0%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "c0b5eb42-4ddf-4770-8dcf-22aaf68508c2",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "inprogress"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "20:50:46",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Quicksilver",
+              "@supct": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8c53c7fb-c66d-4cfd-adb4-877ef6eb2b9a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "6095ce5f-c61d-414b-9385-8b3c0bf59850",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "20:52:18",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Heat exchanger/ leaking on discharge sea elbow",
+              "@supts": "Remove sealing donut from shop engine",
+              "@suby1": "Cole shilo johnny"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6f349a3e-973d-4c7d-b2bb-3b9895785399",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "983961dd-63b0-431b-9dee-252f09f5c7fc",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "20:52:43",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Stbd engine room exhaust fan",
+              "@supts": "Delta y fan",
+              "@suby1": "Cole"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e10a0020-044f-44dc-8624-741ef3790be6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "b2d39633-c5a6-4817-add2-7c863a7bdf51",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "20:55:20",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Malolo",
+              "@supct": 100,
+              "@sudon": "Burn this whole fucking place down",
+              "@suby1": "Crew not recorded"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5952ffd4-55d0-4555-8c2b-1fddc644a879",
+            "text": {
+              "ops": [
+                {
+                  "insert": "calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "7c9c9a0c-904d-499c-98bc-d3efce55ffaa",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-05",
+                  "time": "00:06:59",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "calypso",
+              "@supct": 100,
+              "@suby1": "Cole Guenther",
+              "@suurl": "https://files.taskade.com/space-files/72626d52-3793-46de-bf5c-6f94611d5de3/original/image.jpg"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b55559c1-2ecc-4109-b2ed-e24c1e47de41",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - Completed 100%"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@suwo1": "258b2839-89d2-470f-8dbe-01aebb3a7029",
+              "@sust1": {
+                "type": "Select",
+                "optionId": "complete"
+              },
+              "@suat1": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-05",
+                  "time": "00:41:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@subt1": "Calypso",
+              "@supct": 100,
+              "@sudon": "Add black Hydro turf to the white space there right on the aft end of the boarding gate. on the sponson",
+              "@suby1": "Crew not recorded"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z"
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV"
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk"
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs"
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw"
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy"
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz"
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV"
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk"
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z"
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV"
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk"
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs"
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw"
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy"
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz"
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV"
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk"
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z"
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV"
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk"
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs"
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw"
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy"
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz"
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV"
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk"
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z"
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV"
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk"
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs"
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw"
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy"
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz"
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV"
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk"
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@suwo1": {
+            "id": "/attributes/@suwo1",
+            "fieldPath": "/attributes/@suwo1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@subt1": {
+            "id": "/attributes/@subt1",
+            "fieldPath": "/attributes/@subt1",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@sust1": {
+            "id": "/attributes/@sust1",
+            "fieldPath": "/attributes/@sust1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@supct": {
+            "id": "/attributes/@supct",
+            "fieldPath": "/attributes/@supct",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@sudon": {
+            "id": "/attributes/@sudon",
+            "fieldPath": "/attributes/@sudon",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@surem": {
+            "id": "/attributes/@surem",
+            "fieldPath": "/attributes/@surem",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@supts": {
+            "id": "/attributes/@supts",
+            "fieldPath": "/attributes/@supts",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@suby1": {
+            "id": "/attributes/@suby1",
+            "fieldPath": "/attributes/@suby1",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@suat1": {
+            "id": "/attributes/@suat1",
+            "fieldPath": "/attributes/@suat1",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@suurl": {
+            "id": "/attributes/@suurl",
+            "fieldPath": "/attributes/@suurl",
+            "rank": "zzs",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@sudon": {
+        "type": "string",
+        "displayName": "Work Completed"
+      },
+      "@supts": {
+        "type": "string",
+        "displayName": "Parts Used or Needed"
+      },
+      "@suurl": {
+        "type": "string",
+        "displayName": "Photo URLs"
+      },
+      "@sust1": {
+        "type": "Select",
+        "displayName": "Status",
+        "options": {
+          "new": {
+            "id": "new",
+            "name": "New",
+            "color": "#64748B",
+            "rank": "0"
+          },
+          "inprogress": {
+            "id": "inprogress",
+            "name": "In Progress",
+            "color": "#8B5CF6",
+            "rank": "1"
+          },
+          "waitparts": {
+            "id": "waitparts",
+            "name": "Waiting for Parts",
+            "color": "#EA580C",
+            "rank": "2"
+          },
+          "onhold": {
+            "id": "onhold",
+            "name": "On Hold",
+            "color": "#DC2626",
+            "rank": "3"
+          },
+          "review": {
+            "id": "review",
+            "name": "Ready for Review",
+            "color": "#0EA5E9",
+            "rank": "4"
+          },
+          "complete": {
+            "id": "complete",
+            "name": "Completed",
+            "color": "#10B981",
+            "rank": "5"
+          }
+        }
+      },
+      "@suwo1": {
+        "type": "string",
+        "displayName": "Work Order ID"
+      },
+      "@suby1": {
+        "type": "string",
+        "displayName": "Updated By"
+      },
+      "@surem": {
+        "type": "string",
+        "displayName": "Remaining Work"
+      },
+      "@suat1": {
+        "type": "DateTime",
+        "title": "Updated At"
+      },
+      "@subt1": {
+        "type": "string",
+        "displayName": "Boat"
+      },
+      "@supct": {
+        "type": "number",
+        "displayName": "Percent Complete",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "☑️"
+    }
+  }
+}

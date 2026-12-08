@@ -1,0 +1,694 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "1c431ee8-29de-4ff3-8a94-d374d4ca13b7",
+        "text": {
+          "ops": [
+            {
+              "insert": "46 CFR Subchapter T — Small Passenger Vessels Reference"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "227a6db3-186e-4107-b83f-cddfa27f1a27",
+            "text": {
+              "ops": [
+                {
+                  "insert": "46 CFR Subchapter T Overview",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "9b74f213-3478-4ef7-931c-911b78bea631",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Applies to vessels under 100 gross tons carrying more than 6 passengers (at least 1 for hire), or chartered vessels with crew carrying more than 6, or more than 12 without crew.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567891",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 175 — General Provisions",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b2c3d4e5-f678-90ab-cdef-123456789012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§175.100 Purpose: Implement inspection and certification requirements for small passenger vessels.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3d4e5f6-7890-abcd-ef12-345678901234",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§175.400 Key Definitions: Coastwise (≤20 nm offshore), Limited Coastwise (≤20 nm from harbor of safe refuge), Lakes/Bays/Sounds, Rivers, Oceans (>20 nm offshore), Harbor of safe refuge, Passenger, Passenger for hire, Master, OCMI.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d4e5f678-90ab-cdef-1234-567890abcdef",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 176 — Inspection and Certification",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e5f67890-abcd-ef12-3456-7890abcdef01",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§176.100 COI Required: Vessel may not operate without valid Certificate of Inspection on board.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f6789012-3456-7890-abcd-ef1234567890",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§176.107 COI Validity: 1 year for international voyage vessels (>12 passengers). 5 years for all other vessels.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a7890123-4567-890a-bcde-f12345678901",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§176.500 Annual Inspection: Required within 3 months before or after each anniversary date of the COI.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b8901234-5678-90ab-cdef-123456789012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§176.600 Drydock Intervals: Salt water exposure >3 months = drydock every 2 years. Salt water ≤3 months = drydock every 5 years. Underwater survey (UWILD) may be approved as alternative for vessels <15 years old.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c9012345-6789-0abc-def1-234567890123",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 178 — Intact Stability",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d0123456-7890-abcd-ef12-345678901234",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§178.310 General Stability: Each vessel must comply with Parts 170 and 171 in each loading condition. Alternative: simplified stability proof test (SST) for vessels ≤65 ft not making international voyages.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e1234567-890a-bcde-f123-456789012345",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§178.330 Simplified Stability Proof Test (SST): Must be conducted with tanks 3/4 full, total passenger/crew/variable load weight aboard, VCG ≥30 in (seated) or ≥39 in (standing) above deck. Max heel angle: 14 degrees.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f2345678-90ab-cdef-1234-567890123456",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 180 — Lifesaving Equipment",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a3456789-0abc-def1-2345-678901234567",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§180.64 EPIRB: Required on vessels operating on high seas or >3 miles from Great Lakes coastline. Must be Category 1, 406 MHz, float-free auto-activating.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b4567890-abcd-ef12-3456-789012345678",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§180.71 Life Jackets: Adult life jacket for every person aboard. Child life jackets ≥10% of max passengers (or 5% if all extended-size adult jackets provided). Unless COI endorses adults only.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c5678901-bcde-f123-4567-890123456789",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§180.68 Distress Signals: Oceans/Coastwise/Limited Coastwise/Great Lakes: 6 red hand flares + 6 orange smoke signals. Lakes/Bays/Sounds/Rivers: 3 red flares + 3 orange smoke signals.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d6789012-cdef-1234-5678-901234567890",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 181 — Fire Protection Equipment",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e7890123-def1-2345-6789-012345678901",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§181.400 Fixed Fire Extinguishing Required in: propulsion machinery spaces, internal combustion engines >50 hp, oil-fired boilers, gasoline machinery/fuel tanks, inaccessible cargo spaces, paint lockers, flammable liquid storerooms.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f8901234-ef12-3456-7890-123456789012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§181.500 Portable Fire Extinguishers: Operating station: 1 × B-I or C-I. Machinery space: 1 × B-II located just outside exit. Accommodation: 1 × A-II per 2,500 sq ft. Galley: 1 × A-II or B-II.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a9012345-f123-4567-8901-234567890123",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Part 185 — Operations",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b0123456-1234-5678-9012-345678901234",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§185.202 Marine Casualty Notice: Immediately notify nearest Sector/Marine Inspection/Group Office for: unintended grounding, loss of propulsion/steering, fire/flooding, death, injury requiring professional medical treatment, or property damage >$25,000.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c1234567-2345-6789-0123-456789012345",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§185.506 Passenger Safety Orientation: Before underway, inform all passengers of: emergency exit locations, life jacket stowage, donning demonstration, instruction placard locations, life jacket wearing policy, and reduced manning status (if applicable).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d2345678-3456-7890-1234-567890123456",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "§185.420 Crew Training: Each crew member must be trained at first employment and at least every 3 months on emergency duties, station bill assignments, and abandon-ship procedures.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "e3456789-4567-8901-2345-678901234567",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CFR Document Source",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f4567890-5678-9012-3456-789012345678",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Full PDF: 46 CFR Subchapter T 2026 Edition — https://files.taskade.com/space-files/ab7db616-9cb5-4167-9189-699a7ff7ad04/original/Cfr2026.pdf",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📌"
+    }
+  }
+}

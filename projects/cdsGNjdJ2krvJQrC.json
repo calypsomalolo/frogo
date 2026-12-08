@@ -1,0 +1,564 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "f48336a7-38d5-45f7-bd53-9f0b4017e7d5",
+        "text": {
+          "ops": [
+            {
+              "insert": "USCG Certificate of Documentation – Vessel CALYPSO"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "94b55154-d550-4ba3-8a20-d243b5196d43",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Certificate Details",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "9dbf6686-5b1b-49df-accf-43a2c4142dac",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel Name: CALYPSO",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "0a4181dd-6d97-4ddb-9ff9-833b99da91b5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Hull Material: Aluminum",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "17d98d32-120a-4da6-9c1d-1881bd97592c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Mechanical Propulsion: Yes",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "b764958a-4f64-40e1-a0bb-2f23bdcab800",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Gross Tonnage: 63 GRT",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "07c4d58e-f02c-4987-b565-f7e131d469dc",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Net Tonnage: 50 NRT",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "29ec4c72-fb13-4039-8e9d-c6c12d6bb2ef",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Length: 69.8 ft",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "5cfb63ed-b1f1-413a-afac-114778ddbb36",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Breadth: 30.8 ft",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "8d151d88-0de3-411d-83db-36c060c7b22c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Depth: 9.0 ft",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "85a83b5a-1c37-4a94-ac5c-8ab7c9f3915b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Place Built: Honolulu, HI",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "76f252f2-01c9-4a45-b3c3-d7bfd401dfa8",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Owner: KAHIKOLU LTD",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "485808fe-9919-4818-ae04-bb97fffba5f3",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Managing Owner: KAHIKOLU LTD, 195 Kahana Ridge Dr (Lahaina, HI), PO Box 3059, Wailuku HI 96793",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "e3160486-baad-4fb1-9081-f033411247ba",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Operational Endorsements: COASTWISE",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "dc230d56-212f-4246-841e-db91a843d851",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Restrictions: NONE | Entitlements: NONE",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "39fb34da-fddb-4cad-9e1c-c7b9f1c8df7e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Official Number: 1254243",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4abb3aeb-7fb7-4c43-9aed-3cd3377596b9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "IMO / Other Number: 00020B715",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4fd9c250-d11b-4534-887b-c4061186bf89",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Year Completed: 2017",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2b19a745-6f2c-4001-a402-5ea2071f0d8e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hailing Port: MAALAEA HI",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "3b5bdb61-7dcf-4bf4-ae41-c7b1e01a9826",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Validity",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "42dc7a4b-6f0a-4183-86e3-b9fdc7d75be9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Issue Date: August 11, 2025",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f69f5a96-f040-4976-a3aa-5631a5ba9c93",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Certificate Expires: August 31, 2026",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🎓"
+    }
+  }
+}

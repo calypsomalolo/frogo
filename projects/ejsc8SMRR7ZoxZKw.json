@@ -1,0 +1,2979 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "9a1f4c22-6d3e-4a51-b7c8-1e2f30d4a5b6",
+        "text": {
+          "ops": [
+            {
+              "insert": "Import Audit Report - Fleet Maintenance"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Reconciliation complete - 2026-09-01",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Source rows imported: Quicksilver 139, Malolo 139, Calypso 196. Total 474 event records, plus 53 pre-existing records, for 527 Fleet Maintenance records.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Duplicate prevention rule: each source row has a stable Import Key in the format BOAT-SHEET-YYYYMMDD-N. Before any future import, match the Import Key and update the existing row rather than create a new one. No duplicate Import Keys were found in this repair.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Source mapping rule: one dated source row becomes one maintenance record. Retain source file, source row, date, crew, side, hours, notes, parts, and service interval. Do not merge same-day entries from different source sheets.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Legacy roll-up summaries were preserved but relabeled Archived duplicate import summary. The app now excludes these summaries from overview and completed-history lists, so individual source events are the authoritative record.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7de00001-eeee-4dee-8dee-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Review queue: 25 source rows were marked draft for unclear or contradictory dates, hours, or source structure. 8 records remain open, including Calypso house battery replacement and Quicksilver's missing-EPIRB-check compliance gap.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0001-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Read-only audit. No maintenance data was created, changed, merged or deleted. #audit",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Method: every sheet of each uploaded PDF was read and its dated rows counted, then compared against every record stored in the Fleet Maintenance project (474wkz2BmbpiHfbW). Comparison is row-by-row against the source, not against the upload confirmation."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0002-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Headline: the original import summarised the logs instead of importing their rows",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "missing"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "Not one dated row from any source log exists in Frogo as its own maintenance record. What was created instead is a small set of index records per boat, each holding a prose summary plus a link back to the PDF. Every individual service event, its date, its hours, its crew and its notes therefore lives only inside the attached PDF and cannot be searched, filtered, reported on, or marked complete in Frogo."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0003-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - source file and sheet coverage",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@ashet": "All 21 sheets",
+              "@adetl": "File in use: Calypso Maint Log.pdf. 21 sheets: General Maint (3 pages), Epirb, Main engines Oil, Main engine Details (blank), Plumbing (blank), Batteries/Electrical, Batteries/Electrical details (blank), Transmission, Transmission Details, Impellers and zincs, Impeller Details, Generator Oil, Generator Details, Rudders (blank), Rudder Details, Fuel Filters, Fuel Details, Cooling, Cooling Details. Dated source rows: General Maint 98, Epirb 24, Main engine oil 16, Generator 22, Fuel filters 10, Impellers and zincs 9, Cooling 7, Transmission 5, Batteries 4.",
+              "@acnt1": 195
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0004-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - 195 source rows, 0 imported as records, 18 summary records created",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "counts"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "Source dated rows: 195. Calypso records in Frogo: 21 total, made up of 18 import-derived summary records, 1 record that matches nothing in the source, and 2 work orders entered by hand in the app (Isinglass repair, Bow bridle dock). Matched individual records: 0. Missing individual records: 195.",
+              "@acnt1": 195
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0005-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - the log was imported twice, leaving two parallel sets of records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "duplicate"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@afrec": "Two sets, linked to two different uploaded copies of the same PDF",
+              "@adetl": "One set links to the copy at space-files/dd23c826 and the other to space-files/0a864db5. Duplicated pairs: General maintenance history, 2026 update and General maintenance history. Main engines equipment details and Main engines service history. EPIRB inspection history and Safety, electrical and cooling history. Generator, transmission, impeller and fuel appear once per set as well. The two sets do not agree with each other: one says general maintenance runs through 2026-08-17, the other says 2026-08-07."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0006-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso EPIRB - 19 of 20 recorded check dates do not exist in the source",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Epirb",
+              "@asrow": "Source check dates: 9/1/24, 10/1/24, 11/1/24, 12/4/24, 1/4/24, 2/24/25, 3/7/25, 3/7/25 install new hydrostatic release, 4/11/25, 5/1-6/13 dry dock, 6/28/25, 7/4/25, 8/2/25, 9/6/25, 10/16/25, 11/3/25, 12/28/25, 1/10/26, 2/9/26, 3/6/26, 4/6/26, 05/01/26, 06/01/26, 07/03/2026",
+              "@afrec": "Calypso - EPIRB inspection history",
+              "@adetl": "Frogo lists 2024-09-12, 2024-10-11, 2024-12-14, 2025-01-24, 2025-02-24, 2025-03-17, 2025-04-17, 2025-06-23, 2025-07-25, 2025-08-24, 2025-09-25, 2025-10-15, 2025-11-15, 2025-12-15, 2026-01-26, 2026-03-05, 2026-04-02, 2026-05-01, 2026-06-06, 2026-07-03. Only 2026-07-03 appears in the source. The source has 24 rows, Frogo lists 20. The hydrostatic release is dated 2025-03-17 in Frogo and 3/7/25 in the source."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0007-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso EPIRB - registration expiry recorded as the check date instead of the expiry",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Epirb",
+              "@asrow": "4/6/26 row: Registration Expiration 07/30/2026. 07/03/2026 row: Battery 07/06/2028",
+              "@afrec": "Calypso - EPIRB inspection history",
+              "@adetl": "Frogo says registration expiration was recorded as 2026-07-03, which is a check date, not an expiry. The source records registration expiration as 2026-07-30. That is a compliance date, and as stored it reads as already expired rather than as a date that has since passed and needs re-checking."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0008-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso main engines - a next-service target was recorded as a completed service",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Main engines Oil",
+              "@asrow": "07/03/2026. Port 14803, STBD 14752, Shiloh / Cole, Next Change Port 15053, Next Change Stbd 15002",
+              "@afrec": "Calypso - Main engines service history and Main engines equipment details",
+              "@adetl": "Frogo records a completed oil service on 2026-07-06 at port 15,053 and starboard 15,002 hours. Those two numbers are the next-change targets from the 2026-07-03 row, not a service that happened. The last real paired oil service in the source is 2026-07-03 at port 14,803 and starboard 14,752. The effect is that Calypso looks 250 hours further along than it is, so the next oil change is being counted from the wrong point."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0009-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso cooling - 6 of 7 recorded dates do not exist in the source",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Cooling",
+              "@asrow": "Source rows: 8/14/23 heat exchanger back flush, 8/21/23 boiled heat exchanger 3 days, 3/7/24 heat exchanger rebuilt at 10403, 11/19/24 raw water basket 11940 and heat exchanger 11908, 06/29/2026 raw water basket leak starboard generator 2650, 07/26/2026 cleaned sea strainers main and generator, 1/31/26 starboard engine thermostat",
+              "@afrec": "Calypso - Cooling-system equipment details",
+              "@adetl": "Frogo lists 2023-01-24, 2023-02-17, 2024-07-24, 2024-11-19, 2025-09-02, 2026-01-26 and 2026-01-16. Only 2024-11-19 exists in the source. The two 2023 heat-exchanger jobs, the 2024-03-07 rebuild, the 2026-06-29 generator basket leak and the 2026-07-26 sea-strainer clean are all absent, and four dates in Frogo have no source at all."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0010-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso electrical - four of five statements misread the source row",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Batteries/Electrical",
+              "@asrow": "10/12/2023 Kyle/Michael Removed 8 lifeline agms from boat due to low voltage. 10/15/2023 Kyle Added 4 flooded L16 Interstate Bateries 6v. 11/5/23 Kyle/Chris Traced short on port main deck cabin lights, aft light fixed and replaced. 07/10/2026 Cole Replace 24v 12v boy lights power converter",
+              "@afrec": "Calypso - Batteries and electrical history",
+              "@adetl": "Frogo says: lowering all eight lifeline amps because of low voltage (source says the 8 AGM batteries were removed), adding a flooded L16 interstate battery (source says 4 were added), 2025-11-05 replacing a port navigation-light converter (source row is 11/5/23 and describes tracing a short in the port main deck cabin lights), 2026-07-10 replacing a 24V to 120V power converter (source says 24v to 12v buoy-light converter), and 2026-08-02 fitting a new battery charger and house battery (that job is in General Maint dated 07/31 and typed as 07/31/2016)."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0011-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - a work order in Frogo that appears nowhere in the source log",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "notinsource"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@afrec": "Calypso - Port main engine oil and filter service, marked Completed, due 2026-08-15",
+              "@adetl": "This record carries 1,248 engine hours and says the last service was at 998 hours on 2026-04-22. Calypso main engines are at roughly 15,000 hours throughout the source log, and neither 1,248 nor 998 nor 2026-04-22 appears anywhere in it. It reads as placeholder data left in the live system, and because it is marked Completed at a low hour count it can pull engine-hour figures and next-service maths off course."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0012-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - equipment reference details recorded with wrong digits",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "incomplete"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "Fuel Details, Cooling Details, Rudder Details",
+              "@asrow": "Wings Power System 808-871-6624. Cooling serial Q19/14707701/01. Rudder model Jastram B&H",
+              "@afrec": "Calypso fuel, cooling and rudder equipment records",
+              "@adetl": "Frogo stores the Wings Power System number as 808-871-6824, one digit wrong, and repeats that same wrong number on the Quicksilver main-engine record. The cooling serial is stored as Q19/1470701/01, missing a 7. The rudder model is stored as Jastram 88H where the source reads Jastram B&H. Worth a human read on the rudder model, since the source itself is ambiguous."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0013-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - general maintenance history stops short of the last source entries",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "missing"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "General Maint page 3",
+              "@asrow": "08/09/2026 Cole Prime paint port wall for gate. 08/17/2026 Cole Replace number three and number two fans port engine room.",
+              "@afrec": "Calypso - General maintenance history",
+              "@adetl": "One of the two duplicate general-maintenance records says the history runs through 2026-08-07, which leaves the last two source entries out. The other duplicate says 2026-08-17. Neither holds the individual rows, so the two most recent Calypso jobs are only visible by opening the PDF."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0014-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - source rows that cannot be read reliably and need a human eye",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "uninterp"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "General Maint, Generator Oil, Epirb",
+              "@asrow": "3/102026. 06/22/0202. 07/31/2016. 2/24 with no year. April 2026 with no day. 1/4/24 sitting between 12/4/24 and 2/24/25. Generator rows dated 3/ and 1/1/15/26 and 1/18/23. 5/1 - 6/13 dry dock. 07/04/2026 07/05/2026 and 07/25/2026 07/26/2025 double-dated rows.",
+              "@adetl": "Fourteen source rows carry dates that are mistyped, partial, or impossible. Most look like obvious typing slips (07/31/2016 for 2026, 06/22/0202 for 06/22/2026, 1/4/24 for 1/4/25) but each one needs a person who knows the work to confirm before it is imported, because guessing a year on a compliance record is not safe. The generator sheet also has two rows with no hour reading at all.",
+              "@acnt1": 14
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0015-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso generator - hour meter resets at the April 2026 generator replacement",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "incomplete"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Generator Oil, General Maint",
+              "@asrow": "9/25/25 12641.2 hours. April 2026 Mike shilo JohnEdwards Removed and replaced generator. 07/18/2026 2940 hours. 8/8/2026 3261 hours.",
+              "@afrec": "Calypso - Generator service history",
+              "@adetl": "Generator hours run to 12,641 then restart at 2,940 after the generators were replaced in April 2026. Frogo stores 3,261 hours with no note that the meter changed machine, so any interval calculated across that break will be wrong. The same pattern needs checking on the other two boats."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0016-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - what did match the source correctly",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "matched"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Transmission history 2023-07-07, 2024-03-28, 2024-04-01, 2024-11-14, 2024-09-25 and its latest paired reading of 13,387 and 13,356 are correct. Impeller and zinc history and its 2025-09-24 port reading of 13,379 are correct. Fuel-filter history, all ten dates, and the 2026-06-17 readings of 14,722 and 14,676 are correct. Generator latest services 2026-07-18 at 2,940 and 2026-08-08 at 3,261 are correct. The blank Plumbing, Rudders and Main-engine Details sheets are correctly reported as empty. Transmission, impeller and generator equipment specifications are correct."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0017-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso - no wrong-boat records found",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "calypso"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "wrongboat"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Every record derived from the Calypso log is filed under Calypso. One field-level slip: the Calypso general-maintenance record has crew stored as a stray comma and Johnny, and its Parts field holds a description of boarding-ramp and lift-platform work rather than parts."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0018-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - source file and sheet coverage, including one sheet that belongs to a different log",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "All 18 sheets",
+              "@adetl": "File in use: Malolo Maint Log.pdf. 18 sheets: General Maint (2 pages), Epirb, Main engines Oil, an unlabelled MOB drill sheet, Main engine Details (blank), Plumbing, Batteries/Electrical, Transmission, Transmission Details, Impellers, Impeller Details (blank), Rudders, Rudder Details (blank), Fuel Filters, Fuel Details, Cooling (empty), Cooling Details (blank). Dated source rows: General Maint 79, Epirb 23, Main engine oil 14, Fuel filters 9, Transmission 7, Impellers 6, Batteries 5, Rudders 2, Plumbing 1. Sheet 5 is a man-overboard drill log (8/7/26 and 8/10 MOB drills, Captain JP), not maintenance, and it is not referenced anywhere in Frogo. It belongs in the safety and drills records, not in the maintenance import.",
+              "@acnt1": 146
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0019-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - 146 source rows, 0 imported as records, 11 summary records created",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "counts"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "Source dated rows: 146. Malolo records in Frogo: 13 total, made up of 11 import-derived summary records, 1 engine manual reference, and 1 open work order plus 1 cabling job entered in the app. Matched individual records: 0. Missing individual records: 146.",
+              "@acnt1": 146
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0020-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - the log was imported twice, leaving two parallel sets of records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "duplicate"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@afrec": "Two sets, linked to two different uploaded copies of the same PDF",
+              "@adetl": "One set links to space-files/407fab1a, the other to space-files/8d3cc56c. Overlapping pairs: Source maintenance log and General maintenance history. Current engine and generator service history and Main engines service history. Safety, steering and electrical history and Safety, electrical and steering history. The two disagree on coverage: one says general maintenance runs to 2026-08-15, the other to 2026-08-02, and one says the log starts 2023-11-29 while the other says 2023-09-27."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0021-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo generator - Calypso generator data has been recorded on Malolo records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "wrongboat"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Whole log",
+              "@asrow": "The Malolo log contains no generator sheet and no generator service row anywhere in its 18 sheets.",
+              "@afrec": "Malolo - Current engine and generator service history",
+              "@adetl": "This record states that the latest starboard generator oil and filter service was 2026-08-02 at 3,261 hours, that generator oil runs every 200 hours on 15W-40, and that generator records run 2023-09-27 through 2026-08-02 with filter, impeller, heat-exchanger and water-pump work. None of that is in the Malolo source. The figure 3,261 hours is Calypso's starboard generator reading, and 2023-09-27 is Calypso's generator start date. Calypso generator data has been written onto a Malolo record."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0022-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo fuel filters - hours recorded are 1,000 higher than the source",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Fuel Filters",
+              "@asrow": "8/2/2026 Port 4504, next change 4754, STBD 4476, Henore/Cole, fuel filters and Raycors",
+              "@afrec": "Malolo - Fuel system history",
+              "@adetl": "Frogo records the 2026-08-02 fuel-filter service at port 5,504 and starboard 5,476 hours. The source fuel-filter sheet reads port 4,504 and starboard 4,476. The stored figures are the main-engine oil hours from a different sheet, so the fuel-filter service looks 1,000 hours later than recorded. Frogo also states Racors every 250 hours and secondary filters every 1,000, which matches the source, but the source itself is inconsistent: its own 6/7/24 row uses 1,000 for a Racor change."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0023-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo EPIRB - 20 of 23 source checks absent, and the wrong expiry dates recorded",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Epirb",
+              "@asrow": "Source checks: 9/5/24 COI, 10/30/24, 11/12/24, 12/3/24, 1/13/25, 2/13/25, 6/24/25, 7/28/25, 8/18/25, 3/24/25, 4/11/25, 5/12/25, 9/9/25, 10/10/25, 11/18/25, 12/11/25 new cert sticker, 1/1/26, 2/16/26, 3/24/26, 4/13/26, 5/1/26, 6/1/26, 7/25/26. Registration expiration moves 1/22/26 then 11/24/2027 then 11/27. Battery 12/20/30 then 12/30.",
+              "@afrec": "Malolo - Safety, steering, and electrical history and Safety, electrical, and steering history",
+              "@adetl": "Only the final 2026-07-25 check is recorded, and Frogo says the history spans 2024-09 through 2026-07 without holding the 23 individual checks. Frogo carries no registration expiration for Malolo at all, though the source shows it renewed to 11/2027, and no battery expiry, though the source shows 12/2030. Frogo does correctly record the hydrostatic release expiring 8/2027. The source rows are also out of order: 3/24/25, 4/11/25 and 5/12/25 sit after 8/18/25."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0024-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo impellers - stored interval and history contradict the source",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Impellers",
+              "@asrow": "Sheet header: Replace every 500 Hours. 1/18/24 row: Both impellers in bad shape and missing fins, changing intervals to 600 Hrs. Next-change columns then run 600 for two rows and 750 thereafter. Six dated rows: 1/18/24, 6/24/24, 11/20/24, 5/1/2025, 8/29/2025, 12/17/2025.",
+              "@afrec": "Malolo - Impellers and raw-water history",
+              "@adetl": "Frogo says every 500 to 750 hours per log and lists 2024-01-18, 06-24, 11-20, 2025-05-01, 08-29, 12-17, which matches the six dates. But it reports the interval change as a move to 750 when the source row says 600, and the source's own next-change column then jumps to 750 without an entry explaining it. The latest paired reading of 4,450 and 4,420 is correct. Frogo also states the change followed damaged or missing fins, which matches."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0025-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo main engines - a 2026-06-12 oil change is missing from the recorded series",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "missing"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "General Maint page 2 and Main engines Oil",
+              "@asrow": "6/12/2026 Henore Oil changes 5189 P 5161 S",
+              "@afrec": "Malolo - Main engines service history",
+              "@adetl": "Frogo lists the oil series as 2024-01-03, 03-21, 05-22, 07-10, 09-06, 12-03, 2025-02-14, 04-11, 06-03, 10-01, 12-05, 2026-02-17, 04-21, 08-02. The 2026-06-12 oil change at port 5,189 and starboard 5,161 is recorded in General Maint but never reached the oil sheet or Frogo, so the engine-hour trail jumps from 4,940 in April to 5,504 in August with a service in between unaccounted for. Frogo also stores the oil grade as 15W-30 on one record and 15W-40 elsewhere; the source sheet header reads 15-30W. The 5/22/2004 row is a typo for 5/22/2024."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0026-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - recent alternator and anchor work recorded with wrong dates or missing",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Batteries/Electrical and General Maint page 2",
+              "@asrow": "08/05/2026 and 08/08/2026 Cole Replace Port Alternator, charging 13.7v. 08/14/2026 Cole Replace starboard alternator, charging 13.7 V. 08/14/2026 Replace rigging and tires on the dock. 08/15/2026 Cole Henore Replace Port main anchor tire, replace starboard backup tire safety chain.",
+              "@afrec": "Malolo - Recent general maintenance and systems work and Safety, electrical and steering history",
+              "@adetl": "Frogo describes electrical and alternator work and 2026 alternator work without dates, so the two alternator replacements on 2026-08-05 to 08-08 and 2026-08-14 are not recoverable from Frogo. Frogo also says 2026-08-15 port main anchor replacement, but the source says the port main anchor TIRE and a starboard backup tire safety chain were replaced, not the anchor. The 2026-08-14 dock rigging job is absent entirely. The stored crash-pump and sea-strainer date of 2026-07-26 is the pump test; the sea-strainer replacement was 2026-08-02."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0027-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - source rows that cannot be read reliably and need a human eye",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "uninterp"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "General Maint, Main engines Oil, Transmission, Epirb",
+              "@asrow": "5/12/2016 for a 2026 job. 5/22/2004 on the oil sheet. Transmission row dated 10/20 with no year. Epirb 1/13/25 sitting after 12/3/24 and three 2025 rows out of sequence. Two General Maint rows merged in the PDF: 6/8/2026 mooring block note runs into 6/12/2026 Oil changes 5189 P 5161 S, and 5/29/2026 coolant leak runs into a second 5/29/2026 rudder note. Batteries row carries two dates in one cell, 08/05/2026 and 08/08/2026.",
+              "@adetl": "Ten source rows need a person to confirm before import. The merged cells matter most: the 6/12/2026 oil change is buried inside another row, which is likely why it never reached the oil sheet or Frogo.",
+              "@acnt1": 10
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0028-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - open work order and cabling job have no source basis",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "notinsource"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@afrec": "Malolo - Generator cooling water alarm inspection, open, critical, due 2026-08-07",
+              "@adetl": "This record cites 642 generator hours and a last impeller change at 544 hours on 2026-05-16. The Malolo log has no generator sheet at all, so none of those figures can be checked against it, and the alarm event it describes is not in the source. It is either placeholder data or a job recorded only in the app. The cabling job (metal supports every 24 inches) is also app-entered with no source row, which is expected for new work but worth confirming."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0029-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - what did match the source correctly",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "matched"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Transmission history is accurate: all seven dates, the 2026-07-05 paired reading of 5,335 and 5,307, the next targets of 6,335 and 6,307, and the 1.8L per side 30W Delo 400 specification. Main-engine latest service 2026-08-02 at 5,504 and 5,476 with next targets 5,754 and 5,726 is correct. Impeller dates and the 2025-12-17 reading are correct. The 2024-10-15 port steering-ram replacement and the 2026-07-26 centering check are correct, as is the Jastram 88H hydraulic-oil specification. The 2026-06-28 starboard primer housing and fuel-water sensor job is correct. Blank Cooling, Impeller Details, Rudder Details and Main-engine Details sheets are correctly reported as empty."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0030-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Malolo - transmission and impeller specifications are Calypso's, per the source itself",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "malolo"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "incomplete"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Transmission Details, Fuel Details",
+              "@asrow": "Malolo Transmission Details reads Scott Brown MGX-5145SC, PM-11652, port serial 2160259, starboard serial 2160258, straight 40W, support 714-357-4817. Fuel Details reads Wings Power System 808-871-6624.",
+              "@adetl": "The Malolo log's own equipment sheets carry Calypso's transmission model and both Calypso serial numbers, and the transmission sheet header calls for 30W while the details sheet says straight 40W. Frogo sensibly stores 30W Delo 400 for Malolo from the dated rows and does not repeat the serials, so this is a defect in the source spreadsheet rather than in the import, but it must be resolved before anyone orders parts from it."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0031-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - source file and sheet coverage",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@ashet": "All 20 sheets",
+              "@adetl": "File in use: Quicksilver Maint Log.pdf. 20 sheets: General Maint (2 pages, second page holds only a stray 10/15/24 row), Epirb, Main engines Oil, Main engine Details, Plumbing (blank), Batteries/Electrical, Transmission, Transmission Details, Impellers and zincs, Impeller Details, Generator Oil, Generator Details, Rudders (blank), Rudder Details (blank), Fuel Filters, Fuel Details, Cooling (blank), Cooling Details (blank), BF60 Honda engine Oil. Dated source rows: General Maint 58, Epirb 14, Main engine oil 21, Fuel filters 15, Transmission 9, Generator 8, Batteries 7, Impellers 3, BF60 3.",
+              "@acnt1": 138
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0032-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - 138 source rows, 0 imported as records, 13 summary records created",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "counts"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "Source dated rows: 138. Quicksilver records in Frogo: 15 total, made up of 13 import-derived summary records and 2 open work orders entered in the app (bilge float switch, generator sea strainer basket). Matched individual records: 0. Missing individual records: 138.",
+              "@acnt1": 138
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0033-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - the log was imported twice, leaving two parallel sets of records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "duplicate"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@afrec": "Two sets, linked to two different uploaded copies of the same PDF",
+              "@adetl": "One set links to space-files/1bbf3160, the other to space-files/fc92a121. Overlapping pairs: Source maintenance log and General maintenance history. Main-engine equipment and latest service and Main engines service history. Generator and auxiliary engine history and Generator service history. EPIRB and electrical inspection history and Safety and electrical history. Transmission and raw-water component reference and Transmission service history. Coverage disagrees: one set says general maintenance runs to 2026-08-07, the other to 2026-08-03, and the true last source row is 2026-08-19."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0034-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver EPIRB - 13 of 14 source checks absent, and expiry dates recorded wrongly",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Epirb",
+              "@asrow": "Source checks: 11/22/24, 12/8/24, 3/15/25 hydro static replaced exp 3/27, 9/15/25, 10/1/25, 12/24/25, 1/24/26, 2/25/26, 3/15/26, 4/12/26, 5/13/26, 6/20/26, 7/13/26, 8/7/26. Registration expiration moves 6/25 then 5/27 then 5/1/27. Battery 1/25 then 12/30.",
+              "@afrec": "Quicksilver - EPIRB and electrical inspection history and Safety and electrical history",
+              "@adetl": "Only the final 2026-08-07 check is recorded. The 13 earlier checks are not in Frogo. Frogo stores battery expiration as 2030-12, but the two earliest source rows read 1/25, so the battery was replaced at some point and the change is not captured. Frogo says the hydrostatic release was replaced 2025-03-15 expiring 2027-03, which matches the source. Registration expiry 2027-05-01 matches. Note the source has a gap between 3/15/25 and 9/15/25 with no monthly checks recorded, which is a compliance gap in the source itself, not an import error."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0035-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver generator - Calypso's crew, contacts and oil grade recorded on the generator record",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "wrongboat"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "Generator Details, Generator Oil, BF60 Honda engine Oil",
+              "@asrow": "Generator Details: Central Pacific Marine 808-661-3349, M843NW3-3, serial 8432-52953, R&H Machinery 808-642-4949, 2.5 Gal, 15-40W. Generator Oil rows list only adam, Adam and ColeShiloh. BF60 rows list Kyle/Chris/Michael, adam and Mike.",
+              "@adetl": "Frogo assigns the Quicksilver generator record to Adam, Cole, Shiloh, Mike, which mixes the BF60 crew into the generator history, and the Quicksilver main-engine record carries the Wings Power System number copied from Calypso with the same wrong digit (808-871-6824 instead of 6624). Separately, the Quicksilver and Calypso generator sheets both carry model M843NW3-3 and the identical serial 8432-52953, which cannot be true of two different machines and needs a person to check which boat the serial belongs to."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0036-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver impellers - the recorded latest hours belong to the zinc job, not the impeller job",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "Impellers and zincs",
+              "@asrow": "5/14/25 Port 2584 STBD 2563 adam/chris me impellers changed, next 3334 and 3313. 5/16/25 Port 2590 STBD 2569 adam shaft zincs replced, next 3340 and 3319.",
+              "@afrec": "Quicksilver - Impellers and zincs history",
+              "@adetl": "Frogo stores 2,590 hours as the record's engine-hour figure while its notes correctly say the impellers were changed at 2,584 and 2,563. The 2,590 reading is the 2025-05-16 zinc job. Small, but it means the 750-hour impeller interval is being counted from six hours off. Frogo also lists the 2024-08-11 generator impeller at 4,437 hours correctly."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0037-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - the last two source entries are missing, including a sea-strainer clean",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "missing"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@ashet": "General Maint page 1, last rows",
+              "@asrow": "8/3/26 Adam Serviced all me batteries. 8/19/26 Adam Cleaned all sea strainers",
+              "@afrec": "Quicksilver - General maintenance history and EPIRB and electrical inspection history",
+              "@adetl": "Frogo records the battery service on 2026-08-03 and states the log runs through 2026-08-03 or 2026-08-07 depending on which duplicate you read. The final source row, 2026-08-19 sea strainers cleaned, is in neither. That matters because there is an open Quicksilver work order for a generator sea strainer basket due 2026-08-28, and the crew cannot see that strainers were serviced nine days before it was raised."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0038-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver fuel filters - the whole 15-row history is absent and the recorded date is wrong",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "missing"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@ashet": "Fuel Filters",
+              "@asrow": "Rows: 5/29/24 821/801, 6/14/24 860/840 Racors changed only, 6/17/24 870/850 Ff changed, 1/29/25 1766/1745, 3/1/25 2017/1996, 3/30/25 2291/2270, 5/4/25 2550/2528, 8/18/25 2804/2782, 1/3/26 3069/3074, 1/30/26 stbd 3304, 1/31/26 port 3334, 2/28/26 stbd 3524, 3/1/26 port 3552, 4/8/26 3811/3790. Last dated row is 4/8/26.",
+              "@afrec": "Quicksilver - Main engines service history",
+              "@adetl": "Quicksilver has a dedicated 15-row fuel-filter sheet and Frogo has no fuel-filter record for this boat at all. Instead the main-engine record says the latest fuel-filter service was 2026-07-16 at 4,015 and 3,995, which is the oil-change row that happens to mention filters. The actual last fuel-filter sheet entry is 2026-04-08 at port 3,811 and starboard 3,790. The unnumbered first row of that sheet, showing starboard 9,478 with a seized filter and no o-ring, does not belong to Quicksilver's hour range and needs checking."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0039-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - source rows that cannot be read reliably and need a human eye",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "uninterp"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "General Maint, Main engines Oil, Fuel Filters, BF60",
+              "@asrow": "1/5/24 1531 hrs sitting between 12/28/24 and 1/11/25. 4/13/25 2555 hrs sitting after 4/15/25 2437. 1/26/24 row with no notes at all. 07/20/2026 row with only 250 and 250. 5/10/25 4836 hrs gen strainer next to 5/10/25 2572 engine hours. Fuel-filter opening row with starboard 9478 and no date. Merged General Maint cell where 06/12/2026 fuel replumb runs into 6/13/26 parts research. BF60 row with no date carrying Next oil chng 521.",
+              "@adetl": "Eight rows need a person to confirm. The two out-of-sequence hour readings matter most: 1/5/24 at 1,531 hours and 4/13/25 at 2,555 hours both break the running hour trail, and 1/5/24 is almost certainly 1/5/25.",
+              "@acnt1": 8
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0040-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - BF60 auxiliary engine and cooling records have no home in Frogo",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "incomplete"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "medium"
+              },
+              "@ashet": "BF60 Honda engine Oil, Cooling",
+              "@asrow": "BF60: 11/12/24 262.8 hrs Kyle/Chris/Michael next 462.8. 3/25/25 adam added 1 qt oil. Undated row Next oil chng 521. 1/3/26 Mike added 3/4 qt oil.",
+              "@afrec": "Quicksilver - Generator and auxiliary engine history",
+              "@adetl": "The BF60 is a separate machine on its own 200-hour oil interval, but its three records are folded into the generator record as a sentence rather than tracked as their own equipment, so nothing tells the crew the next BF60 oil change is due at 521 hours. Frogo also has a Quicksilver Cooling and fuel-system history record, yet the source Cooling sheet is entirely blank. That record is built from General Maint rows, which is reasonable, but it should not be labelled as cooling history."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0041-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Quicksilver - what did match the source correctly",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "quicksilver"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "matched"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Main-engine latest oil service 2026-07-16 at 4,015 and 3,995 with next targets 4,265 and 4,245 is correct, as is the 15W-40 and 250-hour interval. Generator history is accurate: all eight dates, the 2026-07-16 reading of 5,355, next oil at 5,605 and full service at 5,555, the 200-hour interval, model M843NW3-3, 2.5 gallon capacity. Transmission history is accurate: all nine entries, the 2026-04-10 paired reading of 3,819 and 3,798, next targets, MGX-5126-A and both serials, straight 40W, and the Twin Disk module work. Impeller part details, engine model QSX-19, and the correctly reported blank Plumbing, Rudders and Cooling sheets are all right."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0042-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fleet totals - 479 source rows, 0 matched as individual records, 42 summary records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "counts"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "Source dated rows: Calypso 195, Malolo 146, Quicksilver 138, total 479. Frogo holds 53 records: 42 import-derived summaries, 2 placeholder work orders with no source basis, 1 engine manual, and 8 work orders entered by hand in the app. Individually matched source rows: 0. Missing individual records: 479. Wrong-boat data: 2 cases, both Calypso data on other boats' records. Duplicate import sets: 3, one per boat. Records whose status or date disagrees with the source: 11. Source rows needing human interpretation: 32.",
+              "@acnt1": 479
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0043-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fleet - what was skipped in the original import",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "high"
+              },
+              "@adetl": "No sheet was skipped at the file level: every sheet in all three PDFs is represented by at least one summary record. What was skipped is the row level, uniformly. Also skipped: Quicksilver's entire 15-row fuel-filter sheet has no record of its own, Quicksilver's BF60 sheet is not tracked as equipment, and Malolo's man-overboard drill sheet was read as maintenance context rather than routed to safety records. Every status field on every import-derived record is set to Completed, including records that are reference material rather than work, so nothing from these logs can ever appear as open, overdue or upcoming."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0044-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fleet - date ranges cover 2023-07 to 2026-08 with no range excluded",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "sheetuse"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "info"
+              },
+              "@adetl": "Calypso source spans 2023-07-07 to 2026-08-17. Malolo spans 2023-09-27 to 2026-08-15. Quicksilver spans 2024-01-14 to 2026-08-19. No date range was deliberately excluded, but each boat's most recent entries fall outside what Frogo reports, so the practical cut-off is roughly two weeks earlier than the source on every vessel: Calypso to 08-07 or 08-17 depending on the duplicate, Malolo to 08-02 or 08-15, Quicksilver to 08-03 or 08-07 against a true 08-19."
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "1a2b3c4d-0045-4a51-b7c8-1e2f30d4a5b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fleet - engine-hour figures that would mislead a crew, ranked for repair",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@abot1": {
+                "type": "Select",
+                "optionId": "allboats"
+              },
+              "@aftyp": {
+                "type": "Select",
+                "optionId": "mismatch"
+              },
+              "@asev1": {
+                "type": "Select",
+                "optionId": "critical"
+              },
+              "@adetl": "In priority order if you approve a repair. One, Calypso main engines show 15,053 and 15,002 which are next-change targets, not a completed service; true last service is 2026-07-03 at 14,803 and 14,752. Two, Malolo fuel filters show 5,504 and 5,476 where the source reads 4,504 and 4,476, a 1,000-hour error. Three, Malolo carries Calypso generator hours of 3,261 for a generator that has no source sheet. Four, Quicksilver has no fuel-filter tracking at all despite a 15-row sheet ending 2026-04-08. Five, Calypso's placeholder record showing 1,248 hours against a 15,000-hour engine. Six, Calypso generator hours restart from 12,641 to 2,940 at the April 2026 replacement with no note. Seven, Quicksilver impeller hours off by six."
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z"
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV"
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk"
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs"
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw"
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy"
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz"
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z"
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV"
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk"
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs"
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw"
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy"
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz"
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z"
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV"
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk"
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs"
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw"
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy"
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz"
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z"
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV"
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk"
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs"
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw"
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy"
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz"
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@abot1": {
+            "id": "/attributes/@abot1",
+            "fieldPath": "/attributes/@abot1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@aftyp": {
+            "id": "/attributes/@aftyp",
+            "fieldPath": "/attributes/@aftyp",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@asev1": {
+            "id": "/attributes/@asev1",
+            "fieldPath": "/attributes/@asev1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@ashet": {
+            "id": "/attributes/@ashet",
+            "fieldPath": "/attributes/@ashet",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@asrow": {
+            "id": "/attributes/@asrow",
+            "fieldPath": "/attributes/@asrow",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@afrec": {
+            "id": "/attributes/@afrec",
+            "fieldPath": "/attributes/@afrec",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@adetl": {
+            "id": "/attributes/@adetl",
+            "fieldPath": "/attributes/@adetl",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@acnt1": {
+            "id": "/attributes/@acnt1",
+            "fieldPath": "/attributes/@acnt1",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@abot1": {
+        "type": "Select",
+        "displayName": "Boat",
+        "options": {
+          "calypso": {
+            "id": "calypso",
+            "name": "Calypso",
+            "color": "#0EA5E9",
+            "rank": "0"
+          },
+          "malolo": {
+            "id": "malolo",
+            "name": "Malolo",
+            "color": "#8B5CF6",
+            "rank": "1"
+          },
+          "quicksilver": {
+            "id": "quicksilver",
+            "name": "Quicksilver",
+            "color": "#F59E0B",
+            "rank": "2"
+          },
+          "allboats": {
+            "id": "allboats",
+            "name": "All boats",
+            "color": "#6B7280",
+            "rank": "3"
+          }
+        }
+      },
+      "@aftyp": {
+        "type": "Select",
+        "displayName": "Finding Type",
+        "options": {
+          "counts": {
+            "id": "counts",
+            "name": "Record counts",
+            "color": "#3B82F6",
+            "rank": "0"
+          },
+          "matched": {
+            "id": "matched",
+            "name": "Matched",
+            "color": "#10B981",
+            "rank": "1"
+          },
+          "missing": {
+            "id": "missing",
+            "name": "Missing from Frogo",
+            "color": "#DC2626",
+            "rank": "2"
+          },
+          "wrongboat": {
+            "id": "wrongboat",
+            "name": "Wrong boat",
+            "color": "#F97316",
+            "rank": "3"
+          },
+          "incomplete": {
+            "id": "incomplete",
+            "name": "Missing or incomplete fields",
+            "color": "#EAB308",
+            "rank": "4"
+          },
+          "duplicate": {
+            "id": "duplicate",
+            "name": "Duplicate record",
+            "color": "#A855F7",
+            "rank": "5"
+          },
+          "mismatch": {
+            "id": "mismatch",
+            "name": "Status or date mismatch",
+            "color": "#EC4899",
+            "rank": "6"
+          },
+          "uninterp": {
+            "id": "uninterp",
+            "name": "Could not be interpreted",
+            "color": "#6B7280",
+            "rank": "7"
+          },
+          "notinsource": {
+            "id": "notinsource",
+            "name": "In Frogo, not in source",
+            "color": "#0891B2",
+            "rank": "8"
+          },
+          "sheetuse": {
+            "id": "sheetuse",
+            "name": "File and sheet coverage",
+            "color": "#14B8A6",
+            "rank": "9"
+          }
+        }
+      },
+      "@asev1": {
+        "type": "Select",
+        "displayName": "Severity",
+        "options": {
+          "critical": {
+            "id": "critical",
+            "name": "Critical",
+            "color": "#DC2626",
+            "rank": "0"
+          },
+          "high": {
+            "id": "high",
+            "name": "High",
+            "color": "#F97316",
+            "rank": "1"
+          },
+          "medium": {
+            "id": "medium",
+            "name": "Medium",
+            "color": "#EAB308",
+            "rank": "2"
+          },
+          "low": {
+            "id": "low",
+            "name": "Low",
+            "color": "#22C55E",
+            "rank": "3"
+          },
+          "info": {
+            "id": "info",
+            "name": "Information",
+            "color": "#6B7280",
+            "rank": "4"
+          }
+        }
+      },
+      "@ashet": {
+        "type": "string",
+        "displayName": "Source Sheet"
+      },
+      "@asrow": {
+        "type": "string",
+        "displayName": "Source Row As Written"
+      },
+      "@afrec": {
+        "type": "string",
+        "displayName": "Frogo Record"
+      },
+      "@adetl": {
+        "type": "string",
+        "displayName": "Finding Detail"
+      },
+      "@acnt1": {
+        "type": "number",
+        "displayName": "Count",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "⭐"
+    }
+  }
+}

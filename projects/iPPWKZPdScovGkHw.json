@@ -1,0 +1,2718 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b1a20e94-6c8f-4a3e-9d21-7f5c48b0e311",
+        "text": {
+          "ops": [
+            {
+              "insert": "Commission Daily Reports"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "12486199-a0fe-4471-b506-cda477730f3b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-09-09 · Calypso · Dinner Cruise"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Adam Bishop",
+              "@crTrp": "Dinner Cruise",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-09",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:adambishop\",\"employeeId\":\"\",\"employeeName\":\"Adam Bishop\",\"role\":\"1 Calypso DC Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"4:00 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008418\"},{\"employeeKey\":\"name:devinriverarodrigues\",\"employeeId\":\"\",\"employeeName\":\"Devin Rivera Rodrigues\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008516\"},{\"employeeKey\":\"name:kyvarney\",\"employeeId\":\"\",\"employeeName\":\"Ky Varney\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008541\"},{\"employeeKey\":\"name:myronpurdy\",\"employeeId\":\"\",\"employeeName\":\"Myron Purdy\",\"role\":\"2 Calypso DC 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:00 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008434\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008456\"},{\"employeeKey\":\"name:stacypang\",\"employeeId\":\"\",\"employeeName\":\"Stacy Pang\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008429\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "03:09:42",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-09-09:calypso:dinner-cruise",
+              "@crElg": 6,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-09-10T03:09:42.287Z\",\"reason\":\"Crew confirmed for Calypso — Dinner Cruise.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:adambishop\",\"employeeId\":\"\",\"employeeName\":\"Adam Bishop\",\"role\":\"1 Calypso DC Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"4:00 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008418\"},{\"employeeKey\":\"name:devinriverarodrigues\",\"employeeId\":\"\",\"employeeName\":\"Devin Rivera Rodrigues\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008516\"},{\"employeeKey\":\"name:kyvarney\",\"employeeId\":\"\",\"employeeName\":\"Ky Varney\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008541\"},{\"employeeKey\":\"name:myronpurdy\",\"employeeId\":\"\",\"employeeName\":\"Myron Purdy\",\"role\":\"2 Calypso DC 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:00 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008434\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008456\"},{\"employeeKey\":\"name:stacypang\",\"employeeId\":\"\",\"employeeName\":\"Stacy Pang\",\"role\":\"3 Calypso DC Bar 1\",\"positionTitle\":\"Bar 1\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"3:30 PM\",\"endTime\":\"8:30 PM\",\"homebaseShiftId\":\"HB-2353008429\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Devin Rivera Rodrigues (Bar 1), Ky Varney (Bar 1), Myron Purdy (1st Mate), Rocio Piccardo Michel (Bar 1), Stacy Pang (Bar 1)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "03:09:42",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "cecb2f89-7617-4b01-b331-8babda0fbb6d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-09-10 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Nat Padget",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008414\"},{\"employeeKey\":\"name:brannonvaldez\",\"employeeId\":\"\",\"employeeName\":\"Brannon Valdez\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008450\"},{\"employeeKey\":\"name:corinnevonerbsen\",\"employeeId\":\"\",\"employeeName\":\"Corinne Von Erbsen\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008512\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008568\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008572\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008457\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008470\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008577\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "18:47:20",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-09-10:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-09-10T18:47:20.001Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008414\"},{\"employeeKey\":\"name:brannonvaldez\",\"employeeId\":\"\",\"employeeName\":\"Brannon Valdez\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008450\"},{\"employeeKey\":\"name:corinnevonerbsen\",\"employeeId\":\"\",\"employeeName\":\"Corinne Von Erbsen\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008512\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008568\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008572\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008457\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008470\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2353008577\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Brannon Valdez (1st Mate), Corinne Von Erbsen (Bow Help), Guido Barboni (Lead swim), John Lastra (Naturalist), Rocio Piccardo Michel (Galley), Sebastian Abarzua (Mid LifeGuard), Silvia Gerevini (2nd Mate)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-10",
+                  "time": "18:47:20",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ae3295ca-a30f-44f2-843e-ef9feb50fff0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-09-29 · Malolo · PM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Joe Silva",
+              "@crTrp": "PM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-29",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:joesilva\",\"employeeId\":\"\",\"employeeName\":\"Joe Silva\",\"role\":\"1 Malolo PM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"4:00 PM\",\"homebaseShiftId\":\"HB-2387490231\"},{\"employeeKey\":\"name:ashleymcquinn\",\"employeeId\":\"\",\"employeeName\":\"Ashley McQuinn\",\"role\":\"3 Malolo PM Mate\",\"positionTitle\":\"Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"6:00 PM\",\"homebaseShiftId\":\"HB-2376081011\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"3 Malolo PM Mate\",\"positionTitle\":\"Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"6:00 PM\",\"homebaseShiftId\":\"HB-2376081088\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-30",
+                  "time": "01:49:01",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-09-29:malolo:pm-snorkel",
+              "@crElg": 3,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-09-30T01:49:01.788Z\",\"reason\":\"Crew confirmed for Malolo — PM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:joesilva\",\"employeeId\":\"\",\"employeeName\":\"Joe Silva\",\"role\":\"1 Malolo PM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"4:00 PM\",\"homebaseShiftId\":\"HB-2387490231\"},{\"employeeKey\":\"name:ashleymcquinn\",\"employeeId\":\"\",\"employeeName\":\"Ashley McQuinn\",\"role\":\"3 Malolo PM Mate\",\"positionTitle\":\"Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"6:00 PM\",\"homebaseShiftId\":\"HB-2376081011\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"3 Malolo PM Mate\",\"positionTitle\":\"Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"11:30 AM\",\"endTime\":\"6:00 PM\",\"homebaseShiftId\":\"HB-2376081088\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-malolo"
+              },
+              "@crCrw": "Ashley McQuinn (Mate), Violeta Valenzuela (Mate)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-09-30",
+                  "time": "01:49:01",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "56de09c7-f6e5-446f-b25b-5f5d477b75db",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-10-05 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Chad Leonillo",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-10-05",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093299\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093294\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093201\"},{\"employeeKey\":\"name:gillianstracey\",\"employeeId\":\"\",\"employeeName\":\"Gillian Stracey\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":false,\"overridden\":true,\"manual\":false,\"manuallyAdjusted\":true,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093221\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093303\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093402\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093239\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093342\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-10-05",
+                  "time": "22:19:48",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-10-05:calypso:am-snorkel",
+              "@crElg": 7,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"eligibility_changed\",\"employeeKey\":\"name:gillianstracey\",\"employeeName\":\"Gillian Stracey\",\"by\":\"Crew View\",\"at\":\"2026-10-05T22:19:36.374Z\",\"reason\":\"Excluded from the commission split.\"},{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-10-05T22:19:48.904Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093299\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093294\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093201\"},{\"employeeKey\":\"name:gillianstracey\",\"employeeId\":\"\",\"employeeName\":\"Gillian Stracey\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093221\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093303\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093402\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093239\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2376093342\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Alex Nodal (Mid LifeGuard), Darius Baier (Lead swim), Gillian Stracey (Naturalist), John Lastra (1st Mate), Mitchell Guyer (2nd Mate), Rocio Piccardo Michel (Galley), Violeta Valenzuela (Bow Help)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-10-05",
+                  "time": "22:19:48",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4df84bff-10d0-48ed-8145-7f09521b339c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-11-13 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Chad Leonillo",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-13",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528826\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2421348546\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528913\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528776\"},{\"employeeKey\":\"name:noelanipoepoe\",\"employeeId\":\"\",\"employeeName\":\"Noelani Poepoe\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2424232840\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528815\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2421339518\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528880\"},{\"employeeKey\":\"name:hunterspates\",\"employeeId\":\"\",\"employeeName\":\"Hunter Spates\",\"role\":\"9 Calypso AM Training\",\"positionTitle\":\"Training\",\"position\":\"Trainee\",\"isCaptain\":false,\"isTrainee\":true,\"eligible\":false,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2435283228\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-13",
+                  "time": "20:27:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-11-13:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-11-13T20:27:22.160Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528826\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2421348546\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528913\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528776\"},{\"employeeKey\":\"name:noelanipoepoe\",\"employeeId\":\"\",\"employeeName\":\"Noelani Poepoe\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2424232840\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528815\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2421339518\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2416528880\"},{\"employeeKey\":\"name:hunterspates\",\"employeeId\":\"\",\"employeeName\":\"Hunter Spates\",\"role\":\"9 Calypso AM Training\",\"positionTitle\":\"Training\",\"position\":\"Trainee\",\"isCaptain\":false,\"isTrainee\":true,\"eligible\":false,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2435283228\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Alex Nodal (Naturalist), Clifford Johnson (Galley), David Shepherd (2nd Mate), Noelani Poepoe (Bow Help), Sebastian Abarzua (1st Mate), Silvia Gerevini (Mid LifeGuard), Tom Beacham (Lead swim), Hunter Spates (Training)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-13",
+                  "time": "20:27:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7cc1aae-4bf1-4672-bf8e-8a2dd6c3b796",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-11-24 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Nat Padget",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-24",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874299\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874470\"},{\"employeeKey\":\"name:brannonvaldez\",\"employeeId\":\"\",\"employeeName\":\"Brannon Valdez\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2449078027\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2449104775\"},{\"employeeKey\":\"name:ericamoore\",\"employeeId\":\"\",\"employeeName\":\"Erica Moore\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2447317346\"},{\"employeeKey\":\"name:hunterspates\",\"employeeId\":\"\",\"employeeName\":\"Hunter Spates\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874361\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2447252635\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-24",
+                  "time": "15:56:21",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-11-24:calypso:am-snorkel",
+              "@crElg": 7,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-11-24T15:56:21.105Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874299\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874470\"},{\"employeeKey\":\"name:brannonvaldez\",\"employeeId\":\"\",\"employeeName\":\"Brannon Valdez\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2449078027\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2449104775\"},{\"employeeKey\":\"name:ericamoore\",\"employeeId\":\"\",\"employeeName\":\"Erica Moore\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2447317346\"},{\"employeeKey\":\"name:hunterspates\",\"employeeId\":\"\",\"employeeName\":\"Hunter Spates\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440874361\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2447252635\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Alex Nodal (Mid LifeGuard), Brannon Valdez (1st Mate), Clifford Johnson (Galley), Erica Moore (Naturalist), Hunter Spates (Lead swim), Mitchell Guyer (2nd Mate)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-24",
+                  "time": "15:56:21",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0a568f85-c579-408b-ab73-086eb5ed1f5a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-11-30 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Chad Leonillo",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-30",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947327\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947170\"},{\"employeeKey\":\"name:maeseymurdock\",\"employeeId\":\"\",\"employeeName\":\"Maesey Murdock\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947386\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947439\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947238\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947448\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947319\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947395\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-30",
+                  "time": "21:28:19",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-11-30:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-11-30T21:28:19.829Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947327\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947170\"},{\"employeeKey\":\"name:maeseymurdock\",\"employeeId\":\"\",\"employeeName\":\"Maesey Murdock\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947386\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947439\"},{\"employeeKey\":\"name:rociopiccardomichel\",\"employeeId\":\"\",\"employeeName\":\"Rocio Piccardo Michel\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947238\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947448\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947319\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947395\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Darius Baier (1st Mate), Maesey Murdock (Mid LifeGuard), Mitchell Guyer (2nd Mate), Rocio Piccardo Michel (Galley), Silvia Gerevini (Lead swim), Tom Beacham (Naturalist), Violeta Valenzuela (Bow Help)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-11-30",
+                  "time": "21:28:19",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "90210026-f4ac-4a4e-9bd9-aa1a071e4633",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-12-02 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Nat Padget",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-02",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947149\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947184\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947409\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2443386885\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947443\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947451\"},{\"employeeKey\":\"name:tatiarrache\",\"employeeId\":\"\",\"employeeName\":\"Tati Arrache\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2450135450\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947396\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "07:05:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-12-02:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-12-03T07:05:22.160Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:natpadget\",\"employeeId\":\"\",\"employeeName\":\"Nat Padget\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947149\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947184\"},{\"employeeKey\":\"name:johnlastra\",\"employeeId\":\"\",\"employeeName\":\"John Lastra\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947409\"},{\"employeeKey\":\"name:mitchellguyer\",\"employeeId\":\"\",\"employeeName\":\"Mitchell Guyer\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2443386885\"},{\"employeeKey\":\"name:sebastianabarzua\",\"employeeId\":\"\",\"employeeName\":\"Sebastian Abarzua\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947443\"},{\"employeeKey\":\"name:silviagerevini\",\"employeeId\":\"\",\"employeeName\":\"Silvia Gerevini\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947451\"},{\"employeeKey\":\"name:tatiarrache\",\"employeeId\":\"\",\"employeeName\":\"Tati Arrache\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2450135450\"},{\"employeeKey\":\"name:violetavalenzuela\",\"employeeId\":\"\",\"employeeName\":\"Violeta Valenzuela\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947396\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "David Shepherd (Naturalist), John Lastra (1st Mate), Mitchell Guyer (Lead swim), Sebastian Abarzua (Mid LifeGuard), Silvia Gerevini (Bow Help), Tati Arrache (2nd Mate), Violeta Valenzuela (Galley)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-03",
+                  "time": "07:05:22",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "04d1558e-7e6e-4dd2-b992-23a2be62e18a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-12-04 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[]",
+              "@crCap": "Chad Leonillo",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-draft"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-04",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947328\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2450152231\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947447\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947186\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947417\"},{\"employeeKey\":\"name:jeffbrown\",\"employeeId\":\"\",\"employeeName\":\"Jeff Brown\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2457286388\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947466\"},{\"employeeKey\":\"name:yanicaviedes\",\"employeeId\":\"\",\"employeeName\":\"Yani Caviedes\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947304\"}]",
+              "@crTpS": 0,
+              "@crTot": 0,
+              "@crTip": 0,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-04",
+                  "time": "14:35:21",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-12-04:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-12-04T14:35:21.795Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "pending",
+              "@crOrg": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947328\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2450152231\"},{\"employeeKey\":\"name:cliffordjohnson\",\"employeeId\":\"\",\"employeeName\":\"Clifford Johnson\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947447\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947186\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947417\"},{\"employeeKey\":\"name:jeffbrown\",\"employeeId\":\"\",\"employeeName\":\"Jeff Brown\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2457286388\"},{\"employeeKey\":\"name:tombeacham\",\"employeeId\":\"\",\"employeeName\":\"Tom Beacham\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947466\"},{\"employeeKey\":\"name:yanicaviedes\",\"employeeId\":\"\",\"employeeName\":\"Yani Caviedes\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440947304\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Crew View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Alex Nodal (Naturalist), Clifford Johnson (Bow Help), David Shepherd (2nd Mate), Guido Barboni (Lead swim), Jeff Brown (1st Mate), Tom Beacham (Mid LifeGuard), Yani Caviedes (Galley)",
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-04",
+                  "time": "14:35:21",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crRtP": 0
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "09deeb75-9374-4223-bcc6-9de965900fd0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "2026-12-05 · Calypso · AM Snorkel"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@crAud": "[{\"kind\":\"order\",\"squareId\":\"Xp47QCTR3rPwmWpueaWBzqcgb97YY\",\"label\":\"Drink AM Alcohol Snorkel (qty 5)\",\"amount\":25,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:05:46.789Z\"},{\"kind\":\"order\",\"squareId\":\"1qvgJbJZ8DtZ5QiC7TGEm3Qhx0dZY\",\"label\":\"Wetsuit (qty 1)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:06:17.483Z\"},{\"kind\":\"order\",\"squareId\":\"Dvi65ZCC28TjfZfeDo6vdGqJBVKZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 2)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:06:49.671Z\"},{\"kind\":\"order\",\"squareId\":\"XVal0pkxCJ8vDGR4xjENj6t2tgbZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 3)\",\"amount\":15,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:07:18.911Z\"},{\"kind\":\"order\",\"squareId\":\"j30nAavrZFdR25dM3FML61C1VALZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 2)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:08:50.571Z\"},{\"kind\":\"order\",\"squareId\":\"PHR1R1N8wJj0BCOppKbBCqxftn7YY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:09:35.430Z\"},{\"kind\":\"order\",\"squareId\":\"T59Z0cPFjEN3fzkc0Z5ObqgqBWOZY\",\"label\":\"Wetsuit (qty 3)\",\"amount\":30,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:10:23.260Z\"},{\"kind\":\"order\",\"squareId\":\"tCt8XvEQ7rgAswXjeP4UWl8E0CLZY\",\"label\":\"Tip (qty 1)\",\"amount\":20,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:10:50.698Z\"},{\"kind\":\"order\",\"squareId\":\"DfuglqJdKoYqXqkWDGfK3ln65sdZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 2)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:11:17.467Z\"},{\"kind\":\"order\",\"squareId\":\"P9QZezDbulvWdMU46pb5KRZEm7VZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:12:56.941Z\"},{\"kind\":\"order\",\"squareId\":\"RAjSyrRstmaKob70yLI6iIHb8ZbZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:15:27.420Z\"},{\"kind\":\"order\",\"squareId\":\"JW2nTpooW0hgmg2BzaWM86SLTbbZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":165,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:16:49.144Z\"},{\"kind\":\"order\",\"squareId\":\"NGbUM4ASx0MreYU4Z6CecmUmCj7YY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":80,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:19:39.119Z\"},{\"kind\":\"order\",\"squareId\":\"PtmKRimF3Tvi90qgx5yuSNs8jZTZY\",\"label\":\"Wetsuit (qty 1)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:20:50.586Z\"},{\"kind\":\"order\",\"squareId\":\"PtmKRimF3Tvi90qgx5yuSNs8jZTZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:20:50.586Z\"},{\"kind\":\"order\",\"squareId\":\"1GZUorG4NKUpdUX7FZdCsQIUv2CZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":80,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:21:58.855Z\"},{\"kind\":\"order\",\"squareId\":\"lafgKooZomsnQH3rJGCnJDfUmOFZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:24:29.931Z\"},{\"kind\":\"order\",\"squareId\":\"RIJFD3fcbJp5D25sHjq0Sj0GeX6YY\",\"label\":\"Drink AM Alcohol Snorkel (qty 2)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:27:08.474Z\"},{\"kind\":\"order\",\"squareId\":\"BOK6XZK1Yo37QleDihOjXNZozoQZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 1)\",\"amount\":5,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:36:24.622Z\"},{\"kind\":\"order\",\"squareId\":\"BOK6XZK1Yo37QleDihOjXNZozoQZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":125,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:36:24.622Z\"},{\"kind\":\"order\",\"squareId\":\"taT9fqYtlLAGKmxQI4AbFdd2uHdZY\",\"label\":\"Drink AM Alcohol Snorkel (qty 3)\",\"amount\":15,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:37:08.636Z\"},{\"kind\":\"order\",\"squareId\":\"7bIZxfnOLP6OAxufLbHOomRFXCbZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":165,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:38:03.294Z\"},{\"kind\":\"order\",\"squareId\":\"Hz1NQgHT6dI2bVuowi7hFZrVGIOZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":80,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:39:11.136Z\"},{\"kind\":\"order\",\"squareId\":\"FePzqSdN9hYADNNraYAXRIkH3IaZY\",\"label\":\"Photo Misc Photo (qty 1)\",\"amount\":80,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:40:33.904Z\"},{\"kind\":\"order\",\"squareId\":\"fNYlPRlXkntFJWXbQpUesurGg2XZY\",\"label\":\"Wetsuit (qty 1)\",\"amount\":10,\"classification\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:41:31.025Z\"},{\"kind\":\"payment\",\"squareId\":\"akSbMw2l1bVF6rO2JbcSMJ67qjCZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":10.42,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:41:24.740Z\"},{\"kind\":\"payment\",\"squareId\":\"WkBsVCSMc15zk3HEQiZMNSa0itBZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":83.33,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:40:22.145Z\"},{\"kind\":\"payment\",\"squareId\":\"o5LO3n1PvcBvufJd7WGlkF9yS1KZY\",\"label\":\"Completed CARD payment; tip 12.5\",\"amount\":95.83,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:39:07.818Z\"},{\"kind\":\"payment\",\"squareId\":\"imH0RXCdBjNVsIyVkX8Zhw36nOBZY\",\"label\":\"Completed CARD payment; tip 25.78\",\"amount\":197.64,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:37:51.721Z\"},{\"kind\":\"payment\",\"squareId\":\"KgGAEdklbK8F07Lvz7a3jsACJufZY\",\"label\":\"Completed CARD payment; tip 5\",\"amount\":20.62,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:36:58.632Z\"},{\"kind\":\"payment\",\"squareId\":\"GWSYYbGX5ySypV57cKeKBaCJjQFZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":135.41,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:36:21.108Z\"},{\"kind\":\"payment\",\"squareId\":\"2Q7mbsISmtnb7s1MNqKZh9dIPZdZY\",\"label\":\"Completed CARD payment; tip 2.08\",\"amount\":12.5,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:26:59.044Z\"},{\"kind\":\"payment\",\"squareId\":\"wNJzKcMQgVYv2EDO1zV8utnXcnXZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":130.2,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:24:22.784Z\"},{\"kind\":\"payment\",\"squareId\":\"wT6iYDP5vUBv9hY58EfOsbgIPzIZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":83.33,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:21:43.776Z\"},{\"kind\":\"payment\",\"squareId\":\"uohUokJuaYCFnkSTbsh80aB4MFfZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":140.62,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:20:35.101Z\"},{\"kind\":\"payment\",\"squareId\":\"qqf6ejgdTnGsgNGAM3ngzzK1ZHCZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":83.33,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:19:35.038Z\"},{\"kind\":\"payment\",\"squareId\":\"6WDRtlNBa8B2wFQiSH3QgeirsdQZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":171.86,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:16:38.078Z\"},{\"kind\":\"payment\",\"squareId\":\"eID1lALJRpRMbxFbDbRtAGwBVHGZY\",\"label\":\"Completed CARD payment; tip 19.53\",\"amount\":149.73,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:15:14.370Z\"},{\"kind\":\"payment\",\"squareId\":\"imT8g6QPOBtCACPrAaH0CLYPpFFZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":130.2,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:12:41.139Z\"},{\"kind\":\"payment\",\"squareId\":\"KizqYQNbISBFm9DIQbtTWv7T9QMZY\",\"label\":\"Completed CARD payment; tip 2.08\",\"amount\":12.5,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:11:13.603Z\"},{\"kind\":\"payment\",\"squareId\":\"kJCZXEOGipvTgSDZFdt3nUqY3UcZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":20,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:10:46.861Z\"},{\"kind\":\"payment\",\"squareId\":\"2iWBEws24eJhMTG4qnSub0GgoWIZY\",\"label\":\"Completed CARD payment; tip 0.2\",\"amount\":31.45,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:10:02.689Z\"},{\"kind\":\"payment\",\"squareId\":\"8ZeYw0EldwsQrKEcwBDnq6rSbxZZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":130.2,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:09:28.282Z\"},{\"kind\":\"payment\",\"squareId\":\"sxOQgMHSx8gpMviprjUYL6pXcAJZY\",\"label\":\"Completed CARD payment; tip 2.6\",\"amount\":13.02,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:08:44.713Z\"},{\"kind\":\"payment\",\"squareId\":\"cJULQkztmkI9XEPawb75GU01Z6SZY\",\"label\":\"Completed CARD payment; tip 2.34\",\"amount\":17.96,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:07:12.436Z\"},{\"kind\":\"payment\",\"squareId\":\"k7TFL4lT2JQPvQ0wVnH08F3LnlIZY\",\"label\":\"Completed CARD payment; tip 0\",\"amount\":10.42,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:06:39.178Z\"},{\"kind\":\"payment\",\"squareId\":\"eeUS8tpFTNRVfwJx6hhYkJD6kmUZY\",\"label\":\"Completed CARD payment; tip 2.08\",\"amount\":12.5,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:06:13.654Z\"},{\"kind\":\"payment\",\"squareId\":\"qmxiF7cqh9l0VpdJfTLXMCu2vOEZY\",\"label\":\"Completed CARD payment; tip 5.21\",\"amount\":31.25,\"classification\":\"Tip\",\"occurredAt\":\"2026-12-05T22:05:42.690Z\"}]",
+              "@crLin": "[{\"uid\":\"6D76293D-4EAE-45D0-AA46-FF8BAC2E0A1D\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"5\",\"gross\":25,\"discount\":0,\"net\":25,\"salesTax\":1.04,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:05:46.789Z\",\"squareOrderId\":\"Xp47QCTR3rPwmWpueaWBzqcgb97YY\"},{\"uid\":\"EEBCA139-95AF-4F7D-A68A-62E39417710E\",\"name\":\"Wetsuit\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"ZJN7HJVUTY2WX4SGEWILHD5G\",\"quantity\":\"1\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:06:17.483Z\",\"squareOrderId\":\"1qvgJbJZ8DtZ5QiC7TGEm3Qhx0dZY\"},{\"uid\":\"8E89B4D8-3240-4317-9BBB-66D7A8FFD301\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"2\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:06:49.671Z\",\"squareOrderId\":\"Dvi65ZCC28TjfZfeDo6vdGqJBVKZY\"},{\"uid\":\"CA1C0C14-1E41-4C7F-9743-35154C1D3DC0\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"3\",\"gross\":15,\"discount\":0,\"net\":15,\"salesTax\":0.62,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:07:18.911Z\",\"squareOrderId\":\"XVal0pkxCJ8vDGR4xjENj6t2tgbZY\"},{\"uid\":\"DB7497D7-C021-47E8-B6B6-6D0E18EA8EAB\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"2\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:08:50.571Z\",\"squareOrderId\":\"j30nAavrZFdR25dM3FML61C1VALZY\"},{\"uid\":\"4298AD16-9E88-41D0-B794-81CC31101EFF\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:09:35.430Z\",\"squareOrderId\":\"PHR1R1N8wJj0BCOppKbBCqxftn7YY\"},{\"uid\":\"8F57F6CB-60D1-481C-94BA-2E4E69DB4D73\",\"name\":\"Wetsuit\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"ZJN7HJVUTY2WX4SGEWILHD5G\",\"quantity\":\"3\",\"gross\":30,\"discount\":0,\"net\":30,\"salesTax\":1.25,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:10:23.260Z\",\"squareOrderId\":\"T59Z0cPFjEN3fzkc0Z5ObqgqBWOZY\"},{\"uid\":\"F6B9A469-5903-4F17-87A7-9B33AF2BE362\",\"name\":\"Tip\",\"variationName\":\"Regular\",\"catalogObjectId\":\"EXXC7TZ4GWNDULCMOXROG5AC\",\"quantity\":\"1\",\"gross\":20,\"discount\":0,\"net\":20,\"salesTax\":0,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:10:50.698Z\",\"squareOrderId\":\"tCt8XvEQ7rgAswXjeP4UWl8E0CLZY\"},{\"uid\":\"CF017FD9-14C2-4A73-A2E6-8BEEA749C4AF\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"2\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:11:17.467Z\",\"squareOrderId\":\"DfuglqJdKoYqXqkWDGfK3ln65sdZY\"},{\"uid\":\"2B61ED3D-348D-414A-826F-F3650667DFB2\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:12:56.941Z\",\"squareOrderId\":\"P9QZezDbulvWdMU46pb5KRZEm7VZY\"},{\"uid\":\"7A3F2E71-A376-4489-8A7D-98067D4FE21F\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:15:27.420Z\",\"squareOrderId\":\"RAjSyrRstmaKob70yLI6iIHb8ZbZY\"},{\"uid\":\"6B02EB13-CD79-4ED0-A94B-4B0D51A32AD2\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":165,\"discount\":0,\"net\":165,\"salesTax\":6.86,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:16:49.144Z\",\"squareOrderId\":\"JW2nTpooW0hgmg2BzaWM86SLTbbZY\"},{\"uid\":\"5E7E2959-EA71-46E8-8545-0A09CDF865A2\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":80,\"discount\":0,\"net\":80,\"salesTax\":3.33,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:19:39.119Z\",\"squareOrderId\":\"NGbUM4ASx0MreYU4Z6CecmUmCj7YY\"},{\"uid\":\"1391D5A5-022C-47CC-A337-F3CFFB788F85\",\"name\":\"Wetsuit\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"ZJN7HJVUTY2WX4SGEWILHD5G\",\"quantity\":\"1\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:20:50.586Z\",\"squareOrderId\":\"PtmKRimF3Tvi90qgx5yuSNs8jZTZY\"},{\"uid\":\"EEAE852B-2A4A-4D86-A0F7-E04633FB3B03\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:20:50.586Z\",\"squareOrderId\":\"PtmKRimF3Tvi90qgx5yuSNs8jZTZY\"},{\"uid\":\"00A3E2FD-DD24-4552-99C2-29E3D21B7C2D\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":80,\"discount\":0,\"net\":80,\"salesTax\":3.33,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:21:58.855Z\",\"squareOrderId\":\"1GZUorG4NKUpdUX7FZdCsQIUv2CZY\"},{\"uid\":\"FA6EFBDD-7BB5-4784-B338-8B297BE0FF09\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:24:29.931Z\",\"squareOrderId\":\"lafgKooZomsnQH3rJGCnJDfUmOFZY\"},{\"uid\":\"7F3A3846-E33D-4943-8B21-0138F2AC0325\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"2\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:27:08.474Z\",\"squareOrderId\":\"RIJFD3fcbJp5D25sHjq0Sj0GeX6YY\"},{\"uid\":\"85A8033D-B308-458D-97DE-EC828652E3D7\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"1\",\"gross\":5,\"discount\":0,\"net\":5,\"salesTax\":0.21,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:36:24.622Z\",\"squareOrderId\":\"BOK6XZK1Yo37QleDihOjXNZozoQZY\"},{\"uid\":\"33690BFA-E968-4FC6-BBE5-82DAD2B2908C\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":125,\"discount\":0,\"net\":125,\"salesTax\":5.2,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:36:24.622Z\",\"squareOrderId\":\"BOK6XZK1Yo37QleDihOjXNZozoQZY\"},{\"uid\":\"D41FDEB5-516E-49B3-BA7D-54B83D3BD259\",\"name\":\"Drink AM Alcohol Snorkel\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"V4PZZOMPNDQBLE5YAEGIZCMJ\",\"quantity\":\"3\",\"gross\":15,\"discount\":0,\"net\":15,\"salesTax\":0.62,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:37:08.636Z\",\"squareOrderId\":\"taT9fqYtlLAGKmxQI4AbFdd2uHdZY\"},{\"uid\":\"91918C97-2657-4EB6-AA23-E1CA6E206BE8\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":165,\"discount\":0,\"net\":165,\"salesTax\":6.86,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:38:03.294Z\",\"squareOrderId\":\"7bIZxfnOLP6OAxufLbHOomRFXCbZY\"},{\"uid\":\"E05F4087-F0AF-4DCC-93B6-AC8F820DF83E\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":80,\"discount\":0,\"net\":80,\"salesTax\":3.33,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:39:11.136Z\",\"squareOrderId\":\"Hz1NQgHT6dI2bVuowi7hFZrVGIOZY\"},{\"uid\":\"47E81562-ACD6-46C1-9151-63D72E4546C9\",\"name\":\"Photo Misc Photo\",\"variationName\":\"Regular\",\"catalogObjectId\":\"ZVQIO4KSUPYWZ6FJ7EKARSEN\",\"quantity\":\"1\",\"gross\":80,\"discount\":0,\"net\":80,\"salesTax\":3.33,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:40:33.904Z\",\"squareOrderId\":\"FePzqSdN9hYADNNraYAXRIkH3IaZY\"},{\"uid\":\"088CD50E-F939-411C-918E-033853D4FE99\",\"name\":\"Wetsuit\",\"variationName\":\"Regular Price\",\"catalogObjectId\":\"ZJN7HJVUTY2WX4SGEWILHD5G\",\"quantity\":\"1\",\"gross\":10,\"discount\":0,\"net\":10,\"salesTax\":0.42,\"refunds\":0,\"commissionClass\":\"Unassigned\",\"occurredAt\":\"2026-12-05T22:41:31.025Z\",\"squareOrderId\":\"fNYlPRlXkntFJWXbQpUesurGg2XZY\"}]",
+              "@crCap": "Chad Leonillo",
+              "@crTrp": "AM Snorkel",
+              "@crSts": {
+                "type": "Select",
+                "optionId": "cr-approved"
+              },
+              "@crWtP": 0,
+              "@crDte": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-05",
+                  "time": "00:00:00"
+                }
+              },
+              "@crRos": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997303\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997292\"},{\"employeeKey\":\"name:christianbursell\",\"employeeId\":\"\",\"employeeName\":\"Christian Bursell\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997190\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997174\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997388\"},{\"employeeKey\":\"name:gabedibiasedemoeta\",\"employeeId\":\"\",\"employeeName\":\"GABE DIBIASE-DEMOETA\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997395\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997489\"},{\"employeeKey\":\"name:jeffbrown\",\"employeeId\":\"\",\"employeeName\":\"Jeff Brown\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997338\"}]",
+              "@crTpS": 9.93,
+              "@crTot": 9.93,
+              "@crTip": 79.4,
+              "@crCpI": "",
+              "@crCfA": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-05",
+                  "time": "23:00:29",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfB": "Crew View",
+              "@crKey": "commissionDaily:2026-12-05:calypso:am-snorkel",
+              "@crElg": 8,
+              "@crRet": 0,
+              "@crLog": "[{\"type\":\"auto_fill\",\"employeeKey\":\"\",\"employeeName\":\"\",\"by\":\"Crew View\",\"at\":\"2026-12-05T23:00:29.353Z\",\"reason\":\"Crew confirmed for Calypso — AM Snorkel.\"}]",
+              "@crSrc": "square",
+              "@crOrg": "[{\"employeeKey\":\"name:chadleonillo\",\"employeeId\":\"\",\"employeeName\":\"Chad Leonillo\",\"role\":\"1 Calypso AM Captain\",\"positionTitle\":\"Captain\",\"position\":\"Captain\",\"isCaptain\":true,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997303\"},{\"employeeKey\":\"name:alexnodal\",\"employeeId\":\"\",\"employeeName\":\"Alex Nodal\",\"role\":\"6 Calypso AM Naturalist\",\"positionTitle\":\"Naturalist\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997292\"},{\"employeeKey\":\"name:christianbursell\",\"employeeId\":\"\",\"employeeName\":\"Christian Bursell\",\"role\":\"7 Calypso AM Bow Help\",\"positionTitle\":\"Bow Help\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997190\"},{\"employeeKey\":\"name:dariusbaier\",\"employeeId\":\"\",\"employeeName\":\"Darius Baier\",\"role\":\"5 Calypso AM 2nd Mate\",\"positionTitle\":\"2nd Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997174\"},{\"employeeKey\":\"name:davidshepherd\",\"employeeId\":\"\",\"employeeName\":\"David Shepherd\",\"role\":\"3 Calypso AM Galley\",\"positionTitle\":\"Galley\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997388\"},{\"employeeKey\":\"name:gabedibiasedemoeta\",\"employeeId\":\"\",\"employeeName\":\"GABE DIBIASE-DEMOETA\",\"role\":\"8 Calypso AM Mid LifeGuard\",\"positionTitle\":\"Mid LifeGuard\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997395\"},{\"employeeKey\":\"name:guidobarboni\",\"employeeId\":\"\",\"employeeName\":\"Guido Barboni\",\"role\":\"4 Calypso AM Lead swim\",\"positionTitle\":\"Lead swim\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:30 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997489\"},{\"employeeKey\":\"name:jeffbrown\",\"employeeId\":\"\",\"employeeName\":\"Jeff Brown\",\"role\":\"2 Calypso AM 1st Mate\",\"positionTitle\":\"1st Mate\",\"position\":\"Crew\",\"isCaptain\":false,\"isTrainee\":false,\"eligible\":true,\"overridden\":false,\"manual\":false,\"manuallyAdjusted\":false,\"startTime\":\"5:00 AM\",\"endTime\":\"3:00 PM\",\"homebaseShiftId\":\"HB-2440997338\"}]",
+              "@crWet": 0,
+              "@crCpS": 0,
+              "@crUpB": "Manager View",
+              "@crBot": {
+                "type": "Select",
+                "optionId": "boat-calypso"
+              },
+              "@crCrw": "Alex Nodal (Naturalist), Christian Bursell (Bow Help), Darius Baier (2nd Mate), David Shepherd (Galley), GABE DIBIASE-DEMOETA (Mid LifeGuard), Guido Barboni (Lead swim), Jeff Brown (1st Mate)",
+              "@crSyn": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-06",
+                  "time": "05:46:38",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crUpd": {
+                "type": "DateTime",
+                "dateTime": {
+                  "date": "2026-12-06",
+                  "time": "05:48:52",
+                  "timezone": "Etc/UTC"
+                }
+              },
+              "@crCfm": {
+                "type": "Select",
+                "optionId": "cf-yes"
+              },
+              "@crFin": "{\"grossSales\":1580,\"discounts\":0,\"refunds\":0,\"netSales\":1580,\"salesTax\":64.92,\"creditCardTips\":79.4}",
+              "@crRtP": 0
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z"
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV"
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk"
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs"
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw"
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy"
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz"
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV"
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk"
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs"
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw"
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy"
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz"
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV"
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk"
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs"
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw"
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy"
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz"
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV"
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk"
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs"
+          },
+          "338e054e-af1a-4641-8eec-54885c9cb6fd": {
+            "id": "338e054e-af1a-4641-8eec-54885c9cb6fd",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "7d888e38-d853-42b2-a6b3-d9a7c9b76927": {
+            "id": "7d888e38-d853-42b2-a6b3-d9a7c9b76927",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "14c0e8f3-71b0-427f-ad85-323b13db5e60": {
+            "id": "14c0e8f3-71b0-427f-ad85-323b13db5e60",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "324a6c68-be73-4236-9572-f494dc4824c1": {
+            "id": "324a6c68-be73-4236-9572-f494dc4824c1",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "6a1391d8-100f-474a-a7c6-f8956dd1a966": {
+            "id": "6a1391d8-100f-474a-a7c6-f8956dd1a966",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "b839d558-c94b-4f78-b51c-a071c12a71f0": {
+            "id": "b839d558-c94b-4f78-b51c-a071c12a71f0",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "270b778e-3001-4ac5-9765-56964e5ef692": {
+            "id": "270b778e-3001-4ac5-9765-56964e5ef692",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "966361f3-a624-40f2-9266-7091c477d479": {
+            "id": "966361f3-a624-40f2-9266-7091c477d479",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "5e86bfb5-0671-4ccc-bdf2-e2ce8442cb7c": {
+            "id": "5e86bfb5-0671-4ccc-bdf2-e2ce8442cb7c",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z"
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV"
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk"
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs"
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw"
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy"
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz"
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV"
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk"
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs"
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw"
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy"
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz"
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV"
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk"
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs"
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw"
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy"
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz"
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV"
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk"
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs"
+          },
+          "241fa2d5-923b-4ae2-9b68-c1e0976730ee": {
+            "id": "241fa2d5-923b-4ae2-9b68-c1e0976730ee",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "ecddc7b9-eab9-4419-916b-261073b4ab3f": {
+            "id": "ecddc7b9-eab9-4419-916b-261073b4ab3f",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "2eddf800-cdaf-43da-b0b1-71b540484398": {
+            "id": "2eddf800-cdaf-43da-b0b1-71b540484398",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "1896f05e-483e-4710-b265-fd7e42596bbf": {
+            "id": "1896f05e-483e-4710-b265-fd7e42596bbf",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "9f90b9c5-10bf-4122-b974-50a3e7cabf50": {
+            "id": "9f90b9c5-10bf-4122-b974-50a3e7cabf50",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "39c0fcb6-b2cc-4ece-a823-15f748a0e0f0": {
+            "id": "39c0fcb6-b2cc-4ece-a823-15f748a0e0f0",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "92d2de44-04ee-432f-8343-b593a72969c0": {
+            "id": "92d2de44-04ee-432f-8343-b593a72969c0",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "0afbf15a-d519-48a4-a428-5efbc89147d4": {
+            "id": "0afbf15a-d519-48a4-a428-5efbc89147d4",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "690e9c34-ca5b-49b9-944d-cceef6fec1ef": {
+            "id": "690e9c34-ca5b-49b9-944d-cceef6fec1ef",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z"
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV"
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk"
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs"
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw"
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy"
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz"
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV"
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk"
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs"
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw"
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy"
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz"
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV"
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk"
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs"
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw"
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy"
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz"
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV"
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk"
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs"
+          },
+          "93fd877a-8d8f-43df-9e47-572bd3072210": {
+            "id": "93fd877a-8d8f-43df-9e47-572bd3072210",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "ce9f573a-dbe1-42a2-8126-74b7042915de": {
+            "id": "ce9f573a-dbe1-42a2-8126-74b7042915de",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "a6b85a4a-ef63-4466-9eab-3bdad42aa966": {
+            "id": "a6b85a4a-ef63-4466-9eab-3bdad42aa966",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "a147e312-5903-47b7-bd21-f3d6ed42bc66": {
+            "id": "a147e312-5903-47b7-bd21-f3d6ed42bc66",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "bc7992c4-da04-42a6-9122-2c0322db62a4": {
+            "id": "bc7992c4-da04-42a6-9122-2c0322db62a4",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "259b1a42-efd9-4450-8b10-02f548378385": {
+            "id": "259b1a42-efd9-4450-8b10-02f548378385",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "38cba134-10f7-42aa-9213-7f7330a32692": {
+            "id": "38cba134-10f7-42aa-9213-7f7330a32692",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "7d830e0c-3b29-4efa-be42-63b0dff4c483": {
+            "id": "7d830e0c-3b29-4efa-be42-63b0dff4c483",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "fc976d98-2b2f-47c6-9d62-520ff36a6684": {
+            "id": "fc976d98-2b2f-47c6-9d62-520ff36a6684",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z"
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV"
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk"
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs"
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw"
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy"
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz"
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV"
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk"
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs"
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw"
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy"
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz"
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV"
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk"
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs"
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw"
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy"
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz"
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV"
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk"
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs"
+          },
+          "3e1f70a7-8b1c-4b74-a5c7-c30369198511": {
+            "id": "3e1f70a7-8b1c-4b74-a5c7-c30369198511",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "ce3e49bb-7b8a-48e4-91f9-295f8b0b2a04": {
+            "id": "ce3e49bb-7b8a-48e4-91f9-295f8b0b2a04",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "bf28241c-f1a4-4c63-8513-77927d6e6ce9": {
+            "id": "bf28241c-f1a4-4c63-8513-77927d6e6ce9",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "8a81479a-219d-4ca1-a48f-20b7851eec1a": {
+            "id": "8a81479a-219d-4ca1-a48f-20b7851eec1a",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "c96d5e48-d625-4329-98cc-923e5fbd19b5": {
+            "id": "c96d5e48-d625-4329-98cc-923e5fbd19b5",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "5939c9ce-1fb9-4db9-a6a8-92b615a170cd": {
+            "id": "5939c9ce-1fb9-4db9-a6a8-92b615a170cd",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "466b3cb3-3e60-4670-a330-eff877f654ea": {
+            "id": "466b3cb3-3e60-4670-a330-eff877f654ea",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "0f9f7ad8-5e8b-4fad-a0e6-bb4e42788fbb": {
+            "id": "0f9f7ad8-5e8b-4fad-a0e6-bb4e42788fbb",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "5acdf7a4-a57f-4774-966e-9736eabc1caa": {
+            "id": "5acdf7a4-a57f-4774-966e-9736eabc1caa",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs",
+            "hidden": false
+          },
+          "a0aac4b1-ce7a-4679-a725-9978c02ec91c": {
+            "id": "a0aac4b1-ce7a-4679-a725-9978c02ec91c",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "1cc49790-9a41-4a44-b9ed-7c19b732928e": {
+            "id": "1cc49790-9a41-4a44-b9ed-7c19b732928e",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "0fbe20f4-8987-4036-b209-8bcc32ea70d5": {
+            "id": "0fbe20f4-8987-4036-b209-8bcc32ea70d5",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "df41596d-2c36-46ef-9e64-38e9db161eb4": {
+            "id": "df41596d-2c36-46ef-9e64-38e9db161eb4",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "271dc9ef-061f-46cb-a037-1a1af48dfdca": {
+            "id": "271dc9ef-061f-46cb-a037-1a1af48dfdca",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "09ea8bda-b493-40db-979c-5b113c66748e": {
+            "id": "09ea8bda-b493-40db-979c-5b113c66748e",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "44fb7e62-8441-43da-9d69-d508b6817c01": {
+            "id": "44fb7e62-8441-43da-9d69-d508b6817c01",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "4c0c5345-c49e-4b2c-9d4c-5aec23e634bb": {
+            "id": "4c0c5345-c49e-4b2c-9d4c-5aec23e634bb",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "098e179d-ffc0-42ce-9531-111cb3c96cab": {
+            "id": "098e179d-ffc0-42ce-9531-111cb3c96cab",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@crDte": {
+            "id": "/attributes/@crDte",
+            "fieldPath": "/attributes/@crDte",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@crBot": {
+            "id": "/attributes/@crBot",
+            "fieldPath": "/attributes/@crBot",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@crTrp": {
+            "id": "/attributes/@crTrp",
+            "fieldPath": "/attributes/@crTrp",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@crCap": {
+            "id": "/attributes/@crCap",
+            "fieldPath": "/attributes/@crCap",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@crCpI": {
+            "id": "/attributes/@crCpI",
+            "fieldPath": "/attributes/@crCpI",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@crCrw": {
+            "id": "/attributes/@crCrw",
+            "fieldPath": "/attributes/@crCrw",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@crElg": {
+            "id": "/attributes/@crElg",
+            "fieldPath": "/attributes/@crElg",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@crRet": {
+            "id": "/attributes/@crRet",
+            "fieldPath": "/attributes/@crRet",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@crRtP": {
+            "id": "/attributes/@crRtP",
+            "fieldPath": "/attributes/@crRtP",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@crWet": {
+            "id": "/attributes/@crWet",
+            "fieldPath": "/attributes/@crWet",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@crWtP": {
+            "id": "/attributes/@crWtP",
+            "fieldPath": "/attributes/@crWtP",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@crTip": {
+            "id": "/attributes/@crTip",
+            "fieldPath": "/attributes/@crTip",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "/attributes/@crCpS": {
+            "id": "/attributes/@crCpS",
+            "fieldPath": "/attributes/@crCpS",
+            "rank": "zzz",
+            "hidden": false
+          },
+          "/attributes/@crTpS": {
+            "id": "/attributes/@crTpS",
+            "fieldPath": "/attributes/@crTpS",
+            "rank": "zzzV",
+            "hidden": false
+          },
+          "/attributes/@crTot": {
+            "id": "/attributes/@crTot",
+            "fieldPath": "/attributes/@crTot",
+            "rank": "zzzk",
+            "hidden": false
+          },
+          "/attributes/@crSts": {
+            "id": "/attributes/@crSts",
+            "fieldPath": "/attributes/@crSts",
+            "rank": "zzzs",
+            "hidden": false
+          },
+          "/attributes/@crUpd": {
+            "id": "/attributes/@crUpd",
+            "fieldPath": "/attributes/@crUpd",
+            "rank": "zzzw",
+            "hidden": false
+          },
+          "/attributes/@crUpB": {
+            "id": "/attributes/@crUpB",
+            "fieldPath": "/attributes/@crUpB",
+            "rank": "zzzy",
+            "hidden": false
+          },
+          "/attributes/@crRos": {
+            "id": "/attributes/@crRos",
+            "fieldPath": "/attributes/@crRos",
+            "rank": "zzzz",
+            "hidden": false
+          },
+          "/attributes/@crAud": {
+            "id": "/attributes/@crAud",
+            "fieldPath": "/attributes/@crAud",
+            "rank": "zzzzV",
+            "hidden": false
+          },
+          "/attributes/@crSrc": {
+            "id": "/attributes/@crSrc",
+            "fieldPath": "/attributes/@crSrc",
+            "rank": "zzzzk",
+            "hidden": false
+          },
+          "/attributes/@crKey": {
+            "id": "/attributes/@crKey",
+            "fieldPath": "/attributes/@crKey",
+            "rank": "zzzzs",
+            "hidden": false
+          },
+          "7072db82-f301-4918-865e-67b3cdf8819c": {
+            "id": "7072db82-f301-4918-865e-67b3cdf8819c",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "zzzzw"
+          },
+          "3b03f6a7-0aaa-4355-84f2-8822b0a31549": {
+            "id": "3b03f6a7-0aaa-4355-84f2-8822b0a31549",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zzzzy"
+          },
+          "24e8dedf-e2b5-4aa8-8089-8bfeda77e9cd": {
+            "id": "24e8dedf-e2b5-4aa8-8089-8bfeda77e9cd",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zzzzz"
+          },
+          "9113a7a0-ff6b-4c42-b679-2feabf31bb76": {
+            "id": "9113a7a0-ff6b-4c42-b679-2feabf31bb76",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zzzzzV"
+          },
+          "193bfe32-9a22-4853-91cb-87ed17c8e275": {
+            "id": "193bfe32-9a22-4853-91cb-87ed17c8e275",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zzzzzk"
+          },
+          "092704ac-8e82-4097-b12f-cd619dab50b8": {
+            "id": "092704ac-8e82-4097-b12f-cd619dab50b8",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zzzzzs"
+          },
+          "faef2a8f-61a9-4776-8e1d-e7969af5ee9a": {
+            "id": "faef2a8f-61a9-4776-8e1d-e7969af5ee9a",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zzzzzw"
+          },
+          "5d38671e-4ef9-4758-951b-91c3519d5c33": {
+            "id": "5d38671e-4ef9-4758-951b-91c3519d5c33",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzzzzy"
+          },
+          "cdd30fcd-1b81-4e51-a7d8-f4e6c592193b": {
+            "id": "cdd30fcd-1b81-4e51-a7d8-f4e6c592193b",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzzzzz"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "84b83fcb-ee7a-469a-9c53-f66274b24efd": {
+            "id": "84b83fcb-ee7a-469a-9c53-f66274b24efd",
+            "fieldPath": "/attributes/@crOrg",
+            "rank": "z"
+          },
+          "f1f8dae2-8a9b-4768-8d20-5c84deaf54f9": {
+            "id": "f1f8dae2-8a9b-4768-8d20-5c84deaf54f9",
+            "fieldPath": "/attributes/@crLog",
+            "rank": "zV"
+          },
+          "329fe8e9-5e52-4895-9fd3-08ba841b77a6": {
+            "id": "329fe8e9-5e52-4895-9fd3-08ba841b77a6",
+            "fieldPath": "/attributes/@crCfm",
+            "rank": "zk"
+          },
+          "aaf01be6-e92d-466a-8d7b-dbd3c3d6b227": {
+            "id": "aaf01be6-e92d-466a-8d7b-dbd3c3d6b227",
+            "fieldPath": "/attributes/@crCfB",
+            "rank": "zs"
+          },
+          "55615d7b-61f0-4052-92ce-b70ca7a35138": {
+            "id": "55615d7b-61f0-4052-92ce-b70ca7a35138",
+            "fieldPath": "/attributes/@crCfA",
+            "rank": "zw"
+          },
+          "31aff439-7af9-410b-bd31-f2b5960888a1": {
+            "id": "31aff439-7af9-410b-bd31-f2b5960888a1",
+            "fieldPath": "/attributes/@crLin",
+            "rank": "zy"
+          },
+          "0581e495-c1c4-40fc-8658-9569d3fe2c1c": {
+            "id": "0581e495-c1c4-40fc-8658-9569d3fe2c1c",
+            "fieldPath": "/attributes/@crFin",
+            "rank": "zz"
+          },
+          "38e2fb88-e6b5-4b66-8c32-9299011078b2": {
+            "id": "38e2fb88-e6b5-4b66-8c32-9299011078b2",
+            "fieldPath": "/attributes/@crSyn",
+            "rank": "zzV"
+          },
+          "26ac70e9-f980-402c-b1a6-dbd6c92ff1ac": {
+            "id": "26ac70e9-f980-402c-b1a6-dbd6c92ff1ac",
+            "fieldPath": "/attributes/@crPht",
+            "rank": "zzk"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@crAud": {
+        "type": "string",
+        "displayName": "Square Audit JSON"
+      },
+      "@crLin": {
+        "type": "string",
+        "displayName": "Line Items JSON"
+      },
+      "@crCap": {
+        "type": "string",
+        "displayName": "Captain"
+      },
+      "@crTrp": {
+        "type": "string",
+        "displayName": "Trip"
+      },
+      "@crSts": {
+        "type": "Select",
+        "displayName": "Report Status",
+        "options": {
+          "cr-draft": {
+            "id": "cr-draft",
+            "name": "Draft",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "cr-approved": {
+            "id": "cr-approved",
+            "name": "Approved",
+            "color": "#22c55e",
+            "rank": "1"
+          },
+          "cr-roster": {
+            "id": "cr-roster",
+            "name": "Crew Roster Required",
+            "color": "#ef4444",
+            "rank": "2"
+          },
+          "cr-await": {
+            "id": "cr-await",
+            "name": "Awaiting Square Data",
+            "color": "#64748b",
+            "rank": "3"
+          }
+        }
+      },
+      "@crWtP": {
+        "type": "number",
+        "displayName": "Wetsuit Commission Pool",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crDte": {
+        "type": "DateTime",
+        "title": "Report Date"
+      },
+      "@crRos": {
+        "type": "string",
+        "displayName": "Roster JSON"
+      },
+      "@crTpS": {
+        "type": "number",
+        "displayName": "Tip Share Per Eligible Staff",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crTot": {
+        "type": "number",
+        "displayName": "Total Per Eligible Staff",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crTip": {
+        "type": "number",
+        "displayName": "Credit Card Tips",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crCpI": {
+        "type": "string",
+        "displayName": "Captain Employee ID"
+      },
+      "@crPht": {
+        "type": "number",
+        "displayName": "Photo Sales",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crCfA": {
+        "type": "DateTime",
+        "title": "Confirmed At"
+      },
+      "@crCfB": {
+        "type": "string",
+        "displayName": "Confirmed By"
+      },
+      "@crKey": {
+        "type": "string",
+        "displayName": "Report Key"
+      },
+      "@crElg": {
+        "type": "number",
+        "displayName": "Total Eligible Staff",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@crRet": {
+        "type": "number",
+        "displayName": "Retail Total",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crLog": {
+        "type": "string",
+        "displayName": "Roster Change Log JSON"
+      },
+      "@crSrc": {
+        "type": "string",
+        "displayName": "Sales Data Source"
+      },
+      "@crOrg": {
+        "type": "string",
+        "displayName": "Original Roster JSON"
+      },
+      "@crWet": {
+        "type": "number",
+        "displayName": "Wetsuits Total",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crCpS": {
+        "type": "number",
+        "displayName": "Commission Per Eligible Staff",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      },
+      "@crUpB": {
+        "type": "string",
+        "displayName": "Last Updated By"
+      },
+      "@crBot": {
+        "type": "Select",
+        "displayName": "Boat",
+        "options": {
+          "boat-calypso": {
+            "id": "boat-calypso",
+            "name": "Calypso",
+            "color": "#22c55e",
+            "rank": "0"
+          },
+          "boat-malolo": {
+            "id": "boat-malolo",
+            "name": "Malolo",
+            "color": "#0ea5e9",
+            "rank": "1"
+          },
+          "boat-quicksilver": {
+            "id": "boat-quicksilver",
+            "name": "Quicksilver",
+            "color": "#f59e0b",
+            "rank": "2"
+          }
+        }
+      },
+      "@crCrw": {
+        "type": "string",
+        "displayName": "Crew Members"
+      },
+      "@crSyn": {
+        "type": "DateTime",
+        "title": "Last Sync At"
+      },
+      "@crUpd": {
+        "type": "DateTime",
+        "title": "Last Updated"
+      },
+      "@crCfm": {
+        "type": "Select",
+        "displayName": "Crew Confirmed",
+        "options": {
+          "cf-yes": {
+            "id": "cf-yes",
+            "name": "Confirmed",
+            "color": "#22c55e",
+            "rank": "0"
+          },
+          "cf-no": {
+            "id": "cf-no",
+            "name": "Not Confirmed",
+            "color": "#64748b",
+            "rank": "1"
+          }
+        }
+      },
+      "@crFin": {
+        "type": "string",
+        "displayName": "Day Financials JSON"
+      },
+      "@crRtP": {
+        "type": "number",
+        "displayName": "Retail Commission Pool",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "USD"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "⚙️"
+    }
+  }
+}

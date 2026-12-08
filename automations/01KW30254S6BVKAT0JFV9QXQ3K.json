@@ -1,0 +1,71 @@
+{
+  "version": "2",
+  "flowTitle": "Update Square Device Code from Image",
+  "trigger": {
+    "valid": true,
+    "displayName": "Update Square Code from Image",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "vessel": {
+            "type": "string",
+            "description": "Input for vessel"
+          },
+          "image_url": {
+            "type": "string",
+            "description": "Input for image_url"
+          },
+          "trip_label": {
+            "type": "string",
+            "description": "Input for trip_label"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-0001-4000-8000-000000000001",
+      "valid": true,
+      "displayName": "Extract Square Code from Image",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Image: {{ trigger[\"image_url\"] }}\nVessel: {{ trigger[\"vessel\"] }}\nTrip: {{ trigger[\"trip_label\"] }}",
+          "model": "openai/gpt-5.4-mini",
+          "prompt": "You are a vessel operations assistant. You will receive an image of a Square Point-of-Sale device code screen and vessel/trip context.\n\nStep 1: Extract ONLY the alphanumeric device code (6-8 chars) from the image. If unreadable, use \"UNREADABLE\".\n\nStep 2: Build a one-sentence knowledge entry in this exact format:\n\"Vessel {vessel} - Trip {trip_label}: This vessel's physical Square device code is {code}. The code was confirmed on {today's date}.\"\n\nReturn EXACTLY this JSON structure with no extra text:\n{\"code\": \"<raw code>\", \"sentence\": \"<formatted sentence>\"}"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "result": "{{ a1b2c3d4-0001-4000-8000-000000000001[\"result\"] }}"
+            },
+            {
+              "vessel": "{{ trigger[\"vessel\"] }}"
+            },
+            {
+              "trip_label": "{{ trigger[\"trip_label\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

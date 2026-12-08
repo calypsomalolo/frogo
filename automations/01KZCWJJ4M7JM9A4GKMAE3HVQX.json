@@ -1,0 +1,89 @@
+{
+  "version": "2",
+  "flowTitle": "Frogo - Remember Answered Questions",
+  "trigger": {
+    "valid": true,
+    "displayName": "Record Frogo Answer",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string",
+            "description": "Input for answer"
+          },
+          "question": {
+            "type": "string",
+            "description": "Input for question"
+          },
+          "vesselContext": {
+            "type": "string",
+            "description": "Input for vesselContext"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "fff796f6-342f-4128-97bf-1b4e83623240",
+      "valid": false,
+      "displayName": "Save answered question",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@answer": {
+              "data": {
+                "value": "{{ trigger[\"answer\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@answer"
+            },
+            "@vessel": {
+              "data": {
+                "value": "{{ trigger[\"vesselContext\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@vessel"
+            },
+            "@feedback": {
+              "data": {
+                "value": "pending"
+              },
+              "rank": "2",
+              "fieldId": "@feedback"
+            },
+            "@question": {
+              "data": {
+                "value": "{{ trigger[\"question\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@question"
+            }
+          },
+          "content": "Frogo question: {{ trigger[\"question\"] }}",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "8wLFPUVDKq5nA5Dx"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "8wLFPUVDKq5nA5Dx": {
+      "id": "8wLFPUVDKq5nA5Dx",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

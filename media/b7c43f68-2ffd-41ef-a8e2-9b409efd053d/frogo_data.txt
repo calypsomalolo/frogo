@@ -1,0 +1,4 @@
+fetch_url --url <url> [--format <format>]
+
+Errors:
+  format: Invalid enum value. Expected 'markdown' | 'html', received 'binary'

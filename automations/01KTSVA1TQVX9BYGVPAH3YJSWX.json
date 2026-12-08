@@ -1,0 +1,79 @@
+{
+  "version": "2",
+  "flowTitle": "COI Inspection - Load Session",
+  "trigger": {
+    "valid": true,
+    "displayName": "Load COI Session",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "vessel": {
+            "type": "string",
+            "anyOf": [
+              {
+                "const": "Calypso",
+                "title": "Calypso"
+              },
+              {
+                "const": "Quicksilver",
+                "title": "Quicksilver"
+              },
+              {
+                "const": "Malolo",
+                "title": "Malolo"
+              }
+            ]
+          },
+          "inspection_date": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-111111111111",
+      "valid": true,
+      "displayName": "Export COI Sessions Project",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "project.export",
+        "input": {
+          "format": "markdown",
+          "projectId": "HNfvGQjgu9fbonTw"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "vessel": "{{ trigger[\"vessel\"] }}"
+            },
+            {
+              "inspection_date": "{{ trigger[\"inspection_date\"] }}"
+            },
+            {
+              "sessions_data": "{{ a1b2c3d4-e5f6-7890-abcd-111111111111[\"content\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

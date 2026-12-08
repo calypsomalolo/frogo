@@ -1,0 +1,19 @@
+  /* The navigation hub lets any screen - including ones built later - ask for
+     one of the three ways out without knowing how the shell is wired. It points
+     at the very same functions the on-screen controls use, so a new screen
+     inherits the trail, the parent fallback and the unsaved-work guard. */
+  const hubGoRef = useRef<(key: string) => boolean>(() => false);
+  const hubDashboardRef = useRef<() => void>(() => {});
+  const hubCurrentRef = useRef<() => string>(() => 'dashboard');
+  const hubLeaveRef = useRef<(key: string) => void>(() => {});
+  useEffect(() => {
+    registerNavigationHub({
+      go: (key) => hubGoRef.current(key),
+      current: () => hubCurrentRef.current(),
+      leave: (key) => hubLeaveRef.current(key),
+      dashboard: () => hubDashboardRef.current(),
+      atDashboard: () => hubCurrentRef.current() === 'dashboard',
+    });
+    return () => registerNavigationHub(null);
+  }, []);
+

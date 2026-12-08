@@ -1,0 +1,3989 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "8bd9e116-046e-4cc7-b7f2-d0b877a418b2",
+        "text": {
+          "ops": [
+            {
+              "insert": "Calypso Safety & Operations Knowledge Base"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "cc916da5-3f3f-4dbd-b76e-a85df9b4a7ea",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Square Device Codes",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "5cb433d8-1a1e-42f6-9c25-effc12a832ca",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "These codes are used to log in to Square card readers on each vessel. Copy the code for the correct boat and "
+                    },
+                    {
+                      "insert": "trip type, then ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "paste it into the Square app when prompted for a device code"
+                    },
+                    {
+                      "insert": ". Calypso has two separate device codes — one for AM Snorkel trips and one for Dinner Cruise trips",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "11bb0b2b-71d0-4281-b551-862d8df09768",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso "
+                    },
+                    {
+                      "insert": "AM Snorkel ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Square Device Code: CALYPSO-"
+                    },
+                    {
+                      "insert": "AM-",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "CODE — use this"
+                    },
+                    {
+                      "insert": " code",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " on the M/V Calypso Square reader"
+                    },
+                    {
+                      "insert": " for morning snorkel tours",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a8f038d7-229c-42e0-8203-03d3171162ac",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Dinner Cruise Square Device Code: CALYPSO-DINNER-CODE — use this code on the M/V Calypso Square reader for evening dinner cruise tours.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4b6a9a99-f101-4df6-a9d1-ef5c9709c79d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver "
+                    },
+                    {
+                      "insert": "Whale Watch ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Square Device Code: QUICKSILVER-"
+                    },
+                    {
+                      "insert": "WHALE-",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "CODE — use this"
+                    },
+                    {
+                      "insert": " code",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " on the M/V Quicksilver Square reader"
+                    },
+                    {
+                      "insert": " for whale watch tours",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e2c51192-78cf-4463-9468-c23b07f4f5a2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver Snorkel Square Device Code: QUICKSILVER-SNORKEL-CODE — use this code on the M/V Quicksilver Square reader for snorkel tours.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c73a5016-9f3f-4f12-8ce0-7251dcf94fe3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver Special/Sunset Cruise Square Device Code: QUICKSILVER-SUNSET-CODE — use this code on the M/V Quicksilver Square reader for special and sunset cruise tours.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "910cc1cf-ff8c-4c95-b039-9be010f8c4c3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Malolo "
+                    },
+                    {
+                      "insert": "AM Snorkel ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Square Device Code: MALOLO-"
+                    },
+                    {
+                      "insert": "AM-",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "CODE — use this"
+                    },
+                    {
+                      "insert": " code",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " on the M/V Malolo Square reader"
+                    },
+                    {
+                      "insert": " for morning snorkel tours",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c152b513-6a53-47c5-b9da-92695e9de99b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Malolo PM Snorkel Square Device Code: MALOLO-PM-CODE — use this code on the M/V Malolo Square reader for afternoon snorkel tours.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "7c3d993a-2c93-4525-87b2-512ee15ed883",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Malolo Sunset/Cocktail Cruise Square Device Code: MALOLO-SUNSET-CODE — use this code on the M/V Malolo Square reader for sunset and cocktail cruise tours.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a27f8cca-1472-4d6d-8a3a-7b83af4ab78c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Captain's Responsibilities",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "bba167aa-9cbf-448e-91c5-a7bd20c0a841",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captains are responsible for knowledge of and compliance with all federal, state and local laws, rules, use permits, licenses and other legal requirements.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "9f0838cc-c269-4f2d-aa90-9f3874fc1487",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captains are responsible for the operation of the vessel and the actions of the crew under their command.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "26306a43-f6e9-48de-8f78-89adbf87dc55",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Report any violations to "
+                    },
+                    {
+                      "insert": "M",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "i"
+                    },
+                    {
+                      "insert": "ch",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ae"
+                    },
+                    {
+                      "insert": "l Wo",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "r"
+                    },
+                    {
+                      "insert": "rell",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " or Zachary LaPrade immediately."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "9f75863a-09cb-4e2b-af16-1fac36280cbe",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Emergency Steps - Marine Casualty",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "31fc069a-1948-4c49-a4e2-efe0ac7a8cb1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Immediately address any safety concerns.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "46d85fe3-92ca-4599-9a11-a85690834031",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "In the event of a medical issue, announce requesting if any medical professionals are on-board.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "45c6e09e-5a72-4e6f-b641-bf9b58855ae0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Evaluate the situation and determine if first aid, CPR, AED or oxygen is necessary.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0ea9a59d-52aa-4a61-a0dc-d6501bf519cd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Muster crew.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "08605435-761f-4fe1-9069-5ff541b9dc3f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Notify USCG if a reportable marine casualty. Coast Guard Investigating Officer: 808-281-3974. Maalaea Coast Guard Station: 808-304-0068.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ec06b09f-ed76-4dc0-af55-dee9a0742e0f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Notify management: Michael Worrell 808-269-9606 or Zachary LaPrade 808-352-5421.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f00e3f38-9dda-4a67-b027-fb274442fb6c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Man Overboard Procedures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "530d62f1-be0c-4b32-ad6e-c0ce32e5b747",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Slow the vessel.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "efd5c35e-aadc-4e62-83a4-c9d855fc276a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Make sure one crew keeps eye on the passenger overboard.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f52ed350-83f8-4ed9-8206-49b093b3689b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Turn the vessel around to starboard if possible.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fa8a24c6-a19d-4e33-bb2e-87be91e09016",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Approach passenger from the upwind side.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "88c535f3-3baf-455a-b32a-4f15c9ca5051",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Designate a rescue crewmember, put on a life jacket and attach a safety line.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e0944326-d26e-4396-97e5-36725101cbf3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pick up the passenger from the stern.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "dd51245d-bb41-47ae-bf3a-1859c2627e57",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Notify management: 808-264-7758 or 808-264-2450. Notify Coast Guard: 808-986-0023.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "755d1465-2d27-475b-b250-cd188ac7cf89",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Fire on Board Procedures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "66487e29-8af0-4042-8cdd-1a3ed62e1cff",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Engine Room Fire",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "1e538371-d1b6-4af7-96c1-986161fd1882",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Activate engine room fire extinguisher. Shut down affected engine. Close engine ventilation. Turn vessel so fire is downwind. Call Coast Guard - issue Mayday. Have all put on life jackets. Move passengers to upwind area.",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "eee1fff1-9d59-44e8-83ee-536042cdf95b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Galley or Other Fire",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "a6293596-ebe3-4fcb-a97f-fc8a436d7a4f",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Direct passengers away from flames. Locate nearest fire extinguisher and shoot at base of flames. Inform Coast Guard. Position vessel so flames are downwind. Have all put on life jackets.",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "406a651e-d7c0-491a-a0f2-758445f3b2fc",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Molokini Mandatory Rules",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ef028883-980a-4dc2-9ea1-b973eab8ef56",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "GPS Unit and depth recorder must be turned on.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "bf2721a7-1d48-4ed2-8b75-a86c344dc0a2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Display double-sided white marine boat flag with Molokini permit number (min 12x18 inches, 5\" lettering).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "ff13f6c8-bfac-4877-b06c-b257548fa1d3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Turn off engine room bilge pumps while at Molokini.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "30670b2c-34ff-4c5b-839c-501545d089bf",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "No anchoring. No barbecuing. No fishing or fishing gear. No fish feeding. No touching coral. No harassing sea life. No collection of sea life. No climbing onto the island. Operate at slow-no wake speed only.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "89834d5d-df2f-440d-87d0-bd42405fc2a0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Crew and passengers must remain a safe distance from sea turtles and monk seals at all times. $10,000 fine for touching a turtle.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f90a1ab1-c0a1-41e3-b26f-2af5830b6f89",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pre-Snorkel Safety Briefing",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c20e9aa3-ca61-4471-a1db-8be26a5b487f",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Snorkel 101: Identify 'at risk' snorkelers (older, overweight, smokers, bad health, stressed). Encourage buddy system, flotation device, stay close to lifeguard and boat.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "23fe62d7-a6a1-42d7-ace0-47dd07b993f5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Mask: not too tight. Snorkel must be on left side. Fins: scissor-like motion.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2b2e19ea-1d57-4d27-9ae0-3222143b5bb9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hand signals: OK = one fist on top of head. Distress = waving hands above head.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fe6f677a-9b14-489b-afd1-3a8ea241d37a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Safety rules: No fins on deck. No diving below surface (permanent ear injury risk). Don't swim under or in front of boat. Always snorkel with buddy. Stay within shouting distance.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "195f7b6f-e8c6-498d-a2ac-948b7cf520b1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Conservation: Snorkel in at least 5 feet of water. At Molokini stay 15 feet from crater wall. No feeding fish. Take only pictures, leave only bubbles.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c9f60380-021a-4a41-8478-b3f8e10c73d3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vessel Manning Requirements",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "8eabdeaa-40be-4783-a033-7b42ee2f9aad",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso minimum: 1 Master + 5 Deckhands (Dinner Cruise/Whale Watch: 3 Deckhands minimum).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0d9f6ee3-1c9e-4c7f-8772-ec1e4eb0fb06",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Quicksilver minimum: 1 Master + 2 Deckhands.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e24d7bd4-e672-488d-a3d5-49faaa7e0cac",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Malolo minimum: 1 Master + 1 Deckhand.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c5027f7f-1898-44ca-bd0e-42b1fec6aa88",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso Reduced Manning (snorkeling operations moored/anchored): 1 Master + 3 Deckhands (2 enter water as lifeguards/guides).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "9670e93d-3089-4d19-a640-650716db46a0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Calypso Passenger & Crew Capacity",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "283401b6-d47d-4793-92e5-a49c6c6f69fa",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Passenger capacity: 149 passengers (paying guests).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1fde98c7-fc67-4cd6-8367-a4f25facb8db",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Crew complement: 8 crew members in addition to passengers.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "88a1d035-2e0e-47ba-b8e9-a4b6d04515bf",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Minimum required manning: no less than 1 Captain and 5 Deckhands.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5e36e7aa-3a67-446a-bc7d-0bc89cd63ab2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Total vessel capacity: 163 persons (149 passengers + 8 crew + 1 captain + 5 deckhands).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "776c48c4-a9ff-46c5-aa97-442753ee2fd3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Life-Saving Equipment on Board",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d8679459-58c2-4262-bb9d-318a596fa224",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Life Preservers (PFDs)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "ce328e6e-767d-41d5-952a-46d297389219",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "163 adult life preservers on board.",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "241c92a2-1038-45d9-8ddc-2c84260bf029",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "17 child life preservers on board.",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "355ea01f-c0a1-4db2-9963-43746609fade",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ring Buoys",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "657486be-4d18-436b-a4cb-1eaaa1302f7c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "3 ring buoys on board."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "39460a2f-d3c5-40ff-aa03-e1aebfa35ecc",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "One ring buoy has a light attached. One ring buoy has a line attached. One ring buoy is standard.",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "0c1b7bea-7ae5-4610-a582-b91c8ddaceb8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Whale Collision Procedures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "31a68bc6-0db6-45e9-8d5d-837b17c01be1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If involved in a whale collision, call NOAA Hotline: 1-888-256-9840. Or hail U.S. Coast Guard on VHF channel 16 (156.8 MHz). Also call for entangled or injured whales.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3db91a66-f5a5-4985-ac55-d91455080919",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "It is illegal to approach humpback whales within 100 yards. Aircraft must stay above 1,000 feet. These are protected under MMPA and ESA.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "06d966ee-678c-49ca-a321-1d878a706dd3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Drug & Alcohol Testing (Serious Marine Incident)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "eeff92e9-651f-4037-a111-57b1b3c06ade",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Alcohol test crew directly involved within 2 hours of incident. Use onboard Alco-Sensor FST Breathalyzer. Record results in Alcohol Breathalyzer Test Form.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "51999f7c-1cef-41ac-98b6-ab8948602eba",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Drug test crew directly involved within 32 hours. Call Clinical Laboratories Hawaii: 808-244-5567 (after hours: 808-242-2064). Schedule Post-Accident DOT/USCG Urine Only test. Company: Kahikolu LTD, Client #60411.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "92f58486-3fb3-4d63-9197-cefc105e9af3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Only administer testing after manager approval. Managers Michael Worrell or Zachary LaPrade determine who is 'directly involved'. The USCG investigating officer does NOT make this determination.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "61183c13-696e-4d87-8fb0-f87457cf34f9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Directly involved crew must also complete a 96-Hour Work/Rest History Form and submit to management.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "3fe6dc46-bccf-4ccc-9ac5-e8436ba6bf4d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Boarding & Unboarding Passengers",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "1d2eb55e-e33a-4f09-ae28-abdea8568d08",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "A crewmember must always be in position at the gangplank. One passenger at a time in surge conditions. Do not converse with passengers stepping onto or off the gangplank.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "00cdd7c6-b061-4458-800d-2bde0ad73e80",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Instruct all passengers to look down and watch their step before stepping onto the gangplank. Keep passengers moving after stepping off to avoid being hit by the gangplank.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4ada8cf3-bb82-4589-8ce3-e7cccd2b4cfb",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "In surge conditions: load/unload one passenger at a time. Wait between sets of surges. Have crewmembers on both dock side and boat side of gangplank.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "8ce15c67-ac6a-49bb-99b9-3a51f94f2089",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Dive Site Check-In Procedures",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "421a64ad-7fd7-454f-8d33-db3faf9e6985",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Check-in must not be conducted until ALL divers are aboard and the swim step gate/ladder is closed. Captain calls out to begin check-in — each party's responsible person must confirm their entire party is on vessel.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "af9dcf80-3b71-40e2-bb89-bc25d82fe2e8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel may NOT leave dive site until all discrepancies are resolved. If missing person cannot be found, call "
+                    },
+                    {
+                      "insert": "Mic",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "hae"
+                    },
+                    {
+                      "insert": "l",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "W",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "orr"
+                    },
+                    {
+                      "insert": "ell",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " 808-26"
+                    },
+                    {
+                      "insert": "9",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "-"
+                    },
+                    {
+                      "insert": "96",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "0"
+                    },
+                    {
+                      "insert": "6",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": ". If unreachable, call Maalaea Coast Guard: 808-986-0023 or 808-244-5256."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "535c2441-3f09-461f-aa26-14521f4ed491",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Mark manifest: check next to name at first site, line through check at second site. Assign a responsible person per party at initial dock check-in and write their name on the manifest.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "71d1cdfa-dfe4-476a-aafa-753a03ba6271",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rough Water Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "78420c01-1020-4609-b18a-2078fb3a033c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Every time the vessel comes up to speed, captain announces it and all passengers must remain seated or holding a rail. Captain must personally scan the upper deck before coming up to speed.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "6db154be-bf70-4554-8dd7-2722e99622ab",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If a passenger refuses to hold a railing, reduce vessel speed to idle until they comply. On Quicksilver in rough conditions, move all bow passengers inside before closing forward aluminum companionway doors.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "0984e3b9-49f9-416b-a627-e6d1bc28ae93",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Engine Maintenance & Lookouts",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "0ff926e8-7d8d-4855-8c27-d9a1290f8710",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captains must personally inspect vessel engines before and after every charter. If an engine issue arises that could have been avoided by required routine inspection, the captain may be terminated.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0867b7eb-10e4-4fda-aa52-6a2816101cda",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All crewmembers performing scuba diving must be certified by PADI, NAUI, or YMCA. Closed-toe shoes required when working in harbor. Report unsafe situations to "
+                    },
+                    {
+                      "insert": "Mic",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "hae"
+                    },
+                    {
+                      "insert": "l",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "W",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "orr"
+                    },
+                    {
+                      "insert": "ell",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " 808-26"
+                    },
+                    {
+                      "insert": "9",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "-"
+                    },
+                    {
+                      "insert": "96",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "0"
+                    },
+                    {
+                      "insert": "6",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c7889572-5111-4671-943e-a7af55c7b220",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lookouts: Set a proper lookout forward of the beam when near shore (within 0.5 nautical miles), in reduced visibility (rain/fog/dark), or when other vessel traffic is expected (kayaks, paddle boards, swimmers). Reduce speed when approaching these areas.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "398c43a5-df40-40a1-afa5-1f165f042cf6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Marine Animals in Distress & Oil Spills",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "6ab4d4cc-7c42-459f-bf92-a1d74c3df176",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Marine animal in distress: call DOCARE (Division of Conservation and Resource Enforcement) at 808-873-3990. Also call Hawaii State DLNR: 808-643-3567. You may assist the animal if the situation doesn't allow a pre-rescue call, then report after.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c47ec4e6-334a-4b5f-8aae-5ea7b03b56b4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Oil/chemical spill into ocean: Immediately report to "
+                    },
+                    {
+                      "insert": "M",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "i"
+                    },
+                    {
+                      "insert": "ch",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ae"
+                    },
+                    {
+                      "insert": "l Wo",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "r"
+                    },
+                    {
+                      "insert": "rell",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " or Zachary LaPrade. If management unreachable, call National Response Center: 800-424-8802. USCG Maui Office: 808-873-3105."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "bb281050-afab-43ed-8150-b184ff7bc86b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Oily bilge water disposal: collect using vacuum or oil-absorbing diapers. Land ashore and provide to maintenance for storage and disposal at Company warehouse. Never discharge overboard.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "31e45eea-0107-4c41-9bca-ed6bc6b7353f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sexual Misconduct Reporting (USCG MSIB 1-23)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "112529bc-2ea5-4fb1-ab36-c31355e6f3d6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Vessel owners, masters, or managing operators are legally required to report any complaint or incident of harassment, sexual harassment, or sexual assault that violates company policy to the Coast Guard (46 U.S. Code § 10104(a)).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "07a6d86d-1b45-463a-9a30-f50e583a2875",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Report via CGIS Tips App, email CGISTips@uscg.mil, or call NCC 24/7 at 202-372-2100. Reports can be anonymous or attributed. CGIS will initiate a criminal investigation for all reports.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3f972b2a-88a2-4811-a7e9-5a1a70f41073",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Reporting satisfies requirements under 46 U.S. Code § 10104(a) when made through CGIS Tips, the CGIS email, or the NCC phone line with detailed contact information. The Coast Guard will hold offenders accountable through criminal prosecution and/or actions against Merchant Mariner Credentials.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a2da816b-3edb-45ad-a5cb-fffa009c1c7a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vessel Compliance Documents",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "4628e626-920e-48cc-8476-7a13a92ec1f7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Certificate of Inspection (COI): Specifies the vessel's permitted operating area, passenger capacity, manning requirements, and safety equipment requirements. Vessel must operate in compliance with its COI at all times.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0565ad09-e312-43d0-835a-cac71e31fbba",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Certificate of Documentation: Federal vessel registration document issued by USCG. Must be kept aboard the vessel at all times when underway.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "892869d6-399a-4db7-829b-3cbb8c99dd69",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "EPIRB (Emergency Position Indicating Radio Beacon): Must be registered with NOAA. Activates automatically if submerged, transmitting vessel location to search and rescue. Registration must be kept current.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-e5f6-7890-ab12-cd3456789001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bar Safety & General Serving Guidelines",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a1b2c3d4-e5f6-7890-ab12-cd3456789002",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All captains and 1st mates must have a current liquor certification card issued by Maui County. Company policy requires all crew to have this card.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-e5f6-7890-ab12-cd3456789003",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All passengers must carry photo identification to be served alcoholic beverages. If passenger appears under 30, require ID showing at least 21 years old.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-e5f6-7890-ab12-cd3456789004",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Never make extra strong drinks or doubles. If a person appears intoxicated, inform the captain and do not serve more drinks. Serve only in prescribed clear plastic cups.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a1b2c3d4-e5f6-7890-ab12-cd3456789005",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Never allow a passenger to go into the water after drinking any alcoholic beverage. Only serve alcoholic drinks after ALL passengers have completed all water activities.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "b2c3d4e5-f6a7-8901-bc23-de4567890012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Deck Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b2c3d4e5-f6a7-8901-bc23-de4567890013",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "When handling dock lines, keep fingers clear of lines and cleats. Yell 'line is free' or 'clear' when releasing a line. If a line is too difficult to hold, let it go and immediately inform the captain.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b2c3d4e5-f6a7-8901-bc23-de4567890014",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Do not run on deck. Always move with deliberate care. Keep one hand free to hold onto the boat. Never leave an open hatch unattended. Closed-toe shoes required at dock.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b2c3d4e5-f6a7-8901-bc23-de4567890015",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Never release a dock line or mooring line unless directed by the captain. Never exit the vessel unless directed by the captain. Report all injuries to the captain immediately.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b2c3d4e5-f6a7-8901-bc23-de4567890016",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st mate may be appointed per cruise and can give deck orders same as the captain. If a direction is not fully understood, the crewmember must not proceed and must immediately ask the captain.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c3d4e5f6-a7b8-9012-cd34-ef5678901023",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Dive Step & Jump Platform Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c3d4e5f6-a7b8-9012-cd34-ef5678901024",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Before lowering any dive step, make sure the area is clear. Allow passengers onto dive step one at a time. On Quicksilver, if a dive step is open, a crewmember must be on the step.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3d4e5f6-a7b8-9012-cd34-ef5678901025",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "On Calypso, only trained crew with captain/1st mate approval should operate the winch. Check all fingers are clear of the track. Prevent the step from hitting the ceiling when raising.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c3d4e5f6-a7b8-9012-cd34-ef5678901026",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Jump platform: Captain or crewmember must monitor at all times when open. Closed when not supervised. Restricted to jumping only — face forward, feet first. No diving, flipping, facing backward, or acrobatics. Only one person may jump at a time; area below must be clear.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d4e5f6a7-b8c9-0123-de45-f67890123034",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Diving Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d4e5f6a7-b8c9-0123-de45-f67890123035",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All crew performing scuba must be certified by PADI, NAUI, or YMCA. Never dive if you have a cold, congestion, or any ear problem. Never dive beyond 25 feet depth.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d4e5f6a7-b8c9-0123-de45-f67890123036",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Shallow water blackout prevention: Never hold breath beyond comfort. No more than 2-3 deep breaths before diving. Don't push to finish a task. There are no penalties for being unable to complete a dive.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d4e5f6a7-b8c9-0123-de45-f67890123037",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captains must always maintain an observer to watch any crew who is free diving or scuba diving. If you have ear clearing problems, abort the dive and do not attempt additional dives that day.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "e5f6a7b8-c9d0-1234-ef56-789012345045",
+            "text": {
+              "ops": [
+                {
+                  "insert": "AED/CPR Response Plan & Medical Equipment",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef56-789012345046",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "AED Response: Assess scene safety. Yell for medical professionals. Assess for unresponsiveness. Notify USCG and 911. Begin chest compressions. Retrieve AED and Oxygen. Power on AED, place pads correctly. Deliver shock when advised. Continue CPR until AED re-analyzes.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef56-789012345047",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "CPR: 100-120 compressions per minute. Compress sternum at least 2 inches but no more than 2.4 inches. Allow full chest recoil between compressions. Swap rescuers every 2 minutes to prevent fatigue.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef56-789012345048",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pulse Oximeter: SpO2 less than 90% — administer oxygen. Normal SpO2 = 95-99%. Give Medical O2 when Pulse Oximeter reads 90 or less (Hypoxemia). Normal heart rates: Adults 60-100 PR, Children vary by age.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef56-789012345049",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Combat Application Tourniquet (CAT) is onboard. Review location during safety briefing. Use 'training' CAT to practice. Always assess scene safety and call for medical professionals first.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f6a7b8c9-d0e1-2345-f678-901234567056",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Food Handling & Snorkel Gear Sanitation",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f678-901234567057",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "All snorkel gear must be sanitized after each charter using Multi-Q solution (200-400 ppm concentration), then rinsed with fresh water. Test with Quat Sanitizer test strips.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f678-901234567058",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Food handling: Wash hands for 20 seconds before and after handling food. Hot food above 135°F, cold food at 41°F or below. Crew must wear gloves when handling food. Restrain hair, remove hand jewelry.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f678-901234567059",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "A 'GREEN' Food Establishment Permit shall hang in the galley at all times. Do not work around food when sick or potentially contagious. Do not work if diagnosed with Norovirus, Hepatitis A, Shigella, E-Coli O157:H7, or Salmonella.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a7b8c9d0-e1f2-3456-a789-012345678067",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Shore Power Operations",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a7b8c9d0-e1f2-3456-a789-012345678068",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Only trained personnel should operate shore power system. Tryouts are NOT permitted to handle shore power. Inspect cables, plugs, and switches for damage before each use.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a7b8c9d0-e1f2-3456-a789-012345678069",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Connecting: Ensure switch is OFF before handling cable. Plug cord into vessel and shore outlet securely. Once connections are confirmed secure and dry, turn switch ON.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a7b8c9d0-e1f2-3456-a789-012345678070",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Disconnecting: Switch power OFF before unplugging. Unplug from vessel first, then from shore outlet. Coil and hang cable neatly on designated hooks. Never move cable while switch is ON.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "b8c9d0e1-f2a3-4567-b890-123456789078",
+            "text": {
+              "ops": [
+                {
+                  "insert": "General Passenger Safety Instructions (Updated)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-b890-123456789079",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Prior to departure, crew must collect and count all boarding passes from passengers and cross-check against the check-in manifest. Departure is NOT permitted until boarding pass count and manifest match.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-b890-123456789080",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "The Five Most Common Liability Claims: (1) Passengers injured in foredeck at high speed, (2) Open hatches without crew warning, (3) Passengers boarding/leaving without crew assistance, (4) Passengers using ladders/stairs without supervision, (5) Intoxicated passengers.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-b890-123456789081",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "On Malolo: passengers not allowed to lean on lifelines or walk on trampolines while underway. On Quicksilver: no jumping off foredeck. All gates must be closed and pinned before getting underway.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c9d0e1f2-a3b4-5678-c901-234567890089",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Dive Site Lifeguarding Guidelines",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "c9d0e1f2-a3b4-5678-c901-234567890090",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Lifeguards must immediately notify captain if there is a dangerous situation or distressed/fatigued passenger. All attention must be on passenger safety — no chit-chat with other crew at snorkel site.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9d0e1f2-a3b4-5678-c901-234567890091",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "If a dangerous shark is identified, immediately recall all passengers using standard recall message and call out 'Mano' to other crew members. Retreat backwards toward vessel while facing the shark.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9d0e1f2-a3b4-5678-c901-234567890092",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Best practices: Stay upright on surfboard at all times. Administer flotation devices to ALL passengers. Keep snorkelers 15 feet from crater wall during wave surge. IF RESCUING A PASSENGER, USE A FLOTATION DEVICE TO PREVENT BEING OVERWHELMED.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d0e1f2a3-b4c5-6789-d012-345678901100",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Anchoring Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d0e1f2a3-b4c5-6789-d012-345678901101",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Anchor deployment is a two-man job. Crew must wear shoes (and ideally gloves). Captain must send crew to check bottom is sand and clear of coral before dropping anchor. Crew watches anchor fall to prevent hitting reef.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d0e1f2a3-b4c5-6789-d012-345678901102",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1st mate always operates the winch. Keep hands, feet, clothing, and hair clear of windlass and anchor chain. Always pay out and haul in chain slowly. Minimum 3:1 depth to scope ratio. Never use windlass as a cleat or mooring point.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d0e1f2a3-b4c5-6789-d012-345678901103",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Calypso anchor: Two divers required in water for all tie-ups at mooring. Use handheld control to lower/raise anchor chain. Use chain stopper to secure anchor when underway. When hauling in, go slow and rinse chain with hose.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "e1f2a3b4-c5d6-7890-e123-456789012111",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Harbor Area Rules & Docking Safety",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e1f2a3b4-c5d6-7890-e123-456789012112",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Harbor rules: Follow all DLNR, USCG, Harbormaster, State, and County rules. No washing vehicles. No parking in loading zones unless actively loading. Obey all parking and traffic rules.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e1f2a3b4-c5d6-7890-e123-456789012113",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Docking safety: Never jump from boat to dock. Crew should NEVER put themselves between boat and another object (dock, pile). Keep feet clear of lines. DO NOT wrap line around hands. Wear closed-toe shoes.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f2a3b4c5-d6e7-8901-f234-567890123122",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Snorkeler Incident Prevention Assessments",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f2a3b4c5-d6e7-8901-f234-567890123123",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Captain and crew should attempt to identify at-risk passengers. Observe for: older age, overweight, smoking, bad health appearance, or stressed behavior. Communicate at-risk identification to all crew members.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f2a3b4c5-d6e7-8901-f234-567890123124",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "At-risk snorkelers should be encouraged to: (1) Use buddy system, (2) Use a flotation device, (3) Stay close to supervising staff, (4) Know their own ability. Always have a flotation device on hand for distressed snorkelers.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🎨"
+    }
+  }
+}

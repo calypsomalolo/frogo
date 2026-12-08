@@ -1,0 +1,76 @@
+{
+  "version": "2",
+  "flowTitle": "Upload PDF to Google Drive (Webhook)",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "file-uri"
+          },
+          "filename": {
+            "type": "string",
+            "description": "Input for filename"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a89c39f2-4a3a-4b1c-a717-37f0c4865a31",
+      "valid": true,
+      "displayName": "Store PDF in Frogo Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"body\"][\"file\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "ea5fbf93-6ebd-4cbd-b417-5c9c77748656",
+      "valid": true,
+      "displayName": "Prepare uploaded filename",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-utils",
+        "pieceVersion": "1.0.0",
+        "actionName": "utils.textTrim",
+        "input": {
+          "mode": "both",
+          "text": "{{ trigger[\"body\"][\"filename\"] }}"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "fileUrl": "{{ a89c39f2-4a3a-4b1c-a717-37f0c4865a31[\"mediaUrl\"] }}"
+            },
+            {
+              "fileId": "{{ a89c39f2-4a3a-4b1c-a717-37f0c4865a31[\"mediaId\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ]
+}

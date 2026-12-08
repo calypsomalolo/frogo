@@ -1,0 +1,584 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a0f1e2d3-c4b5-4678-9abc-def012345678",
+        "text": {
+          "ops": [
+            {
+              "insert": "FROGO-Safety-Inspection-Finish-Save-Pre-Change-Checkpoint"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "d1e2f3a4-b5c6-4789-0abc-def012345678",
+            "text": {
+              "ops": [
+                {
+                  "insert": "CORRECTION 2026-12-04: root cause UNCONFIRMED. Status has Draft+Completed+Final options; Final is valid. No Safety/Quarterly row is Final, but why is not yet established.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0f1e2d3-c4b5-4678-9abc-def012345679",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pre-change checkpoint - Safety Inspection Finish & Save repair (2026-12-03 HST)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0f1e2d3-c4b5-4678-9abc-def012345680",
+            "text": {
+              "ops": [
+                {
+                  "insert": "R"
+                },
+                {
+                  "insert": "OOT CAUSE CORRECTED (2026-12-04): ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "t"
+                },
+                {
+                  "insert": "he earlier",
+                  "attributes": {}
+                },
+                {
+                  "insert": " c"
+                },
+                {
+                  "insert": "l",
+                  "attributes": {}
+                },
+                {
+                  "insert": "a"
+                },
+                {
+                  "insert": "im her",
+                  "attributes": {}
+                },
+                {
+                  "insert": "e "
+                },
+                {
+                  "insert": "w",
+                  "attributes": {}
+                },
+                {
+                  "insert": "as f"
+                },
+                {
+                  "insert": "alse. D",
+                  "attributes": {}
+                },
+                {
+                  "insert": "i"
+                },
+                {
+                  "insert": "r",
+                  "attributes": {}
+                },
+                {
+                  "insert": "e"
+                },
+                {
+                  "insert": "ct",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "inspection of the ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "Frogo Logs Library S"
+                },
+                {
+                  "insert": "tatus",
+                  "attributes": {}
+                },
+                {
+                  "insert": " s"
+                },
+                {
+                  "insert": "chem",
+                  "attributes": {}
+                },
+                {
+                  "insert": "a s"
+                },
+                {
+                  "insert": "hows THREE op",
+                  "attributes": {}
+                },
+                {
+                  "insert": "tion"
+                },
+                {
+                  "insert": "s —",
+                  "attributes": {}
+                },
+                {
+                  "insert": " draft (\"Draft\")"
+                },
+                {
+                  "insert": ",",
+                  "attributes": {}
+                },
+                {
+                  "insert": " completed (\"Completed\")"
+                },
+                {
+                  "insert": ",",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "a",
+                  "attributes": {}
+                },
+                {
+                  "insert": "n"
+                },
+                {
+                  "insert": "d",
+                  "attributes": {}
+                },
+                {
+                  "insert": " final"
+                },
+                {
+                  "insert": " (\"F",
+                  "attributes": {}
+                },
+                {
+                  "insert": "i"
+                },
+                {
+                  "insert": "n",
+                  "attributes": {}
+                },
+                {
+                  "insert": "a"
+                },
+                {
+                  "insert": "l\"",
+                  "attributes": {}
+                },
+                {
+                  "insert": ")"
+                },
+                {
+                  "insert": ".",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "\"F",
+                  "attributes": {}
+                },
+                {
+                  "insert": "i"
+                },
+                {
+                  "insert": "nal\" i",
+                  "attributes": {}
+                },
+                {
+                  "insert": "s "
+                },
+                {
+                  "insert": "a VALID op",
+                  "attributes": {}
+                },
+                {
+                  "insert": "t"
+                },
+                {
+                  "insert": "ion",
+                  "attributes": {}
+                },
+                {
+                  "insert": " i"
+                },
+                {
+                  "insert": "d, ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "n"
+                },
+                {
+                  "insert": "ot ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "a"
+                },
+                {
+                  "insert": "n",
+                  "attributes": {}
+                },
+                {
+                  "insert": " in"
+                },
+                {
+                  "insert": "v",
+                  "attributes": {}
+                },
+                {
+                  "insert": "al"
+                },
+                {
+                  "insert": "id",
+                  "attributes": {}
+                },
+                {
+                  "insert": " value"
+                },
+                {
+                  "insert": ".",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "The",
+                  "attributes": {}
+                },
+                {
+                  "insert": " a"
+                },
+                {
+                  "insert": "c",
+                  "attributes": {}
+                },
+                {
+                  "insert": "t"
+                },
+                {
+                  "insert": "ual",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "rea",
+                  "attributes": {}
+                },
+                {
+                  "insert": "s"
+                },
+                {
+                  "insert": "on no Saf",
+                  "attributes": {}
+                },
+                {
+                  "insert": "e"
+                },
+                {
+                  "insert": "ty/Dri",
+                  "attributes": {}
+                },
+                {
+                  "insert": "l"
+                },
+                {
+                  "insert": "l r",
+                  "attributes": {}
+                },
+                {
+                  "insert": "ec"
+                },
+                {
+                  "insert": "or",
+                  "attributes": {}
+                },
+                {
+                  "insert": "d r"
+                },
+                {
+                  "insert": "each",
+                  "attributes": {}
+                },
+                {
+                  "insert": "es Final i"
+                },
+                {
+                  "insert": "s",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "UNCONFIRMED; ",
+                  "attributes": {}
+                },
+                {
+                  "insert": "a"
+                },
+                {
+                  "insert": " real finalizatio",
+                  "attributes": {}
+                },
+                {
+                  "insert": "n "
+                },
+                {
+                  "insert": "ru",
+                  "attributes": {}
+                },
+                {
+                  "insert": "n"
+                },
+                {
+                  "insert": " has not b",
+                  "attributes": {}
+                },
+                {
+                  "insert": "ee"
+                },
+                {
+                  "insert": "n",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "ob",
+                  "attributes": {}
+                },
+                {
+                  "insert": "se"
+                },
+                {
+                  "insert": "rv",
+                  "attributes": {}
+                },
+                {
+                  "insert": "ed"
+                },
+                {
+                  "insert": ". Do",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "n",
+                  "attributes": {}
+                },
+                {
+                  "insert": "o"
+                },
+                {
+                  "insert": "t",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "act",
+                  "attributes": {}
+                },
+                {
+                  "insert": " "
+                },
+                {
+                  "insert": "o",
+                  "attributes": {}
+                },
+                {
+                  "insert": "n "
+                },
+                {
+                  "insert": "th",
+                  "attributes": {}
+                },
+                {
+                  "insert": "e "
+                },
+                {
+                  "insert": "old",
+                  "attributes": {}
+                },
+                {
+                  "insert": " cl"
+                },
+                {
+                  "insert": "a",
+                  "attributes": {}
+                },
+                {
+                  "insert": "i"
+                },
+                {
+                  "insert": "m bel",
+                  "attributes": {}
+                },
+                {
+                  "insert": "ow."
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0f1e2d3-c4b5-4678-9abc-def012345681",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Files to change: src/lib/logLibraryCloud.ts (finalizeSafetyRecord + isFinalized). Reference: Incident Report workflow uses [F.status]: 'Completed'.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0f1e2d3-c4b5-4678-9abc-def012345682",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Data untouched: no existing inspection records deleted or modified. Vessels: Calypso, Malolo, Quicksilver.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b0f1e2d3-c4b5-4678-9abc-def012345683",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rollback: restore previous versions of src/lib/logLibraryCloud.ts via Version History.",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "text",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "⚙️"
+    }
+  }
+}

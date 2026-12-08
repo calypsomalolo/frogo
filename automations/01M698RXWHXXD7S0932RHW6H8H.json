@@ -1,0 +1,215 @@
+{
+  "version": "2",
+  "flowTitle": "Captain Log Engine Hours Refresh",
+  "trigger": {
+    "valid": false,
+    "displayName": "When a Captain's Log is saved",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.added",
+      "input": {
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "2e5UoXGq1epAiPJp"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "f1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a5b6",
+      "valid": true,
+      "displayName": "Only Calypso logs",
+      "type": "FILTER",
+      "settings": {
+        "input": {
+          "type": "or",
+          "value": [
+            {
+              "type": "and",
+              "value": [
+                {
+                  "condition": "text_matches",
+                  "id": "143838a2-e166-4481-a907-fb8314ee36d3",
+                  "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@vessl\"] }}",
+                  "comparator": "Calypso"
+                }
+              ]
+            }
+          ]
+        },
+        "inputUiInfo": {}
+      }
+    },
+    {
+      "name": "b1c2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
+      "valid": true,
+      "displayName": "Update engine hours if present",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "bp1a2b3c-d4e5-4f6a-7b8c-9d0e1f2a3b4c",
+          "valid": true,
+          "displayName": "Port hours present",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "number_greater_than",
+                        "id": "4a0eb384-03e2-4624-b20b-84f3ab5fe2b1",
+                        "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@pengh\"] }}",
+                        "comparator": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "act1c2d3-e4f5-4a6b-7c8d-9e0f1a2b3c4d",
+              "valid": false,
+              "displayName": "Update Port Main Engine hours",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@eqcurhrs": {
+                      "data": {
+                        "value": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@pengh\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@eqcurhrs"
+                    }
+                  },
+                  "nodeId": "a7d3e104-8c62-4b57-9e21-6f0c4b8d5a19",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ABUK46gfQzedgAEd"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "bp2b3c4d-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+          "valid": true,
+          "displayName": "No port hours",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": []
+        }
+      ]
+    },
+    {
+      "name": "c2d3e4f5-a6b7-4c8d-9e0f-1a2b3c4d5e6f",
+      "valid": true,
+      "displayName": "Update Starboard hours if present",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "bp3c4d5e-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+          "valid": true,
+          "displayName": "Starboard hours present",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "number_greater_than",
+                        "id": "605f7154-4b86-4a10-9153-1a7bb43b616f",
+                        "data": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sengh\"] }}",
+                        "comparator": "0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "act2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
+              "valid": false,
+              "displayName": "Update Starboard Main Engine hours",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@eqcurhrs": {
+                      "data": {
+                        "value": "{{ trigger[\"2e5UoXGq1epAiPJp/fields/@sengh\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@eqcurhrs"
+                    }
+                  },
+                  "nodeId": "d9f2c4e8-7b1a-4d56-9e3c-8a2f6b4d5e79",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ABUK46gfQzedgAEd"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "bp4d5e6f-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+          "valid": true,
+          "displayName": "No starboard hours",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": []
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "2e5UoXGq1epAiPJp": {
+      "id": "2e5UoXGq1epAiPJp",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "ABUK46gfQzedgAEd": {
+      "id": "ABUK46gfQzedgAEd",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}
